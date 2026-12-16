@@ -1,0 +1,39 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/制作中|Ollie封面skill评测-2026-12-16/02_视频文件/横屏成片_8分36秒_v2.mp4",
+  "style": "ghibli",
+  "scene": "valley-river",
+  "title": [
+    "一年涨粉10w,",
+    "这个skill怎么做到的?"
+  ],
+  "title_raw": "一年涨粉10w,这个skill怎么做到的?",
+  "title_source": "author",
+  "board": {
+    "type": "diagram",
+    "shape": "loopline",
+    "header": "cover skill 架构闭环",
+    "content": {
+      "nodes": [
+        "口播视频",
+        "抽帧",
+        "图生图",
+        "脚本拼装",
+        "测试验收",
+        "三尺寸"
+      ],
+      "loop": {
+        "from": 4,
+        "to": 2,
+        "label": "不达标 · 反馈重试"
+      },
+      "footer": "架构才是真差距"
+    }
+  },
+  "icons": [],
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/制作中|Ollie封面skill评测-2026-12-16/03_封面文件"
+}

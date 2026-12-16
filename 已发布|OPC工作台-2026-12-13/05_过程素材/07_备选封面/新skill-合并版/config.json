@@ -1,0 +1,31 @@
+{
+  "layout": "editorial",
+  "style": "ghibli",
+  "scene": "sea-island-v2",
+  "title": [
+    "B端产品第一步",
+    "先做自己的一人公司"
+  ],
+  "board": {
+    "type": "list",
+    "header": "OPC 内容工作流",
+    "hero": "先梳理流程",
+    "flow": [
+      "选题",
+      "脚本",
+      "拍摄",
+      "成品"
+    ],
+    "rows": []
+  },
+  "portrait": {
+    "scale": 0.45
+  },
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-合并版",
+  "icons": []
+}

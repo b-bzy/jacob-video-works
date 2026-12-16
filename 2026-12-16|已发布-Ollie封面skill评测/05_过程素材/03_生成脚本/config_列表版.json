@@ -1,0 +1,49 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/制作中|Ollie封面skill评测-2026-12-16/02_视频文件/横屏成片_8分36秒_v2.mp4",
+  "style": "ghibli",
+  "scene": "valley-river",
+  "title": [
+    "同是做封面",
+    "出图差在哪"
+  ],
+  "title_raw": "同是做封面出图差在哪",
+  "title_source": "author",
+  "board": {
+    "type": "list",
+    "header": "cover skill · 五步架构",
+    "rows": [
+      [
+        "01",
+        "抽帧",
+        "多模态选关键帧"
+      ],
+      [
+        "02",
+        "生图",
+        "图生图调优底图"
+      ],
+      [
+        "03",
+        "拼装",
+        "人物·Logo·标题"
+      ],
+      [
+        "04",
+        "排版",
+        "Python 脚本 + 插件"
+      ],
+      [
+        "05",
+        "验收",
+        "测试脚本保稳定"
+      ]
+    ]
+  },
+  "icons": [],
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/制作中|Ollie封面skill评测-2026-12-16/05_过程素材/07_备选封面/列表版"
+}

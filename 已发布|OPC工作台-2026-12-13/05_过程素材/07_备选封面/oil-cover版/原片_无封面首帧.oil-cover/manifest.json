@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-16T21:48:52",
+  "api_base": "https://token.sensetime.com/api/v1",
+  "analysis_model": "deepseek-v4.1-flash",
+  "image_model": "sensenova-u1-pro",
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "images": [],
+  "title": "B端产品第一步 先做自己的一人公司",
+  "topic": "",
+  "subtitle": "/tmp/opc-transcript.txt",
+  "frames": [
+    {
+      "label": "candidate_01",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_01_027.00s.jpg",
+      "timestamp": "27.00"
+    },
+    {
+      "label": "candidate_02",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_02_066.00s.jpg",
+      "timestamp": "66.00"
+    },
+    {
+      "label": "candidate_03",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_03_124.00s.jpg",
+      "timestamp": "124.00"
+    },
+    {
+      "label": "candidate_04",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_04_146.00s.jpg",
+      "timestamp": "146.00"
+    },
+    {
+      "label": "candidate_05",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_05_201.00s.jpg",
+      "timestamp": "201.00"
+    },
+    {
+      "label": "candidate_06",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_06_217.00s.jpg",
+      "timestamp": "217.00"
+    },
+    {
+      "label": "candidate_07",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_07_251.00s.jpg",
+      "timestamp": "251.00"
+    },
+    {
+      "label": "candidate_08",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_08_296.00s.jpg",
+      "timestamp": "296.00"
+    }
+  ],
+  "logos": [],
+  "creator_portrait_overlay": null,
+  "dry_run": false,
+  "skip_generate": false,
+  "aspect": "3x4",
+  "allow_subtitle": true,
+  "default_creator_portrait": false
+}

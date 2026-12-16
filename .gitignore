@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# 视频大文件不入库（GitHub 单文件 100MB 上限；成片/底片/原片留在本地与平台）
+*.mp4
+*.mov
+*.mkv
+*.m4v
+*.avi
+
+# 独立 git 子仓（有自己的 .git / 远端，单独管理，避免 gitlink 与重复备份）
+/_资料/RedNote知识库/
+/制作中|啥时候就业会好转-2026-12-06/
+
+# 中间产物
+__pycache__/
+*.pyc
+node_modules/

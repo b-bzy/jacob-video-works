@@ -1,0 +1,21 @@
+# cover_plan · Ollie 封面 skill 评测（闭环版）
+
+- 运行方式：Agent 自主（按 `references/agent-native-flow.md`；复用现有风格包，不调模型生图）
+- 输入文章/口播：`01_稿件/口播转写_纯文本.txt`
+- 标题（作者锁定，2026-12-16 更新）：`一年涨粉10w,` / `这个skill怎么做到的?`（只断行，不改写）
+- 风格：`ghibli`；场景：`valley-river`（已有 `styles/ghibli/scenes/valley-river/bg-*.png` 与 `styles/ghibli/portrait.png` 直接复用）
+- 白板：`type=diagram`, `shape=loopline`, `header=cover skill 架构闭环`, `nodes=[口播视频, 抽帧, 图生图, 脚本拼装, 测试验收, 三尺寸]`, `loop={from:4,to:2,label:不达标 · 反馈重试}`, `footer=架构才是真差距`
+- 抽帧/证据白板：已禁用（`state.json evidence_enabled=false` + `state/evidence_disabled.lock`）；脚本模式会直接拒绝 `--board-type evidence`
+- 新形状五步：
+  - S1：口播视频 → 抽帧 → 图生图 → 脚本拼装 → 测试验收（不达标回到图生图重试）→ 三尺寸；方向=单向主链，闭环=验收重试，节点=6
+  - S2：水平位置=先后，单向箭头=顺序，底部回环箭头=反馈重试，序号=步骤
+  - S3：6 个节点 chip + 5 段顺序箭头 + 1 条底部回环 + 左下结论
+  - S4：`diagram.py` 注册 `loopline`（全比例坐标，字号走 FS，chip/text 包围盒入 meta）
+  - S5：`board_check.py` 三画幅 PASS；登记进 `references/白板形态.md`
+- 背景/人像/图标：复用已有风格包；无新图标、无新生成图
+- 产出：
+  - `03_封面文件/封面_小红书抖音_3x4.png`（960×1280）
+  - `03_封面文件/封面_B站_4x3.png`（1280×960）
+  - `03_封面文件/封面_视频号快手YouTube_16x9.png`（1280×720）
+  - `03_封面文件/封面_首帧_1080x1920_小红书抖音.png`（1080×1920）
+- 逐画幅：4x3 PASS / 3x4 PASS / 16x9 PASS；文字 OCR 抽检通过

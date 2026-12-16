@@ -1,0 +1,23 @@
+{
+  "aspects": {
+    "3x4": {
+      "status": "generation_error",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧_3x4.png",
+      "updatedAt": "2026-12-16T21:50:25",
+      "error": "HTTP 400 from https://token.sensetime.com/api/v1/images/edits: {\"code\":\"upstream_invalid_request\",\"message\":\"图片生成请求无效，请检查输入内容\",\"ref_code\":400100}"
+    },
+    "4x3": {
+      "status": "generation_error",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧_4x3.png",
+      "updatedAt": "2026-12-16T21:24:02",
+      "error": "HTTP 400 from https://token.sensetime.com/api/v1/images/edits: {\"code\":\"upstream_invalid_request\",\"message\":\"图片生成请求无效，请检查输入内容\",\"ref_code\":400100}"
+    },
+    "16x9": {
+      "status": "generation_error",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧_16x9.png",
+      "updatedAt": "2026-12-16T21:24:02",
+      "error": "HTTP 400 from https://token.sensetime.com/api/v1/images/edits: {\"code\":\"upstream_invalid_request\",\"message\":\"图片生成请求无效，请检查输入内容\",\"ref_code\":400100}"
+    }
+  },
+  "status": "generating"
+}

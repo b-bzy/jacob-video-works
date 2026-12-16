@@ -1,0 +1,152 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  :root {
+    --bg: #3B2A20;
+    --ivory: #F9F7F0;
+    --beige: #E3CAB2;
+    --brown: #69523E;
+    --olive: #948923;
+  }
+  html, body { margin: 0; padding: 0; background: transparent; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  #panel {
+    position: absolute;
+    left: 64px;
+    top: 684px;
+    width: 952px;
+    box-sizing: border-box;
+    padding: 36px 50px 38px 50px;
+    background: rgba(59, 42, 32, 0.965);
+    border: 3px solid #E3CAB2;
+    border-radius: 30px;
+    box-shadow: 9px 10px 0 rgba(105, 82, 62, 0.95), 9px 10px 0 3px rgba(148, 137, 35, 0.35);
+    transform-origin: 50% 50%;
+  }
+  #kicker {
+    color: var(--olive);
+    font-size: 27px;
+    line-height: 1.2;
+    letter-spacing: 3px;
+    margin-bottom: 4px;
+    opacity: 0.95;
+  }
+  #title {
+    color: var(--ivory);
+    font-size: 50px;
+    line-height: 1.2;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+  }
+  #divider { width: 100%; height: 12px; margin-bottom: 14px; display: block; }
+  #rows { display: flex; flex-direction: column; gap: 14px; }
+  .row { display: flex; align-items: flex-start; gap: 18px; will-change: transform, opacity; }
+  .badge {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    margin-top: 4px;
+    border-radius: 50%;
+    border: 2.5px solid var(--beige);
+    color: var(--beige);
+    font-size: 25px;
+    line-height: 37px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  .row.alt .badge { border-color: var(--olive); color: #D6C86A; }
+  .content { flex: 1 1 auto; min-width: 0; }
+  .main { color: var(--ivory); font-size: 42px; line-height: 1.26; letter-spacing: 0.5px; }
+  .detail { color: var(--beige); font-size: 31px; line-height: 1.3; margin-top: 2px; opacity: 0.92; }
+  .main b { font-weight: 400; color: #F2DFB8; }
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="panel">
+    <div id="kicker"></div>
+    <div id="title"></div>
+    <svg id="divider" viewBox="0 0 840 12" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M4 7 C 80 2, 140 11, 216 6 C 292 1, 352 11, 428 6 C 504 1, 564 11, 640 6 C 712 2, 780 8, 836 5" fill="none" stroke="#948923" stroke-width="3.8" stroke-linecap="round"/>
+    </svg>
+    <div id="rows"></div>
+  </div>
+</div>
+<script type="module">
+  const clamp01 = (x) => Math.max(0, Math.min(1, x));
+  const easeOut = (x) => 1 - Math.pow(1 - x, 3);
+  const easeIn = (x) => x * x * x;
+  export default function mount({ root, props }) {
+    let values = props || {};
+    const panel = root.querySelector("#panel");
+    const kickerEl = root.querySelector("#kicker");
+    const titleEl = root.querySelector("#title");
+    const rowsEl = root.querySelector("#rows");
+    let rowEls = [];
+    let durationSeconds = 5;
+
+    function build() {
+      const font = values.fontFamily || "LiKe JianJian Ti";
+      root.style.fontFamily = `"${font}", "Noto Sans SC", sans-serif`;
+      kickerEl.textContent = values.kicker || "";
+      titleEl.textContent = values.title || "";
+      titleEl.style.display = (values.title || "") ? "block" : "none";
+      const raw = (values.rows || "").split("\n").map((l) => l.trim()).filter(Boolean);
+      rowsEl.innerHTML = "";
+      rowEls = [];
+      raw.forEach((line, i) => {
+        const parts = line.split("|").map((x) => x.trim());
+        const mainText = parts[0] || "";
+        const detailText = parts.slice(1).join(" | ");
+        const row = document.createElement("div");
+        row.className = "row" + (i % 2 === 1 ? " alt" : "");
+        const badge = document.createElement("div");
+        badge.className = "badge";
+        badge.textContent = String(i + 1);
+        const content = document.createElement("div");
+        content.className = "content";
+        const main = document.createElement("div");
+        main.className = "main";
+        main.textContent = mainText;
+        content.appendChild(main);
+        if (detailText) {
+          const detail = document.createElement("div");
+          detail.className = "detail";
+          detail.textContent = detailText;
+          content.appendChild(detail);
+        }
+        row.appendChild(badge);
+        row.appendChild(content);
+        rowsEl.appendChild(row);
+        rowEls.push(row);
+      });
+      durationSeconds = Number(values.durationSeconds || 5);
+    }
+    build();
+    return {
+      update({ props }) { values = props || {}; build(); },
+      render({ timeSeconds }) {
+        const t = Math.max(0, timeSeconds);
+        const dur = Math.max(0.6, durationSeconds);
+        const enter = easeOut(clamp01(t / 0.38));
+        const outStart = Math.max(0, dur - 0.26);
+        const exit = t > outStart ? easeIn(clamp01((t - outStart) / 0.26)) : 0;
+        const y = (1 - enter) * 26 - exit * 14;
+        const scale = 0.97 + 0.03 * enter;
+        panel.style.opacity = String(clamp01(enter * (1 - exit)));
+        panel.style.transform = `translateY(${y.toFixed(2)}px) scale(${scale.toFixed(4)}) rotate(-0.35deg)`;
+        rowEls.forEach((row, i) => {
+          const start = 0.1 + i * 0.065;
+          const p = easeOut(clamp01((t - start) / 0.34));
+          row.style.opacity = String(clamp01(p * (1 - exit)));
+          row.style.transform = `translateY(${((1 - p) * 14).toFixed(2)}px)`;
+        });
+      },
+      dispose() {}
+    };
+  }
+</script>
+</body>
+</html>

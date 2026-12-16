@@ -1,0 +1,20 @@
+{
+  "ran_at": "2026-12-17T01:18:06",
+  "entries": [
+    {
+      "field": "board.images.4x3",
+      "action": "missing_file",
+      "reason": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/final2-4x3/evidence_4x3.png"
+    },
+    {
+      "field": "board.images.3x4",
+      "action": "missing_file",
+      "reason": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/final2-3x4/evidence_3x4.png"
+    },
+    {
+      "field": "board.images.16x9",
+      "action": "missing_file",
+      "reason": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/final2-16x9/evidence_16x9.png"
+    }
+  ]
+}

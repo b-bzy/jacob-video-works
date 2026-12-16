@@ -1,0 +1,16 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "4x3",
+  "block_ratio": 2.87,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F4",
+  "crop": {
+    "x": 0.0,
+    "y": 0.15000000000000002,
+    "w": 1.0,
+    "h": 0.62
+  },
+  "header": "成品制作",
+  "reason": "该区块用题目设计、封面制作、视频剪辑三行清楚展示成品制作流程，是视频生产步骤的核心证据。",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-抽帧版/v9-4x3/evidence_4x3.png"
+}

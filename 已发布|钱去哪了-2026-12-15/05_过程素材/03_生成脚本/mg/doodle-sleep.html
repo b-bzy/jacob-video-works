@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  #art { position: absolute; left: 120px; top: 850px; width: 420px; height: 230px; transform-origin: 35% 55%; }
+  svg { width: 420px; height: 230px; overflow: visible; }
+  .line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="art">
+    <svg viewBox="0 0 420 230">
+      <path id="moon" class="line" d="M88 34 C 42 46, 22 98, 54 142 C 82 180, 138 184, 170 152 C 132 160, 96 132, 92 92 C 90 68, 94 50, 106 28 C 100 28, 94 30, 88 34 Z" stroke="#E3CAB2" stroke-width="7" />
+      <path id="star1" class="line" d="M160 48 L164 60 L176 64 L164 68 L160 80 L156 68 L144 64 L156 60 Z" stroke="#948923" stroke-width="4.5" />
+      <path id="star2" class="line" d="M48 40 L51 48 L59 51 L51 54 L48 62 L45 54 L37 51 L45 48 Z" stroke="#948923" stroke-width="4" />
+      <path id="z1" class="line" d="M196 108 L252 108 L196 160 L252 160" stroke="#F9F7F0" stroke-width="9" />
+      <path id="z2" class="line" d="M286 62 L330 62 L286 104 L330 104" stroke="#E3CAB2" stroke-width="8" />
+      <path id="z3" class="line" d="M344 26 L372 26 L344 52 L372 52" stroke="#948923" stroke-width="6.5" />
+      <path id="wave" class="line" d="M34 198 C 100 182, 160 214, 232 196 C 286 182, 328 206, 388 190" stroke="#948923" stroke-width="4" opacity="0.8" />
+    </svg>
+  </div>
+</div>
+<script type="module">
+  const clamp01 = (x) => Math.max(0, Math.min(1, x));
+  const easeOut = (x) => 1 - Math.pow(1 - x, 3);
+  const easeIn = (x) => x * x * x;
+  export default function mount({ root, props }) {
+    let values = props || {};
+    const paths = Array.from(root.querySelectorAll("path"));
+    const lens = paths.map((p) => {
+      const len = p.getTotalLength();
+      p.style.strokeDasharray = `${len}`;
+      p.style.strokeDashoffset = `${len}`;
+      return len;
+    });
+    let durationSeconds = 2.2;
+    function applyProps() { durationSeconds = Math.max(0.8, Number(values.durationSeconds ?? 2.2)); }
+    applyProps();
+    return {
+      update({ props }) { values = props || {}; applyProps(); },
+      render({ timeSeconds }) {
+        const t = Math.max(0, timeSeconds);
+        const dur = durationSeconds;
+        const outStart = Math.max(0, dur - 0.30);
+        const exit = t > outStart ? easeIn(clamp01((t - outStart) / 0.30)) : 0;
+        const art = root.querySelector("#art");
+        const pop = easeOut(clamp01(t / 0.36));
+        const scale = 0.72 + 0.28 * pop - 0.04 * exit;
+        const ty = (1 - pop) * 18 - exit * 12;
+        const wob = Math.sin(t * 2.2) * 0.8 * pop;
+        art.style.opacity = String(clamp01(pop * 1.2) * (1 - exit));
+        art.style.transform = `translateY(${ty.toFixed(2)}px) scale(${scale.toFixed(4)}) rotate(${(-2 + wob).toFixed(2)}deg)`;
+        const starts = [0.05, 0.16, 0.22, 0.34, 0.46, 0.58, 0.72];
+        const durs = [0.55, 0.35, 0.35, 0.42, 0.36, 0.30, 0.45];
+        paths.forEach((p, i) => {
+          const p0 = easeOut(clamp01((t - starts[i]) / durs[i]));
+          p.style.strokeDashoffset = `${lens[i] * (1 - p0)}`;
+          p.style.opacity = String(1 - exit);
+        });
+      },
+      dispose() {}
+    };
+  }
+</script>
+</body>
+</html>

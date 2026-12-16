@@ -1,0 +1,16 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "3x4",
+  "block_ratio": 2.864,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F2",
+  "crop": {
+    "x": 0.0,
+    "y": 0.23000000000000004,
+    "w": 1.0,
+    "h": 0.62
+  },
+  "header": "脚本/口播稿",
+  "reason": "该块用Peel结构和五个步骤展示口播稿写法，直接对应视频的脚本创作主题。",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-抽帧版/3x4/evidence_3x4.png"
+}

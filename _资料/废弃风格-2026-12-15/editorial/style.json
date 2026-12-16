@@ -1,0 +1,37 @@
+{
+  "name": "清爽科技杂志（oil-cover 气质）",
+  "positioning": "暖瓷白 + 微网格 + 抽象雾气；最像成品杂志",
+  "best_for": [
+    "AI 工具",
+    "产品",
+    "教程",
+    "方法论 B 端"
+  ],
+  "theme": {
+    "ink": "#111827",
+    "ink2": "#5B6270",
+    "cream": "#FDFCFA",
+    "accent": "#6E8A84",
+    "board_fill": "#FFFFFF",
+    "board_head": "#FAF8F5",
+    "board_line": "#E5E1DA",
+    "board_text": "#111827",
+    "board_num": "#8A9099",
+    "board_sub": "#6B7280",
+    "board_rowline": "#E7E3DB",
+    "board_dots": [
+      "#EE786C",
+      "#F0BE60",
+      "#8CC48C"
+    ],
+    "veil": null
+  },
+  "font": "粗宋（Songti SC Black）",
+  "prompt": {
+    "lineage": "refined fine-art gallery editorial cover (oil-cover), Apple-like product-page calm",
+    "light_color": "even gallery light; base #FAF8F5, mist celadon #D6E6E0, dusty slate-blue #DCE6F2, ink #111827",
+    "material": "subtle fine-art paper grain + ultra-fine architectural micro-grid (~1.5% ink), two soft abstract watercolor mist washes, no hard edges",
+    "composition": "full-canvas single continuous surface, no seams or two-tone split; mist blooms only along edges and behind the board; the whole left half and top-left stay clean and pale; three tick marks + one thin rule at the bottom-right as the only graphic marks; nothing figurative anywhere",
+    "negatives": "no landscape, no hills, no trees, no leaves, no lake, no clouds, no people, no text, no SaaS radial gradient orbs, no neon, no vignette, no second frame, no watermark"
+  }
+}

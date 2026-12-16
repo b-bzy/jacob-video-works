@@ -1,0 +1,16 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "16x9",
+  "block_ratio": 2.813,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F4",
+  "crop": {
+    "x": 0.06,
+    "y": 0.185,
+    "w": 0.87,
+    "h": 0.55
+  },
+  "header": "成品制作",
+  "reason": "这一区块用编号三步（题目设计／封面制作／视频剪辑）完整说明从素材到成品的制作环节，正是本课讲解自媒体全流程方法的核心证据。",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-抽帧版/v2-16x9/evidence_16x9.png"
+}

@@ -1,0 +1,10 @@
+{
+  "ran_at": "2026-12-17T01:49:02",
+  "entries": [
+    {
+      "field": "board.rows",
+      "action": "missing",
+      "reason": "list 白板少于 2 行，需人工补内容"
+    }
+  ]
+}

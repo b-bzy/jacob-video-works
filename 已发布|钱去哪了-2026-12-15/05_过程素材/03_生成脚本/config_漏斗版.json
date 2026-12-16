@@ -1,0 +1,47 @@
+{
+  "video": "CleanShot 2026-12-14 at 23.56.54.mp4",
+  "style": "ghibli",
+  "title": [
+    "AI的这泼天的富贵?",
+    "为啥穷的还是我?"
+  ],
+  "board": {
+    "type": "diagram",
+    "shape": "funnel",
+    "header": "钱去哪了 · 一张图",
+    "content": {
+      "top": [
+        "C端用户",
+        "B端企业"
+      ],
+      "bands": [
+        "模型厂商",
+        "GPU / 卡",
+        "芯片·半导体"
+      ],
+      "leak": {
+        "label": "海外 · 三家",
+        "note": "OpenAI·Anthropic｜英伟达·台积电"
+      },
+      "side": [
+        {
+          "label": "算法工程师",
+          "note": "少数人"
+        },
+        {
+          "label": "账上 · 转不动",
+          "note": "不投·不花·外流"
+        }
+      ],
+      "footer": "钱没少，是漏了 + 停了"
+    },
+    "rows": []
+  },
+  "icons": [],
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/制作中|钱去哪了-2026-12-14/03_封面文件/宫崎骏"
+}

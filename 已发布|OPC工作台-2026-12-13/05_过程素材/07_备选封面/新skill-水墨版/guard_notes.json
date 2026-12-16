@@ -1,0 +1,10 @@
+{
+  "ran_at": "2026-12-17T00:36:26",
+  "entries": [
+    {
+      "field": "scene",
+      "action": "remove",
+      "reason": "场景 sea-island 缺 4x3/16x9，已摘除"
+    }
+  ]
+}

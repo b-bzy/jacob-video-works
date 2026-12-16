@@ -1,0 +1,156 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  :root {
+    --bg: #3B2A20;
+    --ivory: #F9F7F0;
+    --beige: #E3CAB2;
+    --brown: #69523E;
+    --olive: #948923;
+  }
+  html, body { margin: 0; padding: 0; background: transparent; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  #panel {
+    position: absolute;
+    left: 72px;
+    top: 758px;
+    width: 720px;
+    box-sizing: border-box;
+    padding: 28px 34px 30px;
+    background: rgba(59, 42, 32, 0.965);
+    border: 3px solid #E3CAB2;
+    border-radius: 28px;
+    box-shadow: 8px 9px 0 rgba(105, 82, 62, 0.95), 8px 9px 0 3px rgba(148, 137, 35, 0.35);
+    transform-origin: 30% 50%;
+  }
+  #kicker {
+    color: #D6C86A;
+    font-size: 23px;
+    line-height: 1.2;
+    letter-spacing: 3px;
+    margin-bottom: 4px;
+  }
+  #title {
+    color: var(--ivory);
+    font-size: 46px;
+    line-height: 1.22;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+  }
+  #divider { width: 100%; height: 11px; margin-bottom: 14px; display: block; }
+  #items { display: flex; flex-direction: column; gap: 12px; }
+  .item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 18px;
+    border-radius: 18px;
+    border: 2px solid rgba(227, 202, 178, 0.32);
+    background: rgba(105, 82, 62, 0.25);
+    will-change: transform, opacity, background-color;
+  }
+  .item .dot {
+    flex: 0 0 34px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2.5px solid var(--beige);
+    color: var(--beige);
+    font-size: 21px;
+    line-height: 29px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  .item .label { color: var(--ivory); font-size: 40px; line-height: 1.25; white-space: nowrap; }
+  .item .detail { color: var(--beige); font-size: 38px; line-height: 1.25; opacity: 0.86; white-space: nowrap; }
+  .item.done { border-color: rgba(227, 202, 178, 0.55); background: rgba(105, 82, 62, 0.34); }
+  .item.active { border-color: var(--olive); background: rgba(148, 137, 35, 0.30); }
+  .item.active .dot { border-color: #D6C86A; color: #F9F7F0; background: rgba(148,137,35,0.8); }
+  .item.active .detail { opacity: 1; color: var(--ivory); }
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="panel">
+    <div id="kicker"></div>
+    <div id="title"></div>
+    <svg id="divider" viewBox="0 0 652 11" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M4 6 C 60 2, 108 10, 168 5 C 228 1, 276 10, 336 5 C 396 1, 444 10, 504 5 C 558 2, 606 8, 648 4" fill="none" stroke="#948923" stroke-width="3.4" stroke-linecap="round"/>
+    </svg>
+    <div id="items"></div>
+  </div>
+</div>
+<script type="module">
+  const clamp01 = (x) => Math.max(0, Math.min(1, x));
+  const easeOut = (x) => 1 - Math.pow(1 - x, 3);
+  const easeIn = (x) => x * x * x;
+  export default function mount({ root, props }) {
+    let values = props || {};
+    let rowEls = [];
+    let durationSeconds = 5;
+    function build() {
+      const font = values.fontFamily || "LiKe JianJian Ti";
+      root.style.fontFamily = `"${font}", "Noto Sans SC", sans-serif`;
+      root.querySelector("#kicker").textContent = values.kicker || "并列清单";
+      root.querySelector("#title").textContent = values.title || "应用端代表";
+      const lines = (values.items || "").split("\n").map((s) => s.trim()).filter(Boolean);
+      const host = root.querySelector("#items");
+      host.innerHTML = "";
+      rowEls = [];
+      lines.forEach((line, i) => {
+        const parts = line.split("|").map((s) => s.trim());
+        const row = document.createElement("div");
+        row.className = "item";
+        const dot = document.createElement("div");
+        dot.className = "dot";
+        dot.textContent = String(i + 1);
+        const label = document.createElement("div");
+        label.className = "label";
+        label.textContent = parts[0] || "";
+        const detail = document.createElement("div");
+        detail.className = "detail";
+        detail.textContent = parts.slice(1).join(" | ");
+        row.appendChild(dot);
+        row.appendChild(label);
+        row.appendChild(detail);
+        host.appendChild(row);
+        rowEls.push(row);
+      });
+      durationSeconds = Math.max(1, Number(values.durationSeconds || 5));
+    }
+    build();
+    return {
+      update({ props }) { values = props || {}; build(); },
+      render({ timeSeconds }) {
+        const t = Math.max(0, timeSeconds);
+        const dur = Math.max(0.8, durationSeconds);
+        const enter = easeOut(clamp01(t / 0.34));
+        const outStart = Math.max(0, dur - 0.28);
+        const exit = t > outStart ? easeIn(clamp01((t - outStart) / 0.28)) : 0;
+        const panel = root.querySelector("#panel");
+        panel.style.opacity = String(clamp01(enter * (1 - exit)));
+        const tx = (1 - enter) * -26 - exit * 16;
+        const sc = 0.97 + 0.03 * enter;
+        panel.style.transform = `translateX(${tx.toFixed(2)}px) scale(${sc.toFixed(4)}) rotate(-0.35deg)`;
+        const h1 = Number(values.highlight1Seconds ?? 0.7);
+        const h2 = Number(values.highlight2Seconds ?? 2.6);
+        const times = [h1, h2];
+        rowEls.forEach((row, i) => {
+          const start = 0.08 + i * 0.06;
+          const p = easeOut(clamp01((t - start) / 0.30));
+          row.style.opacity = String(clamp01(p * (1 - exit)));
+          row.style.transform = `translateX(${((1 - p) * 18).toFixed(2)}px)`;
+          const activeAt = times[i];
+          const isActive = typeof activeAt === "number" && t >= activeAt - 0.06;
+          const prevActive = i > 0 && typeof times[i - 1] === "number" && t >= times[i - 1] - 0.06;
+          row.className = "item" + (isActive ? " active" : (i > 0 && prevActive ? " done" : ""));
+        });
+      },
+      dispose() {}
+    };
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  :root {
+    --bg: #3B2A20;
+    --ivory: #F9F7F0;
+    --beige: #E3CAB2;
+    --brown: #69523E;
+    --olive: #948923;
+  }
+  html, body { margin: 0; padding: 0; background: transparent; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  #bar-wrap { position: absolute; left: 54px; top: 0; width: 972px; height: 190px; }
+  #title-row { position: absolute; left: 0; top: 22px; width: 972px; height: 72px; display: flex; align-items: center; justify-content: center; gap: 16px; }
+  #title { color: var(--ivory); font-size: 50px; line-height: 1.1; letter-spacing: 2px; white-space: nowrap; }
+  .star { width: 30px; height: 30px; flex: 0 0 30px; opacity: 0.9; }
+  #underline { position: absolute; left: 50%; top: 90px; transform: translateX(-50%); width: 270px; height: 12px; }
+  #segments { position: absolute; left: 0; top: 122px; width: 972px; height: 14px; display: flex; gap: 10px; }
+  .seg { position: relative; flex: 1 1 0; height: 14px; border-radius: 7px; background: rgba(105,82,62,0.62); overflow: hidden; }
+  .seg > .fill { position: absolute; left: 0; top: 0; height: 14px; width: 0%; border-radius: 7px; background: var(--beige); opacity: 0.78; }
+  .seg.active > .fill { background: var(--olive); opacity: 1; }
+  .seg.active { box-shadow: 0 0 0 2px rgba(148,137,35,0.35); }
+  #labels { position: absolute; left: 0; top: 148px; width: 972px; height: 36px; display: flex; gap: 10px; }
+  .label { flex: 1 1 0; text-align: center; font-size: 25px; line-height: 1.15; color: var(--beige); opacity: 0.5; white-space: nowrap; letter-spacing: 0.5px; }
+  .label.done { opacity: 0.78; }
+  .label.active { opacity: 1; color: var(--ivory); }
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="bar-wrap">
+    <div id="title-row">
+      <svg class="star" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 2 C22 13, 27 18, 38 20 C27 22, 22 27, 20 38 C18 27, 13 22, 2 20 C13 18, 18 13, 20 2 Z" fill="#948923"/>
+      </svg>
+      <div id="title">钱到底去哪了？</div>
+      <svg class="star" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 4 C21.5 14, 26 18.5, 36 20 C26 21.5, 21.5 26, 20 36 C18.5 26, 14 21.5, 4 20 C14 18.5, 18.5 14, 20 4 Z" fill="none" stroke="#E3CAB2" stroke-width="2.2"/>
+      </svg>
+    </div>
+    <svg id="underline" viewBox="0 0 270 12" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M3 7 C 28 2, 46 11, 71 6 C 96 1, 114 11, 139 6 C 164 1, 182 11, 207 6 C 228 2, 248 8, 267 5" fill="none" stroke="#948923" stroke-width="3.5" stroke-linecap="round"/>
+    </svg>
+    <div id="segments"></div>
+    <div id="labels"></div>
+  </div>
+</div>
+<script type="module">
+  const chapters = [
+    { start: 0, end: 3.1, label: "开场" },
+    { start: 3.1, end: 77.2, label: "钱去哪了" },
+    { start: 77.2, end: 107.8, label: "周转率" },
+    { start: 107.8, end: 188.36, label: "5 个原因" },
+    { start: 188.36, end: 319.94, label: "国家出手" },
+    { start: 319.94, end: 367.9, label: "谁在挣钱" }
+  ];
+  export default function mount({ root, props }) {
+    const font = (props && props.fontFamily) || "LiKe JianJian Ti";
+    const setFont = () => {
+      root.style.fontFamily = `"${font}", "Noto Sans SC", sans-serif`;
+    };
+    setFont();
+    const segsEl = root.querySelector("#segments");
+    const labelsEl = root.querySelector("#labels");
+    const segs = [];
+    const labels = [];
+    chapters.forEach(() => {
+      const s = document.createElement("div");
+      s.className = "seg";
+      const f = document.createElement("div");
+      f.className = "fill";
+      s.appendChild(f);
+      segsEl.appendChild(s);
+      segs.push({ seg: s, fill: f });
+      const l = document.createElement("div");
+      l.className = "label";
+      labelsEl.appendChild(l);
+      labels.push(l);
+    });
+    chapters.forEach((c, i) => { labels[i].textContent = c.label; });
+    return {
+      update({ props }) { setFont(); },
+      render({ timeSeconds }) {
+        const t = Math.max(0, timeSeconds);
+        let active = 0;
+        for (let i = 0; i < chapters.length; i++) {
+          if (t >= chapters[i].start) active = i;
+        }
+        const ch = chapters[active];
+        const frac = Math.max(0, Math.min(1, (t - ch.start) / Math.max(0.001, ch.end - ch.start)));
+        for (let i = 0; i < chapters.length; i++) {
+          const isActive = i === active;
+          const isDone = i < active;
+          segs[i].seg.className = "seg" + (isActive ? " active" : "");
+          segs[i].fill.style.width = isDone ? "100%" : (isActive ? (frac * 100).toFixed(2) + "%" : "0%");
+          labels[i].className = "label" + (isActive ? " active" : (isDone ? " done" : ""));
+        }
+      },
+      dispose() {}
+    };
+  }
+</script>
+</body>
+</html>

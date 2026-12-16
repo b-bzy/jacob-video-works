@@ -1,0 +1,37 @@
+{
+  "name": "极简单线线稿",
+  "positioning": "近白纸 + 一条到底的单线丘陵 + 一块淡色场；最干净",
+  "best_for": [
+    "严肃观点",
+    "干货",
+    "访谈",
+    "长标题"
+  ],
+  "theme": {
+    "ink": "#22262C",
+    "ink2": "#5A6068",
+    "cream": "#FDFBF7",
+    "accent": "#7C8B96",
+    "board_fill": "#FFFFFF",
+    "board_head": "#FBFAF7",
+    "board_line": "#E7E3DA",
+    "board_text": "#2A2E34",
+    "board_num": "#8E97A2",
+    "board_sub": "#6E747C",
+    "board_rowline": "#EAE6DD",
+    "board_dots": [
+      "#BFC8D2",
+      "#BFC8D2",
+      "#BFC8D2"
+    ],
+    "veil": null
+  },
+  "font": "细宋（Songti SC Light）",
+  "prompt": {
+    "lineage": "minimal single-line illustration (极简线稿), one continuous 1-2px contour, editorial white space",
+    "light_color": "flat even light, no shading; paper #FBFAF6, line ink #30343A, one flat block #ACC4D0 at 16% opacity",
+    "material": "crisp thin line, no fill, no gradient, no shading, no texture except a whisper of paper grain",
+    "composition": "90% empty warm-white paper; ONE continuous hill contour crossing the lower third and one fainter echo below it; three tiny solid dots on the line; a large thin arc opening at the upper-right; ONE flat colour block only at the bottom-right (behind the figure); nothing at all in the left half above mid-height",
+    "negatives": "no people, no text, no colour fill, no gradient, no hatching, no cross-hatching, no sketch noise, no second motif, no watermark"
+  }
+}

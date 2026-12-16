@@ -1,0 +1,52 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "style": "ghibli",
+  "scene": "sea-island-v2",
+  "title": [
+    "B端产品第一步",
+    "先做自己的一人公司"
+  ],
+  "title_raw": "B端产品第一步先做自己的一人公司",
+  "title_source": "author",
+  "board": {
+    "type": "list",
+    "header": "OPC · 五步流程",
+    "rows": [
+      [
+        "01",
+        "选题",
+        "搜集·储存·筛选"
+      ],
+      [
+        "02",
+        "脚本",
+        "PEEL·五个要点"
+      ],
+      [
+        "03",
+        "拍摄",
+        "口播·分镜·素材"
+      ],
+      [
+        "04",
+        "剪辑",
+        "标题·封面·粗剪"
+      ],
+      [
+        "05",
+        "复盘",
+        "定位·数据·拆解"
+      ]
+    ]
+  },
+  "icons": [
+    "chatcut.png",
+    "dsh.png"
+  ],
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-海岛v2版"
+}

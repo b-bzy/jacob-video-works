@@ -1,0 +1,19 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "16x9",
+  "block_ratio": 3.56,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F3",
+  "crop": {
+    "x": 0.12,
+    "y": 0.4,
+    "w": 0.74,
+    "h": 0.37
+  },
+  "header": "OPC · 内容流水线",
+  "reason": "手动指定",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-U1白板版/final2-16x9/evidence_16x9.png",
+  "raw_evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-U1白板版/final2-16x9/evidence_raw_16x9.png",
+  "rebuilt": true,
+  "rebuild_model": "sensenova-u1-pro"
+}

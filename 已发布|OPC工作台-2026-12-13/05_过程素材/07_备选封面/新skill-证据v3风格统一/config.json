@@ -1,0 +1,38 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "style": "ghibli",
+  "title": [
+    "B端产品第一步",
+    "先做自己的一人公司"
+  ],
+  "title_raw": "B端产品第一步先做自己的一人公司",
+  "title_source": "author",
+  "board": {
+    "type": "diagram",
+    "shape": "loopline",
+    "header": "B端产品五步流程",
+    "content": {
+      "nodes": [
+        "选题",
+        "写脚本",
+        "拍摄",
+        "剪辑",
+        "复盘"
+      ],
+      "loop": {
+        "from": "复盘",
+        "to": "选题",
+        "label": "二创对标回填"
+      },
+      "footer": "先做自己的一人公司"
+    }
+  },
+  "scene": "forest-glade",
+  "icons": [],
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-证据v3风格统一"
+}

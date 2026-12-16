@@ -1,0 +1,85 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  html, body { margin: 0; padding: 0; background: transparent; }
+  #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: transparent; }
+  #art { position: absolute; left: 150px; top: 850px; width: 360px; height: 260px; transform-origin: 50% 50%; }
+  svg { width: 360px; height: 260px; overflow: visible; }
+  .line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .bar { fill: #E3CAB2; }
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="art">
+    <svg viewBox="0 0 360 260">
+      <path id="ring" class="line" d="M180 28 C 252 24, 316 74, 318 136 C 320 198, 258 238, 180 234 C 104 238, 42 198, 44 134 C 46 74, 106 30, 176 28 C 198 28, 232 36, 258 50" stroke="#E3CAB2" stroke-width="7" />
+      <rect id="bar1" class="bar" x="136" y="82" width="34" height="96" rx="12" />
+      <rect id="bar2" class="bar" x="190" y="82" width="34" height="96" rx="12" />
+      <path id="arrow" class="line" d="M86 212 C 60 224, 42 242, 32 256 M32 256 L58 250 M32 256 L36 228" stroke="#948923" stroke-width="5" />
+      <path id="spark" class="line" d="M300 44 L304 58 L318 62 L304 66 L300 80 L296 66 L282 62 L296 58 Z" stroke="#948923" stroke-width="4.5" />
+    </svg>
+  </div>
+</div>
+<script type="module">
+  const clamp01 = (x) => Math.max(0, Math.min(1, x));
+  const easeOut = (x) => 1 - Math.pow(1 - x, 3);
+  const easeIn = (x) => x * x * x;
+  const backOut = (x) => {
+    const c1 = 1.70158, c3 = c1 + 1;
+    return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+  };
+  export default function mount({ root, props }) {
+    let values = props || {};
+    const ring = root.querySelector("#ring");
+    const arrow = root.querySelector("#arrow");
+    const spark = root.querySelector("#spark");
+    const bars = [root.querySelector("#bar1"), root.querySelector("#bar2")];
+    const lined = [ring, arrow, spark];
+    const lens = lined.map((p) => {
+      const len = p.getTotalLength();
+      p.style.strokeDasharray = `${len}`;
+      p.style.strokeDashoffset = `${len}`;
+      return len;
+    });
+    let durationSeconds = 2.2;
+    function applyProps() { durationSeconds = Math.max(0.8, Number(values.durationSeconds ?? 2.2)); }
+    applyProps();
+    return {
+      update({ props }) { values = props || {}; applyProps(); },
+      render({ timeSeconds }) {
+        const t = Math.max(0, timeSeconds);
+        const dur = durationSeconds;
+        const outStart = Math.max(0, dur - 0.30);
+        const exit = t > outStart ? easeIn(clamp01((t - outStart) / 0.30)) : 0;
+        const art = root.querySelector("#art");
+        const pop = easeOut(clamp01(t / 0.34));
+        const scale = 0.76 + 0.24 * pop - 0.04 * exit;
+        const ty = (1 - pop) * 18 - exit * 12;
+        const wob = Math.sin(t * 2.4) * 0.9 * pop;
+        art.style.opacity = String(clamp01(pop * 1.25) * (1 - exit));
+        art.style.transform = `translateY(${ty.toFixed(2)}px) scale(${scale.toFixed(4)}) rotate(${(1.5 + wob).toFixed(2)}deg)`;
+        const starts = [0.04, 0.30, 0.42];
+        const durs = [0.52, 0.28, 0.30];
+        lined.forEach((p, i) => {
+          const p0 = easeOut(clamp01((t - starts[i]) / durs[i]));
+          p.style.strokeDashoffset = `${lens[i] * (1 - p0)}`;
+          p.style.opacity = String(1 - exit);
+        });
+        bars.forEach((bar, i) => {
+          const p0 = clamp01((t - (0.22 + i * 0.09)) / 0.36);
+          const s = backOut(p0);
+          bar.style.opacity = String(clamp01(p0 * 2) * (1 - exit));
+          bar.style.transformBox = "fill-box";
+          bar.style.transformOrigin = "50% 60%";
+          bar.style.transform = `scale(${(0.5 + 0.5 * s).toFixed(3)})`;
+        });
+      },
+      dispose() {}
+    };
+  }
+</script>
+</body>
+</html>

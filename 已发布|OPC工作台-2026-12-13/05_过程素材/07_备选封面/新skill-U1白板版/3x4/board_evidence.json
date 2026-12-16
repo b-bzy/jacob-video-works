@@ -1,0 +1,19 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "3x4",
+  "block_ratio": 1.106,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F6",
+  "crop": {
+    "x": 0.16,
+    "y": 0.03,
+    "w": 0.56,
+    "h": 0.9
+  },
+  "header": "OPC · 五步流程",
+  "reason": "手动指定",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-U1白板版/3x4/evidence_3x4.png",
+  "raw_evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-U1白板版/3x4/evidence_raw_3x4.png",
+  "rebuilt": true,
+  "rebuild_model": "sensenova-u1-pro"
+}

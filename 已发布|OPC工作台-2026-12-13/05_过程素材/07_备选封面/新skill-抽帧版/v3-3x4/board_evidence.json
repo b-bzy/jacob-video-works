@@ -1,0 +1,16 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "3x4",
+  "block_ratio": 1.728,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F7",
+  "crop": {
+    "x": 0.48500000000000004,
+    "y": 0.23000000000000004,
+    "w": 0.5149999999999999,
+    "h": 0.53
+  },
+  "header": "",
+  "reason": "黑底霓虹折线图展示复盘数据变化，直接证明数据复盘主题。",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-抽帧版/v3-3x4/evidence_3x4.png"
+}

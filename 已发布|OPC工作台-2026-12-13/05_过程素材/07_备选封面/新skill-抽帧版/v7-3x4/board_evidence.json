@@ -1,0 +1,16 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "3x4",
+  "block_ratio": 1.241,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F3",
+  "crop": {
+    "x": 0.1,
+    "y": 0.08,
+    "w": 0.6,
+    "h": 0.86
+  },
+  "header": "",
+  "reason": "手动指定",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-抽帧版/v7-3x4/evidence_3x4.png"
+}

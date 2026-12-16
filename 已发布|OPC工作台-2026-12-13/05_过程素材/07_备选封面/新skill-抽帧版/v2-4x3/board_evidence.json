@@ -1,0 +1,16 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "4x3",
+  "block_ratio": 2.282,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F2",
+  "crop": {
+    "x": 0.23000000000000004,
+    "y": 0.27,
+    "w": 0.77,
+    "h": 0.6
+  },
+  "header": "Peel结构",
+  "reason": "这个面板把口播脚本拆成五个可执行步骤，直接证明视频在讲内容生产方法。",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-抽帧版/v2-4x3/evidence_4x3.png"
+}

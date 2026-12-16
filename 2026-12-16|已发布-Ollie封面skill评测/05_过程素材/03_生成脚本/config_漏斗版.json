@@ -1,0 +1,51 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/制作中|Ollie封面skill评测-2026-12-16/02_视频文件/横屏成片_8分36秒_v2.mp4",
+  "style": "ghibli",
+  "title": [
+    "同是做封面",
+    "出图差在哪"
+  ],
+  "title_raw": "同是做封面出图差在哪",
+  "title_source": "author",
+  "board": {
+    "type": "diagram",
+    "shape": "funnel",
+    "header": "cover skill 架构拆解",
+    "content": {
+      "top": [
+        "口播视频",
+        "多模态抽帧"
+      ],
+      "bands": [
+        "图生图调优",
+        "脚本加IP与标题",
+        "测试脚本验收"
+      ],
+      "leak": {
+        "label": "跳过验收",
+        "note": "出图效果不稳"
+      },
+      "side": [
+        {
+          "label": "Agent 模式",
+          "note": "订阅自带生图"
+        },
+        {
+          "label": "脚本模式",
+          "note": "调 API 聚合站"
+        }
+      ],
+      "footer": "架构才是真差距"
+    }
+  },
+  "scene": "valley-river",
+  "icons": [
+    "dsh.png"
+  ],
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/制作中|Ollie封面skill评测-2026-12-16/03_封面文件"
+}

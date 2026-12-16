@@ -1,0 +1,129 @@
+{
+  "task_type": "video_cover",
+  "selected_frame": {
+    "label": "candidate_06",
+    "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_06_217.00s.jpg",
+    "timestamp": "217.00",
+    "score": 9,
+    "reason": "这一帧是整段视频里结构最完整的一屏流程稿：左侧三个大字分区（素材拍摄 / 成品制作 / 数据复盘）层级清楚，右侧对应的编号子步骤也最整齐，最能证明“先梳理工作流程”这个主题，而且画中画人物只剩右边缘极小一条，最容易被干净擦除。它不是强视觉画廊，但信息结构饱满，适合重建成编辑级流程卡片。"
+  },
+  "backup_frames": [
+    {
+      "label": "candidate_05",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_05_242.00s.jpg",
+      "reason": "同样展示素材拍摄 / 成品制作 / 数据复盘三段结构，版面更空一点，但底部字幕条更宽、遮挡内容更多。"
+    },
+    {
+      "label": "candidate_03",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_03_146.00s.jpg",
+      "reason": "口播 / vlog / 录屏的拍摄形式与脚本 Peel 结构同屏，证据更密，但右上人物画中画更大，清洗成本更高。"
+    },
+    {
+      "label": "candidate_02",
+      "path": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/oil-cover版/原片_无封面首帧.oil-cover/frames/candidate_02_109.00s.jpg",
+      "reason": "选题 + 脚本两块流程同时出现，主题对，但顶栏工具条与字幕条压住内容，版心偏挤。"
+    }
+  ],
+  "content_attribution": {
+    "main_topic": "B端产品视角的一人公司内容工作流：先梳理自己的自媒体工作流程，再做产品",
+    "main_product": "自建的 OPC 一人公司内容工作台（自媒体工作流文档，非商业软件）",
+    "host_interface": "线上白板 / 文档形式的流程稿（五步内容工作流）",
+    "supporting_brands": []
+  },
+  "title": {
+    "main": "B端产品第一步 先做自己的一人公司",
+    "line_breaks": [
+      "B端产品第一步",
+      "先做自己的一人公司"
+    ],
+    "subtitle": ""
+  },
+  "logo_plan": {
+    "outside_logo_or_mark": "",
+    "source": "",
+    "reason": "No verified logo reference matched the primary title/topic; keep identity text-and-UI-only."
+  },
+  "creator_portrait_plan": {
+    "enabled": false,
+    "mode": "none",
+    "placement": "none"
+  },
+  "color_plan": {
+    "base": "精致艺术画廊暖瓷白 #FAF8F5，叠细腻画廊纸张微肌理与极细建筑微网格",
+    "gradient_source": "薄雾青瓷 soft mist-celadon + 浅烟蓝灰 dusty slate-blue，取自流程稿与白板界面的低饱和冷调，做成无形边界的抽象水彩雾气晕染",
+    "accent": "焦点词「一人公司」后方的柔边淡彩底带用薄雾青瓷 #DAE8E2，第二行下方细笔刷下划线用同系低饱和烟青，绝不使用默认高饱和纯蓝",
+    "text_colors": "主标题全部字符 100% 纯深炭黑 #111827（零蓝字、零彩字）；小号词标与卡片内文字同为 #111827，卡片内辅助线为极浅灰"
+  },
+  "screenshot_distillation": {
+    "keep": [
+      "五步内容工作流这条主干：选题、脚本、拍摄、成品、复盘",
+      "「先把工作流程梳理出来」这个核心结论（作为卡片顶部的超大主结论）",
+      "分区层级感（大字段 + 对应步骤并列）转化为一条横向流程带",
+      "文档 / 白板这一承载形态，重建为干净现代文档窗口"
+    ],
+    "remove": [
+      "右上角真人画中画与右边缘人物残影",
+      "底部蓝色长字幕条与全部口播字幕文字",
+      "顶部白板工具栏图标、幻灯片缩略图条、页码 47%/69%",
+      "左侧被裁切的半截说明文字与「从B端产品视角看自媒体的全流程」小字",
+      "所有密麻小号正文、Peel 结构长句、时间戳、路径、水印与通知",
+      "任何网址域名与定价 / 货币字样"
+    ],
+    "rebuild_as": "干净现代文档窗口内的编辑级流程卡片：卡片顶部一行超大核心结论「先梳理流程」，其下一条横向五步流程带「选题 脚本 拍摄 成品 复盘」，细发丝线分隔，零图标、零绿勾、零编号清单、零正文段落",
+    "reason": "原帧是长文流程稿，直接复刻会变成缩略图不可读的密麻正文墙；按规范必须替换为编辑级要点 / 结论高光卡片，让 0.5 秒先看到「一人公司内容工作流共五步」这个结果。"
+  },
+  "visual_communication": {
+    "one_glance_subject": "一条清晰可读的五步内容工作流：选题 → 脚本 → 拍摄 → 成品 → 复盘，上方压着一句超大结论「先梳理流程」",
+    "primary_evidence": "卡片内横向五步流程带（大号字、发丝线分隔、微箭头）",
+    "supporting_evidence": [
+      "卡片顶部超大结论「先梳理流程」",
+      "极简窗口顶栏上的「OPC 内容工作流」小字",
+      "卡片下方一条极浅的进展细线暗示五步推进"
+    ],
+    "sacrifice_if_crowded": [
+      "窗口顶栏文字可缩到极小或只留一条干净细线",
+      "卡片下方进展细线可整个删除",
+      "任何被裁切的分区小标题与解释性小字全部丢弃"
+    ],
+    "primary_evidence_share": "55%-75% of the screen content area",
+    "phone_feed_readability_note": "五步词每个字都必须在手机缩略图下清晰可辨；结论「先梳理流程」只作为第二层，绝不与五步流程带争夺面积，主标题永远最抢眼。"
+  },
+  "cover_direction_markdown": "## 封面方向\n\n- **画幅**：3:4 竖版（小红书 / 960x1280）、4:3 横版（B 站首页主封面 / 1280x960）、16:9 横版（B 站个人空间伴随版 / 1280x704）。\n- **一眼主语**：五步内容工作流（选题 → 脚本 → 拍摄 → 成品 → 复盘），上方压一条超大结论「先梳理流程」。\n- **屏幕物件**：一个轻微 3D 倾斜的干净现代文档窗口，约 85%-92% 可见，右下被画布裁切，左上窗口边缘完整，顶栏极简无网址无价格。\n- **标题**：两行制 —— 「B端产品第一步」/「先做自己的一人公司」，100% 纯深炭黑 #111827 高对比编辑感中文展示衬线，紧行距，字号按 7 字 / 9 字的字数做到最大铺满安全区宽度，标题下方不留空荡空洞。\n- **焦点高亮**：仅「一人公司」四个字后方一道薄雾青瓷 #DAE8E2 柔边手绘淡彩底带；第二行下方一条同系低饱和细笔刷下划线。\n- **品牌锚点**：主标题上方纯文字小词标「OPC 内容工作流」，零图标、零平台胶囊。\n- **背景**：暖瓷白画廊纸感 + 极细建筑微网格 + 薄雾青瓷 / 浅烟蓝灰抽象水彩雾气晕染覆盖 30%-45%，零具象山水、零 SaaS 光球。\n- **人物**：彻底无人，源帧画中画人物与字幕条全部擦除。",
+  "prompts": {
+    "3x4": {
+      "size": "960x1280",
+      "prompt": "One complete person-free editorial ads-marketing cover, single pass. Xiaohongshu exact 3:4 portrait, 960×1280. Use Image 1 only as selected real-screen evidence (whiteboard workflow document); evidence only, never copy whole page. No logo image supplied: do not draw, invent or imply any icon, emblem, badge or symbol. Theme: build your own one-person-company content workflow before a B2B product. Zero humans: no face, portrait, avatar, webcam bubble, mascot, character, silhouette or empty portrait placeholder.\n\nTitle exact “B端产品第一步\\n先做自己的一人公司”, exactly 2 lines. Typography: high-contrast editorial Chinese display serif, heavy sculpted vertical strokes, crisp thin horizontals, tight leading, upper zone; line 1 = 7 chars, line 2 = 9; each line 92–96% safe width, line 2 fills full safe width at max scale; title block is dominant first anchor, no awkward void beneath. All headline glyphs 100% pure deep charcoal #111827; no blue/cobalt/red/green/amber/purple ink, no gradient, outline, bevel or glow. Above headline, same left title grid: only small refined text-only wordmark “OPC 内容工作流”, deep charcoal; no icon, emblem, emblem-like mark or platform pills.\n\nExactly one focal highlight: soft feathered low-saturation semi-transparent hand-brushed pale mist-celadon #DAE8E2 behind four-character “一人公司” in line 2, hugging glyphs; no hard border, solid rectangle, pill, bordered box or fluorescent yellow block; glyphs stay 100% #111827 razor-sharp. One thin low-saturation hand-painted brush underline under line 2, muted slate-celadon echoing that wash; never pure blue, never thick bar.\n\nBackground: full-canvas refined fine-art gallery light #FAF8F5, subtle tactile paper grain, ultra-fine architectural micro-grid; delicate airy abstract watercolor/pigment mist washes in 1–2 low-sat hues soft mist-celadon + dusty slate-blue, sampled from whiteboard, blooming at edges/behind showcase across 30–45% canvas. Abstract non-figurative color-field mist ONLY: zero mountains, hills, ridges, horizon, pines, trees, branches, leaves, foliage, lakes, water reflections, clouds, landscape, Chinese ink scenery; zero SaaS radial orbs, circular purple-orange-blue blobs, smooth plastic template gradients, flat white, fluorescent blue, neon purple-cyan corner glow, dirty yellow or rainbow.\n\nLower canvas: one clean modern document window, subtle 5–8° 3D perspective slightly from one side, 85–92% visible, right/bottom clipped by canvas border, top-left corner crisp; header minimal bar only small text “OPC 内容工作流”; no address bar, URL, domain, pricing or currency. Keep canvas around window clean: no frosted bars, translucent rectangles, shards, random geometric blocks, extra device frame or second container.\n\nInside window rebuild, replace raw prose, don’t copy: clean editorial workflow card. Immediate top: oversized crisp deep-charcoal verdict “先梳理流程”. Directly beneath: one horizontal strand, five large crisp labels “选题 脚本 拍摄 成品 复盘”, thin hairlines/tiny arrows; strand = one-glance subject 55–75% card content, verdict second layer; tiny header wordmark + verdict under 25% card area. If crowded, delete header/progress line, not shrink labels. No icons, green checks, 01-02-03, fake macOS checklist, copied prose, dense tiny text or small-print tables. Delete evidence: webcam bubble, person sliver, blue subtitle bar, all subtitles, toolbar icons, thumbnails, page/percentage readouts, cropped half-sentences, timestamps, file paths, notifications, watermarks, noisy lines.\n\nScreen/contact shadow only: 0 18px 44px rgba(30,35,40,.10) + 0 4px 12px rgba(30,35,40,.06) under screen for grounded depth; no heavy black or neon.\n\nAvoid: humans/avatars; colored/blue/cobalt headline glyphs; duplicated brand text beside mark; figurative landscape/mountains/trees/leaves/lakes/clouds/ink scenery; SaaS orbs/glow blobs; frosted bars/translucent shards; invented logo icon/symbol; platform icon pills; URL/domain; pricing/currency; dense tiny text wall; fake macOS green-check numbered checklist; flat white; fluorescent yellow highlighter; solid rectangle/pill around title; dirty yellow; comic ticks; thin weak hairline font; giant faded watermark; hashtags.\n\nGuards: render only the locked title, each word only as often as in it; highlight existing glyphs only, no extra title word in chip/badge/decoration; if an emphasized phrase crosses a line break, style existing fragments in place. No verified logo reference: only text-only wordmark or minimal uppercase category kicker above title; strictly no icon/symbol/emblem/badge/invented mark next to/above text; do not turn Xiaohongshu/Bilibili/Douyin into exterior icon pills; use exact product-name text/UI evidence. Headline ink: 100% #111827, zero colored headline; at most one focal word with only soft feathered low-sat translucent pastel wash behind pure black glyphs. Screen cleanup: preserve selected frame’s rich visual layout intact while cleanly erasing ALL browser/sub-card domain URLs (ZERO .org/.com/.app/http text in any address bar) and ALL corner pricing/currency figures/purchase copy (ZERO ¥/$/元/99元/¥268/$39/买断), replacing erased price corners with clean whitespace or pure visual showcase continuation.",
+      "negative_prompt": ""
+    },
+    "4x3": {
+      "size": "1280x960",
+      "prompt": "Title text: \"B端产品第一步 先做自己的一人公司\" with exact line breaks \"B端产品第一步\\n先做自己的一人公司\".\nUse case: ads-marketing. Asset type: exact 4:3 horizontal primary cover for Bilibili homepage recommendation, 1280x960, one complete final image generated in a single pass.\n\nInput images: Image 1 is the selected real screen evidence frame (a whiteboard workflow document). Use it only as evidence, never copy it as a whole page. No logo image is supplied — do not draw, invent or imply any icon, emblem or badge.\n\nPrimary request: design one complete person-free editorial cover about building your own one-person-company content workflow before building a B2B product. The final image must contain zero humans: no face, no creator portrait, no avatar, no webcam bubble, no mascot, no character, no silhouette.\n\nLayout: left headline column occupies about 54%-58% of the canvas width and is vertically balanced; the tilted screen object occupies the right side and may slightly overlap the headline zone.\n\nBrand anchor: above the headline, on the same left grid, only a small refined text-only wordmark \"OPC 内容工作流\" in deep charcoal, no icon beside it, no emblem, no platform pills.\n\nHeadline: main title exactly \"B端产品第一步 先做自己的一人公司\", set in exactly 2 lines — line 1 \"B端产品第一步\", line 2 \"先做自己的一人公司\". Typography: high-contrast editorial Chinese display serif with heavy sculpted vertical strokes and crisp thin horizontals, tight line spacing around 1.05-1.15. Each line spans about 92%-96% of the left headline column, so line 2's nine characters stretch across the full column at the largest scale the character count allows, and the stacked title block fills roughly 62%-72% of the left column height with no empty void below and no shrinking to fit other elements. EVERY headline character must be 100% pure deep charcoal #111827 — strictly no blue text, no cobalt, red, green, amber or purple ink on any headline glyph, no gradient, no outline, no glow.\n\nFocal highlight and finishing stroke: exactly one focal highlight — a soft feathered, low-saturation, semi-transparent hand-brushed pastel wash of pale mist-celadon #DAE8E2 directly behind the four characters \"一人公司\" in line 2, hugging the glyph shapes with soft edges, not a solid rectangle, not a pill capsule, not a bordered box, not a fluorescent yellow highlighter; the glyphs stay 100% pure #111827 and crisp. Add one thin low-saturation hand-painted brush underline under line 2 in muted slate-celadon — never default pure blue, never a thick bar.\n\nMandatory visible background: full-canvas refined fine-art gallery light surface (#FAF8F5) with subtle tactile fine-art gallery paper grain, an ultra-fine architectural micro-grid, and delicate airy abstract watercolor/pigment mist washes of 1-2 cohesive low-saturation hues (soft mist-celadon and dusty slate-blue, sampled from the whiteboard document) gently blooming along the edges and behind the showcase across 30%-45% of the canvas — strictly abstract non-figurative color-field mist wash ONLY: ZERO mountains, ZERO hills, ZERO ridges, ZERO horizon lines, ZERO pine trees, ZERO trees, ZERO branches/leaves/foliage, ZERO lakes or water reflections, ZERO clouds, ZERO literal landscape or traditional Chinese ink-painting scenery; AND ZERO generic SaaS radial gradient orbs, ZERO circular purple/orange/blue glow blobs, ZERO smooth plastic SaaS template gradients, ZERO dead flat plain white canvas, ZERO harsh fluorescent blue or neon purple-cyan corner glow, ZERO dirty yellow tint, ZERO full-spectrum rainbow.\n\nScreen object: one clean modern document window on the right, tilted in a subtle 5-8 degree 3D perspective as if seen slightly from one side, about 85%-92% visible with its right and bottom edges clipped by the canvas border, top-left window edge crisp, header a clean minimal bar with only the small text \"OPC 内容工作流\", no address bar, zero URL or domain text, zero pricing or currency figures anywhere in the image. Keep the empty canvas around the window strictly clean: no floating frosted-glass bars, no translucent rectangles or shards, no random geometric blocks, no extra device frame or second container.\n\nScreenshot distillation plan (rebuild, do not copy): inside the window, completely replace the raw long prose workflow document with a clean editorial workflow card. At the immediate top of the card sits one oversized core verdict \"先梳理流程\" in large crisp deep-charcoal type; directly beneath it one horizontal workflow strand of five large crisp step labels \"选题 脚本 拍摄 成品 复盘\" separated by thin hairlines and tiny arrows. That five-step strand is the one-glance subject; the verdict is the second layer. No icons, no green checkmarks, no numbered \"01 / 02 / 03\" checklist card, no fake macOS checklist window, no copied prose paragraphs, no dense tiny body text. Delete everything else from the evidence frame: webcam portrait bubble at top right and person sliver at the right edge, blue subtitle bar and all spoken subtitles, whiteboard toolbar icons, slide thumbnails, page numbers, cropped half-sentences at the left edge, timestamps, paths, notifications, watermarks and every tiny noisy line.\n\nVisual communication: primary evidence is the five-step workflow strand taking 55%-75% of the card content area; supporting elements are the oversized verdict above it and the tiny header wordmark, together under 25% of the card area; if space is tight, drop the header text and any progress line before ever shrinking the five step labels.\n\nShadow plan: the screen object only, clean light graphite shadow close to 0 18px 44px rgba(30,35,40,0.10) plus a soft contact shadow close to 0 4px 12px rgba(30,35,40,0.06).\n\nAvoid: any human or avatar, colored headline text, blue or cobalt headline glyphs, duplicated brand text beside a mark, figurative landscape background, mountains, trees, leaves, lakes, clouds, ink-painting scenery, SaaS radial gradient orbs or circular purple/orange/blue glow blobs, floating frosted-glass bars or translucent decorative shards in the empty canvas, invented logo icon or symbol, unrequested platform icon pills, browser URL or domain text, pricing or currency figures, dense tiny unreadable text wall, fake macOS checklist window with green-check numbered bullets, dead flat plain white canvas, fluorescent yellow highlighter block, solid opaque rectangle or pill capsule around title text, dirty yellow tint, comic impact ticks, thin weak hairline font, giant faded watermark, hashtags.\nTitle rendering guard: render only the locked title text, with each word appearing only as often as in that title. Apply highlights to existing title glyphs; do not add another copy of a title word in a chip, badge, or decoration. If an emphasized phrase crosses a title line break, style its existing fragments in place. Product identity guard: no verified product logo reference is supplied. Use ONLY text-only brand wordmark or minimal uppercase category kicker above the title — STRICTLY NO icon, NO symbol, NO emblem, NO badge, and NO invented logo mark next to or above the text. Do not promote secondary platforms mentioned in the transcript (such as Xiaohongshu, Bilibili, or Douyin) into exterior icon pills below the title. Use exact product-name text and real UI evidence for identity. Headline ink guard: keep 100% of main headline characters pure deep charcoal (#111827) — STRICTLY NO colored headline text (ZERO blue, cobalt, red, green, amber, or purple ink on any headline glyphs); highlight at most ONE focal word using ONLY a soft feathered low-saturation translucent pastel wash behind the pure black glyphs.",
+      "negative_prompt": ""
+    },
+    "16x9": {
+      "size": "1280x704",
+      "prompt": "Title text: \"B端产品第一步 先做自己的一人公司\" with exact line breaks \"B端产品第一步\\n先做自己的一人公司\".\n16:9 horizontal Bilibili personal-space companion cover, 1280x704, one complete final image, single pass, ads-marketing. Title exactly \"B端产品第一步\\n先做自己的一人公司\" (line1 \"B端产品第一步\"; line2 \"先做自己的一人公司\"). Image1 = selected real screen evidence (whiteboard workflow doc); evidence only, never copy whole page. No logo supplied: no drawn/invented/implied icon, emblem, badge. Person-free editorial: build own one-person-company content workflow before B2B product; zero humans (no face/portrait/avatar/webcam bubble/mascot/character/silhouette).\n\nLayout: left headline column 44%-50% width; tilted screen object right, slight overlap; extra width extends calm background/card only, no decorative objects. Brand anchor above headline, same left grid: only small refined text-only wordmark \"OPC 内容工作流\", deep charcoal; no icon/emblem/platform pills. Headline font: high-contrast editorial Chinese display serif, heavy sculpted verticals, crisp thin horizontals, line spacing 1.05-1.15; lines 92%-96% left column; line2's nine chars fill column at max scale count allows; title block 62%-72% height, no void beneath. Every glyph pure #111827; no blue/cobalt/red/green/amber/purple ink/gradient/outline/glow. Exactly one focal highlight: soft feathered low-saturation semi-transparent hand-brushed pastel wash #DAE8E2 pale mist-celadon behind four chars \"一人公司\" line2, soft-edged follows glyphs, not rectangle/pill/bordered box/fluorescent yellow; glyphs pure #111827 razor sharp. One thin low-saturation hand-painted brush underline under line2 in muted slate-celadon, never pure blue.\n\nBackground: full-canvas refined fine-art gallery light surface #FAF8F5, subtle paper grain, ultra-fine architectural micro-grid, delicate airy abstract watercolor/pigment mist washes of 1-2 cohesive low-saturation hues (soft mist-celadon/dusty slate-blue sampled from doc) blooming along edges/behind showcase over 30%-45% canvas. Abstract non-figurative color-field mist ONLY: zero mountains/hills/ridges/horizon/pine trees/trees/branches/leaves/foliage/lakes/water reflections/clouds/literal landscape/Chinese ink scenery; zero generic SaaS radial gradient orbs/circular purple-orange-blue glow blobs/smooth plastic SaaS template gradients/dead flat plain white/harsh fluorescent blue or neon purple-cyan corner glow/dirty yellow tint/full-spectrum rainbow.\n\nScreen object: one clean modern document window, subtle 5-8 degree 3D perspective slightly from one side, 85%-92% visible, right/bottom clipped by canvas border, top-left edge crisp; header clean minimal bar with only small text \"OPC 内容工作流\"; no address bar/URL/domain/pricing/currency anywhere. Canvas around window strictly clean: no floating frosted-glass bars/translucent rectangles/shards/random geometric blocks/second container.\n\nScreenshot distillation (rebuild, not copy): inside window replace raw long prose workflow doc with clean editorial workflow card. Immediate top: oversized verdict \"先梳理流程\", large crisp deep-charcoal; beneath one horizontal strand of five large crisp labels \"选题 脚本 拍摄 成品 复盘\" separated by thin hairlines/tiny arrows. Five-step strand = one-glance subject; verdict second layer. No icons/green checkmarks/numbered \"01 / 02 / 03\"/fake macOS checklist/copied prose/dense tiny body text. Delete: webcam bubble top right/person sliver right edge/blue subtitle bar/spoken subtitles/whiteboard toolbar icons/slide thumbnails/page numbers/cropped half-sentences left edge/timestamps/paths/notifications/watermarks/tiny noisy lines.\n\nVisual: primary evidence = five-step strand, 55%-75% card content area; oversized verdict + tiny header wordmark under 25% card area; if crowded, delete header text/progress line before ever shrinking five labels. Shadow: screen object only, clean light graphite close to 0 18px 44px rgba(30,35,40,0.10) + soft contact 0 4px 12px rgba(30,35,40,0.06).\n\nAvoid: humans/avatars; colored headline text; blue/cobalt glyphs; duplicated brand text beside mark; figurative landscape; mountains/trees/leaves/lakes/clouds/ink scenery; SaaS radial orbs/circular purple/orange/blue glow blobs; floating frosted bars/translucent shards in empty canvas; invented logo icon/symbol; unrequested platform pills; browser URL/domain; pricing/currency; dense tiny text wall; fake macOS green-check numbered checklist; flat plain white; fluorescent yellow highlighter; solid opaque rectangle/pill around title; dirty yellow tint; comic impact ticks; thin weak hairline font; giant faded watermark; hashtags.\n\nTitle guard: only locked title; each word only as often as in title; highlight existing glyphs only; no duplicate title word in chip/badge/decoration; if emphasis crosses line break, style existing fragments in place. Product identity guard: no verified product logo supplied; use ONLY text-only wordmark or minimal uppercase category kicker above title—no icon/symbol/emblem/badge/invented logo mark near/above text; do not promote secondary platforms (Xiaohongshu, Bilibili, Douyin) into exterior icon pills below title; exact product-name text + real UI evidence for identity. Headline ink guard: 100% headline pure #111827—zero colored text (blue/cobalt/red/green/amber/purple); highlight at most ONE focal word with ONLY soft feathered low-saturation translucent pastel wash behind pure black glyphs.\nTitle rendering guard: render only the locked title text, with each word appearing only as often as in that title. Apply highlights to existing title glyphs; do not add another copy of a title word in a chip, badge, or decoration. If an emphasized phrase crosses a title line break, style its existing fragments in place. Headline ink guard: keep 100% of main headline characters pure deep charcoal (#111827) — STRICTLY NO colored headline text (ZERO blue, cobalt, red, green, amber, or purple ink on any headline glyphs); highlight at most ONE focal word using ONLY a soft feathered low-saturation translucent pastel wash behind the pure black glyphs.",
+      "negative_prompt": ""
+    }
+  },
+  "quality_checklist": [
+    "画幅是否严格为 exact 3:4 / 4:3 / 16:9，且 4:3 与 16:9 分别独立生成、不作为同一张裁切。",
+    "主标题是否为「B端产品第一步 / 先做自己的一人公司」两行原样断行，字号巨大到手机缩略图一眼看清，且下方不留大片空洞。",
+    "主标题每个字是否 100% 纯深炭黑 #111827，确认零蓝字、零彩字、零描边发光。",
+    "是否只有「一人公司」一处柔边淡彩底带高亮（薄雾青瓷 #DAE8E2），没有实心矩形、胶囊框、荧光黄块。",
+    "第二行下方是否只有一条低饱和细笔刷下划线，且没有默认高饱和纯蓝。",
+    "标题上方是否只有纯文字词标「OPC 内容工作流」，确认零图标、零徽章、零平台胶囊。",
+    "是否完全没有人物：无脸、无头像、无画中画气泡、无吉祥物、右边缘人物残影是否被彻底清除。",
+    "屏幕物件是否轻微 5-8 度透视倾斜、约 85%-92% 可见、右下被画布裁切、左上窗口边缘完整。",
+    "卡片内是否只有顶部超大结论「先梳理流程」+ 横向五步流程带，确认零绿勾清单、零 01/02/03 编号清单、零密麻正文段落墙、零乱码小字。",
+    "是否彻底无网址域名（.com/.org/.app/http）、无定价与货币字样（¥ / $ / 元 / 买断）。",
+    "背景是否为画廊暖瓷白纸感 + 极细建筑微网格 + 薄雾青瓷/浅烟蓝灰抽象水彩雾气，覆盖 30%-45%，确认零山水树木枝叶湖面云团、零塑料 SaaS 圆形渐变光球、零死白平涂、零泛黄脏底。",
+    "屏幕周围空白画布是否彻底干净，没有悬浮磨砂玻璃条、半透装饰片或随机几何块。",
+    "阴影是否只有浅石墨投影 + 轻接触阴影，没有厚重黑影与霓虹发光。",
+    "整体气质是否左侧标题绝对主导、屏幕证据清晰可读，符合编辑级画廊封面而不是 SaaS 模板或清单卡片。"
+  ],
+  "script_postprocess_notes": [
+    "16x9: locked exact title text in generation prompt.",
+    "16x9: backfilled pure-black headline ink guard."
+  ]
+}

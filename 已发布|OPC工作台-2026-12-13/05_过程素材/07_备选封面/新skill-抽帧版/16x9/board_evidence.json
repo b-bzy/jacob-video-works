@@ -1,0 +1,16 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "16x9",
+  "block_ratio": 2.284,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F3",
+  "crop": {
+    "x": 0.14,
+    "y": 0.12000000000000001,
+    "w": 0.8099999999999999,
+    "h": 0.63
+  },
+  "header": "脚本/口播稿",
+  "reason": "该块以标题加五个编号要点完整呈现视频脚本的结构模板，是这段内容创作流程中最能一眼看懂的成果面板。",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-抽帧版/16x9/evidence_16x9.png"
+}

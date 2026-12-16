@@ -1,0 +1,32 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "style": "ghibli",
+  "scene": "sea-island-v2",
+  "title": [
+    "B端产品第一步",
+    "先做自己的一人公司"
+  ],
+  "title_raw": "B端产品第一步先做自己的一人公司",
+  "title_source": "author",
+  "board": {
+    "type": "evidence",
+    "frame": "window",
+    "header": "OPC 内容工作流",
+    "images": {
+      "4x3": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-编辑卡版/4x3/evidence_4x3.png",
+      "3x4": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-编辑卡版/3x4/evidence_3x4.png",
+      "16x9": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-编辑卡版/16x9/evidence_16x9.png"
+    }
+  },
+  "portrait": {
+    "scale": 0.375,
+    "pos": "br"
+  },
+  "icons": [],
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-编辑卡版"
+}

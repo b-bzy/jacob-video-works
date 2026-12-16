@@ -1,0 +1,74 @@
+{
+  "scan_fps": 1.0,
+  "sampled": 333,
+  "usable": 333,
+  "buckets": 8,
+  "picked": [
+    27.0,
+    66.0,
+    124.0,
+    146.0,
+    201.0,
+    217.0,
+    251.0,
+    296.0
+  ],
+  "detail": [
+    {
+      "ts": 27.0,
+      "sharp": 1762.3,
+      "mean": 226.9,
+      "std": 59.5,
+      "usable": true
+    },
+    {
+      "ts": 66.0,
+      "sharp": 1944.3,
+      "mean": 234.2,
+      "std": 49.1,
+      "usable": true
+    },
+    {
+      "ts": 124.0,
+      "sharp": 2061.1,
+      "mean": 228.4,
+      "std": 59.1,
+      "usable": true
+    },
+    {
+      "ts": 146.0,
+      "sharp": 2222.1,
+      "mean": 225.9,
+      "std": 60.3,
+      "usable": true
+    },
+    {
+      "ts": 201.0,
+      "sharp": 2250.8,
+      "mean": 224.3,
+      "std": 60.5,
+      "usable": true
+    },
+    {
+      "ts": 217.0,
+      "sharp": 2540.2,
+      "mean": 233.9,
+      "std": 51.2,
+      "usable": true
+    },
+    {
+      "ts": 251.0,
+      "sharp": 2379.9,
+      "mean": 202.0,
+      "std": 89.2,
+      "usable": true
+    },
+    {
+      "ts": 296.0,
+      "sharp": 2272.8,
+      "mean": 227.1,
+      "std": 59.2,
+      "usable": true
+    }
+  ]
+}

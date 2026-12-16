@@ -1,0 +1,16 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "3x4",
+  "block_ratio": 2.498,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F2",
+  "crop": {
+    "x": 0.13,
+    "y": 0.25,
+    "w": 0.87,
+    "h": 0.62
+  },
+  "header": "脚本/口播稿",
+  "reason": "该区块完整展示脚本/口播稿的五点结构，能证明视频脚本方法论。",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-抽帧版/v2-3x4/evidence_3x4.png"
+}

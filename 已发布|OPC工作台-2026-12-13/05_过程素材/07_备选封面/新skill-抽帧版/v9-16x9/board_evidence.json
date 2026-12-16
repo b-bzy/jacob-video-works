@@ -1,0 +1,16 @@
+{
+  "video": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/02_视频文件/原片_无封面首帧.mp4",
+  "aspect": "16x9",
+  "block_ratio": 2.05,
+  "model": "deepseek-v4.1-flash",
+  "frame": "F2",
+  "crop": {
+    "x": 0.0,
+    "y": 0.06999999999999999,
+    "w": 0.9,
+    "h": 0.78
+  },
+  "header": "脚本/口播稿",
+  "reason": "这一整块把口播脚本拆成五步结构，能直接证明选题到成品的核心方法。",
+  "evidence": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/新skill-抽帧版/v9-16x9/evidence_16x9.png"
+}
