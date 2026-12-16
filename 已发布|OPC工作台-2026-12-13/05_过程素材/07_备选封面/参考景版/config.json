@@ -1,0 +1,29 @@
+{
+  "layout": "editorial",
+  "style": "ghibli",
+  "scene": "托斯卡纳柏树环山路",
+  "title": [
+    "B端产品第一步",
+    "先做自己的一人公司"
+  ],
+  "board": {
+    "type": "list",
+    "header": "OPC 内容工作流",
+    "hero": "先梳理流程",
+    "flow": [
+      "选题",
+      "脚本",
+      "拍摄",
+      "成品"
+    ],
+    "rows": []
+  },
+  "portrait": {
+    "scale": 0.36
+  },
+  "aspects": [
+    "3x4"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/07_备选封面/参考景版",
+  "icons": []
+}

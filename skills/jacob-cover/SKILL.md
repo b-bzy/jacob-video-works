@@ -311,3 +311,69 @@ python3 tools/preflight.py record --style ink \
 - 交付前不目测就宣称完成
 - 不许把上一条视频的形状当默认；关系对不上还硬套形状，比画得丑更严重
 - 不许把上一条视频的背景场景当默认；`_placeholder/` 下的程序化占位图禁止交付
+
+## 版式（editorial）与风格包
+
+`config.layout = "editorial"` 启用 oil 那套布局，用代码复刻（不是整图生成）：
+
+1. 满幅背景（风格包 `bg-<aspect>.png` 或 `scenes/<场景>/`）
+2. 左上：小眉标 + 两行超大标题 + 极淡笔刷下划线
+3. 中下：一张轻微倾斜的白卡（眉标 + 细线 + 超大 hero 标题 + 流程/五行）
+4. 右下：人像（默认画高 36%–42%，压住卡片右端）
+
+```json
+{
+  "layout": "editorial",
+  "style": "ghibli",
+  "title": ["B端产品第一步", "先做自己的一人公司"],
+  "board": {"type": "card", "header": "OPC 内容工作流", "hero": "先梳理流程",
+            "flow": ["选题", "脚本", "拍摄", "成品"]},
+  "portrait": {"scale": 0.36}
+}
+```
+
+- 卡片内容支持 `flow`（流程箭头）或 `rows`（五行清单）
+- 人像左侧自动留安全区，流程文字不会被人像压住
+- `style: "random"`：从「bg×3 + portrait + style.json」齐全的包里随机选
+
+### 风格包附录
+
+| 包 | 定位 | 生成方式 |
+| --- | --- | --- |
+| `ghibli` | 宫崎骏 · 水彩田园 | 原有 10 场景 + `sea-island-v2` |
+| `ink` | 国风水墨淡彩 | 4 场景 |
+| `vangogh` | 梵高 · 厚涂油画 | `tools/build_new_style.py --name vangogh` |
+| `guohua` | 国画 · 青绿水墨 | `tools/build_new_style.py --name guohua` |
+
+`tools/build_new_style.py` 一次建齐：`bg-4x3/3x4/16x9.png`、`portrait.png`（原照片转该画风 + 本地白底抠像）、`font.ttf`、`style.json`、`sample.png`。
+新增风格三步：改 `PACKS` 的 prompt → 跑脚本 → `--style` 写包名。
+
+### 用参考照片出场景底图（推荐）
+
+写 prompt 生成"某某场景"容易跑偏；给一张真实风景照做图生图，构图、光影、树形都能守住，只换画风。
+
+```bash
+# 单张
+python3 tools/ref_style_scenes.py --ref "_公共/素材库/风景参考/01_托斯卡纳柏树环山路.webp" \
+    --style ghibli --name 托斯卡纳柏树环山路
+# 一个目录里的全部（三画幅）
+python3 tools/ref_style_scenes.py --ref-dir "_公共/素材库/风景参考" --style ghibli
+```
+
+- 产出 `styles/<风格>/scenes/<name>/bg-{4x3,3x4,16x9}.png`，并登记进 `scenes.json`
+- prompt 里写死三件事：保留原照片构图与光线；转成该风格的手绘画风（无照片感/无焦外）；留出标题区与右下落脚地
+- 自动去掉人物、车辆、招牌、水印、UI、建筑上的字
+
+已接入的参考景（`_公共/素材库/风景参考/`）：
+
+| name | 参考 | 适合气质 |
+| --- | --- | --- |
+| 托斯卡纳柏树环山路 | 01 | 远方、路径、开阔 |
+| 秋雾山谷 | 02 | 清晨、开始、柔 |
+| 高山公路与旅馆 | 03 | 转折、孤绝、险 |
+| 秋树隧道 | 04 | 深秋、回望、沉 |
+| 柏树笔直公路 | 05 | 直线、执行、目标 |
+| 多洛米蒂与木屋 | 06 | 稳、山、家 |
+
+> 左上被树冠压住时（如「秋树隧道」），靠眉标小底片（`board.header` 自动垫半透明圆角片）保证可读；**不要**整幅加纱，会把画面压灰。
+> 确需整幅柔化时才用 `config.veil={"color":"#FBF6EA","alpha":70}`。

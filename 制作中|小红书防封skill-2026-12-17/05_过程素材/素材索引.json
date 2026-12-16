@@ -1,0 +1,33 @@
+{
+  "folder": "制作中|小红书防封skill-2026-12-17",
+  "items": [
+    {
+      "kind": "evidence",
+      "dir": "05_过程素材/06_证据帧",
+      "file": "xhs-check-文件树.png",
+      "rel": "05_过程素材/06_证据帧/xhs-check-文件树.png",
+      "note": "xhs-check 仓库文件树图 1680x1500，讲 skill 结构用",
+      "source": "对话",
+      "added": "2026-12-17 02:55",
+      "original": "制作中|小红书防封skill-2026-12-17/05_过程素材/xhs-check-文件树.png"
+    },
+    {
+      "kind": "doc",
+      "dir": "01_稿件",
+      "file": "xhs-check-仓库文件树.md",
+      "rel": "01_稿件/xhs-check-仓库文件树.md",
+      "note": "仓库逐文件作用+结构分析，文件树图配套文档",
+      "source": "对话",
+      "added": "2026-12-17 02:55",
+      "original": "制作中|小红书防封skill-2026-12-17/05_过程素材/xhs-check-仓库文件树.md"
+    },
+    {
+      "kind": "url",
+      "dir": "05_过程素材",
+      "url": "https://github.com/oil-oil/xhs-check",
+      "note": "xhs-check 源仓库（v0.11.0，MIT）",
+      "source": "对话",
+      "added": "2026-12-17 02:55"
+    }
+  ]
+}
