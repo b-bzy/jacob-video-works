@@ -32,10 +32,13 @@ S = 3
 
 
 def find_root(start: Path) -> Path:
-    for p in [start, *start.parents]:
-        if (p / "skills" / "jacob-cover" / "styles" / "ghibli" / "font.ttf").exists():
-            return p
-    raise SystemExit("找不到工作区根目录（skills/jacob-cover/...）")
+    """先按脚本位置找，再按当前目录找（装到 ~/.agents 后仍可用）。"""
+    marker = Path("skills/jacob-cover/styles/ghibli/font.ttf")
+    for base in (start, Path.cwd()):
+        for p in [base, *base.parents]:
+            if (p / marker).exists():
+                return p
+    raise SystemExit("找不到 skills/jacob-cover/styles/ghibli/font.ttf（先 cd 到 Jacob-自媒体 再跑）")
 
 
 ROOT = find_root(Path(__file__).resolve())
