@@ -183,9 +183,10 @@ class Sheet:
                         (self.u(p3[0]), self.u(p3[1]))], fill=color)
 
     def badge(self, box, text, pos="tl"):
-        """在图片左上角压一枚奶白小标，标明这张图从哪来（抽帧时间 / 截图）。"""
-        x, y = box[0] + 16, box[1] + 16
+        """在图片角上压一枚奶白小标，标明这张图从哪来（抽帧时间 / 截图）。"""
         w = self.width(text, 22) + 30
+        x = box[0] + 16 if pos in ("tl", "bl") else box[2] - 16 - w
+        y = box[1] + 16 if pos in ("tl", "tr") else box[3] - 56
         h = 40
         self.d.rounded_rectangle([self.u(x), self.u(y), self.u(x + w), self.u(y + h)],
                                  radius=self.u(10), fill=(255, 252, 246, 242))
@@ -246,7 +247,7 @@ def card_shot(s, c, idx, total, label, sig):
     box = [M, y0, W - M, y0 + h]
     s.photo(c["image"], c.get("crop"), box, fit=c.get("fit", "cover"))
     if c.get("badge"):
-        s.badge(box, c["badge"])
+        s.badge(box, c["badge"], c.get("badge_pos", "tl"))
     for a in c.get("marks", []):
         s.annotate(a["box"], a.get("label", ""))
     caption(s, c["headline"], c.get("note"), box[3] + 50, size)
@@ -263,7 +264,7 @@ def card_cover(s, c, idx, total, label, sig):
     box = [M, y0, W - M, y0 + h]
     s.photo(c["image"], c.get("crop"), box, fit=c.get("fit", "cover"))
     if c.get("badge"):
-        s.badge(box, c["badge"])
+        s.badge(box, c["badge"], c.get("badge_pos", "tl"))
     caption(s, c["headline"], c.get("note"), box[3] + 52, size)
     footer(s, idx, total, sig)
 
@@ -281,7 +282,7 @@ def card_pair(s, c, idx, total, label, sig):
         x = M + i * (cw + gap)
         s.photo(im["image"], im.get("crop"), [x, y0, x + cw, y0 + h], r=20)
         if im.get("badge"):
-            s.badge([x, y0, x + cw, y0 + h], im["badge"])
+            s.badge([x, y0, x + cw, y0 + h], im["badge"], im.get("badge_pos", "tl"))
         if im.get("tag"):
             tw = s.width(im["tag"], 22) + 26
             s.d.rounded_rectangle([s.u(x + 14), s.u(y0 + 14), s.u(x + 14 + tw), s.u(y0 + 46)],
@@ -336,7 +337,7 @@ def card_loop(s, c, idx, total, label, sig):
     meta(s, idx, total, label)
     size = c.get("size", 58)
     nodes, done = c["nodes"], c.get("done", len(c["nodes"]))
-    bw, bh, vgap = 244, 92, 250
+    bw, bh, vgap = 244, 110, 320
     note_h = 60 if c.get("note") else 0
     total_h = head_h(size, c["headline"]) + 90 + bh + vgap + note_h
     top = place(total_h)

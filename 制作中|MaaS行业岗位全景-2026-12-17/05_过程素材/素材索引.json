@@ -1,0 +1,58 @@
+{
+  "folder": "制作中|MaaS行业岗位全景-2026-12-17",
+  "name": "MaaS行业岗位全景",
+  "date": "2026-12-17",
+  "created": "2026-12-17 23:53",
+  "items": [
+    {
+      "kind": "url",
+      "dir": "05_过程素材",
+      "url": "https://www.tokenfab.cn/join.html",
+      "note": "TokenFab企业级AI基础设施公司招聘页，MaaS岗位富矿（AI产品经理-MaaS服务、LLM推理网关、推理加速专家等）",
+      "source": "对话",
+      "added": "2026-12-17 23:55"
+    },
+    {
+      "kind": "url",
+      "dir": "05_过程素材",
+      "url": "https://datahub.ac.cn/ai-jobs/jobs/job_204b8520ba67.html",
+      "note": "智谱AI大模型售前解决方案架构师JD，20-35K·16薪，国央企全栈大模型方案",
+      "source": "对话",
+      "added": "2026-12-17 23:55"
+    },
+    {
+      "kind": "url",
+      "dir": "05_过程素材",
+      "url": "https://maimai.cn/n/job/geo/FW7Oo0FxNMru9GzUYZD_mg",
+      "note": "脉脉：大模型售前解决方案专家35-60K·16薪（深圳）",
+      "source": "对话",
+      "added": "2026-12-17 23:55"
+    },
+    {
+      "kind": "url",
+      "dir": "05_过程素材",
+      "url": "https://maimai.cn/n/job/geo/ZPxnl5pjKT-dYy225PF5hw",
+      "note": "脉脉：金融行业AI解决方案架构师40-70K·15薪，端到端MaaS方案",
+      "source": "对话",
+      "added": "2026-12-17 23:55"
+    },
+    {
+      "kind": "url",
+      "dir": "05_过程素材",
+      "url": "https://maimai.cn/n/job/geo/hlakFZlfDMpyJaGptx_lTw",
+      "note": "脉脉：资深解决方案架构师（政企MaaS方向）50-70K·16薪，阿里云AI，Token消耗导向",
+      "source": "对话",
+      "added": "2026-12-17 23:55"
+    },
+    {
+      "kind": "doc",
+      "dir": "01_稿件",
+      "file": "maas薪酬行情.md",
+      "rel": "01_稿件/maas薪酬行情.md",
+      "note": "薪酬调研：13岗位总表+点评+招聘热度+分层结论+55条来源（maas-salary子任务产出）",
+      "source": "对话",
+      "added": "2026-12-18 00:01",
+      "original": "/tmp/maas_research/maas薪酬行情.md"
+    }
+  ]
+}
