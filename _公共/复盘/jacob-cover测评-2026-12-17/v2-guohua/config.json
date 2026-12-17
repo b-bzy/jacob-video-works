@@ -1,0 +1,35 @@
+{
+  "layout": "editorial",
+  "style": "guohua",
+  "scene": "托斯卡纳柏树环山路",
+  "title": [
+    "AI的这泼天的富贵？",
+    "为啥穷的还是我？"
+  ],
+  "board": {
+    "type": "list",
+    "header": "AI 的钱 · 流向",
+    "hero": "钱到底去哪了",
+    "funnel": {
+      "bands": [
+        "C端·B端付费",
+        "模型厂商",
+        "GPU·算力",
+        "芯片·半导体"
+      ],
+      "leak": "资金出海"
+    },
+    "icons": [
+      "openai.png",
+      "anthropic.png"
+    ]
+  },
+  "portrait": {
+    "scale": 0.34
+  },
+  "aspects": [
+    "3x4"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/_公共/复盘/jacob-cover测评-2026-12-17/v2-guohua",
+  "icons": []
+}

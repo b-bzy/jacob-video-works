@@ -1,0 +1,144 @@
+{
+  "label": "拆解 · 封面 skill",
+  "signature": "Jacob · AI 工具实测",
+  "cards": [
+    {
+      "type": "cover",
+      "name": "封面",
+      "image": "素材/cover_3x4.png",
+      "fit": "contain",
+      "h": 820,
+      "size": 62,
+      "headline": [
+        "一年涨粉 10w，",
+        "这个封面 skill 我拆了"
+      ],
+      "note": "抽帧 · 图生图 · 排版 · 验收",
+      "crop": [
+        0,
+        462,
+        960,
+        1280
+      ]
+    },
+    {
+      "type": "shot",
+      "name": "两种风格",
+      "image": "素材/style_board.png",
+      "crop": [
+        30,
+        340,
+        2110,
+        1060
+      ],
+      "h": 640,
+      "headline": [
+        "我自己那套，是这两款风格"
+      ],
+      "note": "他只有科技渲染一种，我更想要这种",
+      "badge": "封面风格对比"
+    },
+    {
+      "type": "shot",
+      "name": "两种模式",
+      "image": "素材/o_015_modes.png",
+      "crop": [
+        40,
+        330,
+        1035,
+        945
+      ],
+      "h": 553,
+      "headline": [
+        "两种模式，一套架构"
+      ],
+      "note": "Codex 订阅 / ZenMux 聚合站，一个 key 通吃",
+      "badge": "原片 · 00:15"
+    },
+    {
+      "type": "shot",
+      "name": "流水线",
+      "image": "素材/o_105_flow2.png",
+      "crop": [
+        40,
+        300,
+        1040,
+        995
+      ],
+      "h": 622,
+      "headline": [
+        "一张封面怎么长出来"
+      ],
+      "note": "抽帧 → 图生图 → 脚本排版 → 三尺寸",
+      "badge": "原片 · 01:45"
+    },
+    {
+      "type": "shot",
+      "name": "验收",
+      "image": "素材/o_195_testloop.png",
+      "crop": [
+        30,
+        300,
+        1040,
+        900
+      ],
+      "h": 533,
+      "headline": [
+        "验收，才是真正的差距"
+      ],
+      "note": "测试脚本核对间距，成功率 +90%",
+      "badge": "原片 · 03:15"
+    },
+    {
+      "type": "shot",
+      "name": "没搬",
+      "image": "素材/zenmux.png",
+      "crop": [
+        45,
+        305,
+        1040,
+        815
+      ],
+      "h": 459,
+      "headline": [
+        "我没开 Codex，也没开 ZenMux"
+      ],
+      "note": "手上只有 DeepSeek 的 API，成本也扛不住",
+      "badge": "官网截图"
+    },
+    {
+      "type": "shot",
+      "name": "可学",
+      "image": "素材/o_345_learn.png",
+      "crop": [
+        30,
+        320,
+        1040,
+        900
+      ],
+      "h": 515,
+      "headline": [
+        "五个能装回去的零件"
+      ],
+      "note": "安全模块 / 双模式 / 抽帧+生图 / 测试 / case 库",
+      "badge": "原片 · 05:45"
+    },
+    {
+      "type": "shot",
+      "name": "收尾",
+      "image": "素材/o_450_maint.png",
+      "crop": [
+        40,
+        480,
+        1040,
+        1000
+      ],
+      "h": 466,
+      "headline": [
+        "还能长的地方，有三块"
+      ],
+      "note": "logo 库 / 自进化 / 风格库",
+      "badge": "原片 · 07:30"
+    }
+  ]
+}

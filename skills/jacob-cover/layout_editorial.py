@@ -198,14 +198,8 @@ def draw_ring(card, board, box, font_path, th, icons=None):
         col = PALETTE[i % len(PALETTE)]
         d.ellipse([nx - rr, ny - rr, nx + rr, ny + rr], fill=(255, 255, 255, 255),
                   outline=rgb(col), width=max(3, int(rr * 0.22)))
-        if avail:
-            ip = _icon_path(avail[i % len(avail)])
-            ic = Image.open(ip).convert("RGBA")
-            isz = int(rr * 1.15)
-            ic = ic.resize((isz, isz), Image.LANCZOS)
-            card.alpha_composite(ic, (nx - isz // 2, ny - isz // 2))
-        else:
-            d.text((nx, ny), str(i + 1), font=f_num, fill=rgb(col), anchor="mm")
+        # 节点里只放编号：工具图标语义只对主产品成立，硬塞进流程节点会错位
+        d.text((nx, ny), str(i + 1), font=f_num, fill=rgb(col), anchor="mm")
         lx = int(cx + (r + rr * 2.0) * math.cos(ang))
         ly = int(cy + (r + rr * 2.0) * math.sin(ang))
         d.text((lx, ly), str(label), font=f_lab, fill=rgb(th["ink"]), anchor="mm")
@@ -228,6 +222,55 @@ def draw_ring(card, board, box, font_path, th, icons=None):
               outline=rgb(th["accent"], 180), width=max(2, int(hub * 0.06)))
     f_hub = ImageFont.truetype(str(font_path), max(10, int(hub * 0.5)))
     d.text((cx, cy), f"{n} 步", font=f_hub, fill=rgb(th["accent"]), anchor="mm")
+
+
+
+def draw_funnel(card, board, box, font_path, th):
+    """漏斗：层层收窄的梯形 + 底部泄出口 + 可选侧支。适合钱/流量/转化层层变窄的内容。"""
+    x0, y0, w, h = box
+    bands = [str(b) for b in (board.get("funnel") or {}).get("bands", [])][:4]
+    if len(bands) < 2:
+        return
+    leak = str((board.get("funnel") or {}).get("leak", "") or "")
+    d = ImageDraw.Draw(card)
+    n = len(bands)
+    band_h = int(h * (0.72 / n))
+    top_w = int(w * 0.92)
+    bot_w = int(w * 0.34)
+    f_band = ImageFont.truetype(str(font_path), max(12, int(band_h * 0.42)))
+    cx = x0 + w // 2
+    y = y0
+    for i, label in enumerate(bands):
+        w_top = int(top_w - (top_w - bot_w) * i / n)
+        w_bot = int(top_w - (top_w - bot_w) * (i + 1) / n)
+        col = PALETTE[i % len(PALETTE)]
+        pts = [(cx - w_top // 2, y), (cx + w_top // 2, y),
+               (cx + w_bot // 2, y + band_h), (cx - w_bot // 2, y + band_h)]
+        d.polygon(pts, fill=rgb(col, 205), outline=rgb(col), width=1)
+        # 梯形里放不下字时，字挂右侧
+        if w_bot > int(f_band.size * len(label) * 1.1):
+            d.text((cx, y + band_h // 2), label, font=f_band, fill=(255, 255, 255), anchor="mm")
+        else:
+            lx = cx + w_top // 2 + int(w * 0.03)
+            d.text((lx, y + band_h // 2), label, font=f_band, fill=rgb(th["ink"]), anchor="lm")
+        # 层间小箭头
+        if i < n - 1:
+            ay = y + band_h
+            asz = int(band_h * 0.18)
+            d.polygon([(cx, ay + asz), (cx - asz, ay - asz // 3), (cx + asz, ay - asz // 3)],
+                      fill=rgb(th["ink"], 170))
+        y += band_h
+    # 泄出口：底部虚线箭头 + 标签
+    if leak:
+        f_leak = ImageFont.truetype(str(font_path), max(12, int(h * 0.085)))
+        ly = y + int(h * 0.04)
+        for k in range(5):
+            ax = cx - int(w * 0.10) + k * int(w * 0.05)
+            d.line([(ax, ly), (ax + int(w * 0.03), ly)], fill=rgb(th["accent"], 220),
+                   width=max(3, int(h * 0.01)))
+        d.polygon([(cx + int(w * 0.10), ly), (cx + int(w * 0.05), ly - int(h * 0.025)),
+                   (cx + int(w * 0.05), ly + int(h * 0.025))], fill=rgb(th["accent"]))
+        d.text((cx, ly + int(h * 0.05)), leak, font=f_leak, fill=rgb(th["ink"]), anchor="ma")
 
 
 def make_card(cfg, aspect, g, style_dir, font_path, th, flow_max_w=None, icons=None):
@@ -286,8 +329,13 @@ def make_card(cfg, aspect, g, style_dir, font_path, th, flow_max_w=None, icons=N
                 fx += aw + int(f_flow.size * 0.30)
         y += int(f_flow.size * 1.6)
 
+    funnel_cfg = board.get("funnel") or {}
+    if funnel_cfg.get("bands"):
+        draw_funnel(card, board, (pad, y - int(ch * 0.02), cw - pad * 2, ch - y - int(ch * 0.06)), font_path, th)
+        y = ch - int(ch * 0.05)
+
     ring = board.get("ring") or []
-    if ring:
+    if ring and not funnel_cfg.get("bands"):
         draw_ring(card, board, (pad, y - int(ch * 0.02), cw - pad * 2, ch - y - int(ch * 0.06)),
                   font_path, th, icons)
         y = ch - int(ch * 0.05)
