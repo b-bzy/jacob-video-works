@@ -1,0 +1,178 @@
+{
+ "folder": "制作中|周复盘-2026-12-20",
+ "name": "周复盘",
+ "date": "2026-12-20",
+ "created": "2026-12-20 00:25",
+ "items": [
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "周复盘-手绘稿.excalidraw",
+   "rel": "05_过程素材/04_卡通素材/周复盘-手绘稿.excalidraw",
+   "note": "第一周复盘手绘白板稿 Excalidraw 源文件：6 平台战报 + 耗时 + SKILL 进度 + 下周改进；后续剪辑/出图都以它为基础",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "制作中|B端产品岗位全景-2026-12-18/周复盘-手绘稿.excalidraw"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "周复盘-手绘稿-预览.png",
+   "rel": "05_过程素材/04_卡通素材/周复盘-手绘稿-预览.png",
+   "note": "手绘稿整版预览长图（9:16 竖版）",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "制作中|B端产品岗位全景-2026-12-18/周复盘-手绘稿-预览.png"
+  },
+  {
+   "kind": "other",
+   "dir": "05_过程素材/其他",
+   "file": "无标题-2025-10-29-1335.excalidraw",
+   "rel": "05_过程素材/其他/无标题-2025-10-29-1335.excalidraw",
+   "note": "最早那块混排草稿板：第一周复盘 + B端岗位地图同板，后来拆成 A 周复盘 / B 岗位地图",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "制作中|B端产品岗位全景-2026-12-18/无标题-2025-10-29-1335.excalidraw"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "周复盘-排版稿.excalidraw",
+   "rel": "05_过程素材/04_卡通素材/周复盘-排版稿.excalidraw",
+   "note": "早期排版稿（已被手绘稿取代，留作前后对比）",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/周复盘-排版稿.excalidraw"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "周复盘-排版稿-预览.png",
+   "rel": "05_过程素材/04_卡通素材/周复盘-排版稿-预览.png",
+   "note": "排版稿预览图",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/周复盘-排版稿-预览.png"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "周复盘-白板稿-预览.png",
+   "rel": "05_过程素材/04_卡通素材/周复盘-白板稿-预览.png",
+   "note": "白板稿版式预览（中间迭代，无同期源文件留存）",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/周复盘-白板稿-预览.png"
+  },
+  {
+   "kind": "script",
+   "dir": "05_过程素材/03_生成脚本",
+   "file": "周复盘-单列.spec.json",
+   "rel": "05_过程素材/03_生成脚本/周复盘-单列.spec.json",
+   "note": "单列出图的 spec 输入（draft2board 生成用，可重跑）",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/周复盘-单列.spec.json"
+  },
+  {
+   "kind": "cover-iter",
+   "dir": "05_过程素材/01_封面迭代",
+   "file": "第一周复盘-16x9.png",
+   "rel": "05_过程素材/01_封面迭代/第一周复盘-16x9.png",
+   "note": "第一周复盘整版出图 16:9，可作封面底图/B站横版首帧",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/第一周复盘-16x9.png"
+  },
+  {
+   "kind": "cover-iter",
+   "dir": "05_过程素材/01_封面迭代",
+   "file": "第一周复盘-9x16.png",
+   "rel": "05_过程素材/01_封面迭代/第一周复盘-9x16.png",
+   "note": "第一周复盘整版出图 9:16，可作竖版封面底图/首帧",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/第一周复盘-9x16.png"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "拆-A-周复盘.png",
+   "rel": "05_过程素材/04_卡通素材/拆-A-周复盘.png",
+   "note": "从混排草稿板拆出「周复盘」这一半的验证图",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/拆-A-周复盘.png"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "耗时-16x9.png",
+   "rel": "05_过程素材/04_卡通素材/耗时-16x9.png",
+   "note": "单卡出图：同一套流程四篇的耗时 30h→3h（16:9）",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/耗时-16x9.png"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "耗时-9x16.png",
+   "rel": "05_过程素材/04_卡通素材/耗时-9x16.png",
+   "note": "单卡出图：耗时对比（9:16 竖版）",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/耗时-9x16.png"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "SKILL进度-16x9.png",
+   "rel": "05_过程素材/04_卡通素材/SKILL进度-16x9.png",
+   "note": "单卡出图：7 个 SKILL 进度 3 能用 4 在路上（16:9）",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/SKILL进度-16x9.png"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "SKILL进度-9x16.png",
+   "rel": "05_过程素材/04_卡通素材/SKILL进度-9x16.png",
+   "note": "单卡出图：SKILL 进度（9:16 竖版）",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/SKILL进度-9x16.png"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "下周改进-16x9.png",
+   "rel": "05_过程素材/04_卡通素材/下周改进-16x9.png",
+   "note": "单卡出图：下周改进方向（16:9）",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/下周改进-16x9.png"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "下周改进-9x16.png",
+   "rel": "05_过程素材/04_卡通素材/下周改进-9x16.png",
+   "note": "单卡出图：下周改进（9:16 竖版）",
+   "source": "对话",
+   "added": "2026-12-20 00:25",
+   "original": "_公共/工具/draft2board-test/out/下周改进-9x16.png"
+  },
+  {
+   "kind": "cartoon",
+   "dir": "05_过程素材/04_卡通素材",
+   "file": "周复盘-手绘稿-预览_旧版2152.png",
+   "rel": "05_过程素材/04_卡通素材/周复盘-手绘稿-预览_旧版2152.png",
+   "note": "21:52 早期预览渲染（最终稿 00:09 版），留作版式前后对比",
+   "source": "对话",
+   "added": "2026-12-20 00:27",
+   "original": "_公共/工具/draft2board-test/out/周复盘-手绘稿-预览.png"
+  }
+ ]
+}
