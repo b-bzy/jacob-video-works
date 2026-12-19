@@ -19,7 +19,8 @@
     "icons": [
       "chatcut.png",
       "dsh.png"
-    ]
+    ],
+    "rows": []
   },
   "portrait": {
     "scale": 0.34

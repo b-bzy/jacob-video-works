@@ -1,0 +1,107 @@
+{
+ "sceneId": "scene-04",
+ "canvas": {
+  "width": 2048,
+  "height": 1152
+ },
+ "storyBasis": "按建议改完重发，盯数据；背后是一张规则清单表",
+ "sceneDurationMs": 35000,
+ "elements": [
+  {
+   "id": "part1",
+   "label": "第 1 组",
+   "sequence": 1,
+   "narrativeRole": "场景铺垫",
+   "subtitle": "按建议改完重发，盯数据；背后是一张规则清单表",
+   "type": "element",
+   "region": {
+    "x": 186,
+    "y": 227,
+    "width": 518,
+    "height": 654
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 200,
+    "durationMs": 11466,
+    "maskPaddingPx": 20,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     206,
+     247
+    ],
+    "end": [
+     684,
+     861
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "part2",
+   "label": "第 2 组",
+   "sequence": 2,
+   "narrativeRole": "主体",
+   "subtitle": "按建议改完重发，盯数据；背后是一张规则清单表",
+   "type": "element",
+   "region": {
+    "x": 930,
+    "y": 204,
+    "width": 400,
+    "height": 702
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 11866,
+    "durationMs": 11466,
+    "maskPaddingPx": 20,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     950,
+     224
+    ],
+    "end": [
+     1310,
+     886
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "part3",
+   "label": "第 3 组",
+   "sequence": 3,
+   "narrativeRole": "动作变化",
+   "subtitle": "按建议改完重发，盯数据；背后是一张规则清单表",
+   "type": "element",
+   "region": {
+    "x": 1552,
+    "y": 258,
+    "width": 230,
+    "height": 220
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 23532,
+    "durationMs": 11466,
+    "maskPaddingPx": 20,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     1572,
+     278
+    ],
+    "end": [
+     1762,
+     458
+    ],
+    "easing": "easeInOut"
+   }
+  }
+ ]
+}

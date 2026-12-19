@@ -16,3 +16,15 @@
 __pycache__/
 *.pyc
 node_modules/
+
+# ai-broll 模型缓存
+_公共/工具/ai-broll/.cache/
+
+# VPS 自建：节点凭据与生成配置不入库
+_资料/vps/node-info.json
+_资料/vps/clash-profile.yaml
+_资料/vps/deploy-output.txt
+
+_资料/vps/root-password.txt
+
+_资料/vps/mobile/

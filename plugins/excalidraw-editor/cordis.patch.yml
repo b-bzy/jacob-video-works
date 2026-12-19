@@ -1,0 +1,3 @@
+- insert:
+    - id: excalidraw-editor
+      name: '@local/excalidraw-editor'

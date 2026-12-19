@@ -1,0 +1,33 @@
+{
+  "layout": "editorial",
+  "style": "pixar",
+  "scene": "",
+  "title": [
+    "B端产品第一步",
+    "先做自己的一人公司"
+  ],
+  "board": {
+    "type": "list",
+    "header": "OPC 内容工作流",
+    "hero": "先梳理流程",
+    "flow": [
+      "选题",
+      "脚本",
+      "拍摄",
+      "成品",
+      "复盘"
+    ],
+    "icons": [
+      "chatcut.png",
+      "dsh.png"
+    ]
+  },
+  "portrait": {
+    "scale": 0.34
+  },
+  "aspects": [
+    "3x4"
+  ],
+  "output_dir": "/Users/jacob/Desktop/Jacob-自媒体/_公共/复盘/jacob-cover运行框架-2026-12-18/新四风格/pixar",
+  "icons": []
+}

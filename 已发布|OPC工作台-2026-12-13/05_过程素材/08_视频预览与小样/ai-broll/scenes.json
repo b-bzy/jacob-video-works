@@ -1,0 +1,170 @@
+[
+ {
+  "id": "b01",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b01",
+  "count": 156,
+  "start": 2.9,
+  "end": 8.1,
+  "type": "keyword_card"
+ },
+ {
+  "id": "b02",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b02",
+  "count": 144,
+  "start": 8.4,
+  "end": 13.2,
+  "type": "step_diagram"
+ },
+ {
+  "id": "b03",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b03",
+  "count": 201,
+  "start": 16.3,
+  "end": 23.0,
+  "type": "compare"
+ },
+ {
+  "id": "b04",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b04",
+  "count": 219,
+  "start": 24.3,
+  "end": 31.6,
+  "type": "step_diagram"
+ },
+ {
+  "id": "b05",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b05",
+  "count": 201,
+  "start": 35.9,
+  "end": 42.6,
+  "type": "list_board"
+ },
+ {
+  "id": "b06",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b06",
+  "count": 126,
+  "start": 43.6,
+  "end": 47.8,
+  "type": "keyword_card"
+ },
+ {
+  "id": "b07",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b07",
+  "count": 135,
+  "start": 47.9,
+  "end": 52.4,
+  "type": "term_card"
+ },
+ {
+  "id": "b08",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b08",
+  "count": 210,
+  "start": 58.0,
+  "end": 65.0,
+  "type": "compare"
+ },
+ {
+  "id": "b09",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b09",
+  "count": 159,
+  "start": 77.2,
+  "end": 82.5,
+  "type": "keyword_card"
+ },
+ {
+  "id": "b10",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b10",
+  "count": 255,
+  "start": 85.0,
+  "end": 93.5,
+  "type": "list_board"
+ },
+ {
+  "id": "b11",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b11",
+  "count": 159,
+  "start": 100.3,
+  "end": 105.6,
+  "type": "term_card"
+ },
+ {
+  "id": "b12",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b12",
+  "count": 153,
+  "start": 118.9,
+  "end": 124.0,
+  "type": "keyword_card"
+ },
+ {
+  "id": "b13",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b13",
+  "count": 150,
+  "start": 142.5,
+  "end": 147.5,
+  "type": "keyword_card"
+ },
+ {
+  "id": "b14",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b14",
+  "count": 198,
+  "start": 156.0,
+  "end": 162.6,
+  "type": "quote_board"
+ },
+ {
+  "id": "b15",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b15",
+  "count": 204,
+  "start": 179.2,
+  "end": 186.0,
+  "type": "list_board"
+ },
+ {
+  "id": "b16",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b16",
+  "count": 129,
+  "start": 186.2,
+  "end": 190.5,
+  "type": "number_badge"
+ },
+ {
+  "id": "b17",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b17",
+  "count": 216,
+  "start": 250.8,
+  "end": 258.0,
+  "type": "keyword_card"
+ },
+ {
+  "id": "b18",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b18",
+  "count": 192,
+  "start": 265.9,
+  "end": 272.3,
+  "type": "keyword_card"
+ },
+ {
+  "id": "b19",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b19",
+  "count": 222,
+  "start": 276.6,
+  "end": 284.0,
+  "type": "keyword_card"
+ },
+ {
+  "id": "b20",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b20",
+  "count": 192,
+  "start": 300.0,
+  "end": 306.4,
+  "type": "quote_board"
+ },
+ {
+  "id": "b21",
+  "dir": "/Users/jacob/Desktop/Jacob-自媒体/已发布|OPC工作台-2026-12-13/05_过程素材/08_视频预览与小样/ai-broll/scenes/b21",
+  "count": 189,
+  "start": 319.2,
+  "end": 325.5,
+  "type": "keyword_card"
+ }
+]

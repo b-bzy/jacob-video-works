@@ -1,6 +1,6 @@
 ---
 name: jacob-cover
-description: 给 Jacob 的视频生成三画幅封面（4:3 B站 / 3:4 小红书 / 16:9）。两个内置风格：宫崎骏·水彩田园（默认）、国风水墨淡彩；白板支持抽帧证据卡（evidence，DeepSeek 多模态选块 + U1-Pro 重绘内容卡）、矢量关系图（funnel/split/balance/loopline/新造）、清单 / 截图。触发词：做封面、jacob-cover、出封面。开头必跑 Ask-gate；标题作者定稿后锁定原文，只断行不改写。
+description: 给 Jacob 的视频生成三画幅封面（4:3 B站 / 3:4 小红书 / 16:9）。十二个内置风格：宫崎骏·水彩田园（默认）、日系动画、黏土定格、未来主义、红金国潮、明亮画廊、梵高、蒸汽波、青花瓷绘、像素艺术、低多边形、Q版；白板支持抽帧证据卡（evidence，DeepSeek 多模态选块 + U1-Pro 重绘内容卡）、矢量关系图（funnel/split/balance/loopline/新造）、清单 / 截图。触发词：做封面、jacob-cover、出封面。开头必跑 Ask-gate；标题作者定稿后锁定原文，只断行不改写。
 ---
 
 # jacob-cover
@@ -11,7 +11,7 @@ description: 给 Jacob 的视频生成三画幅封面（4:3 B站 / 3:4 小红书
 
 - 引擎：`<本 skill 目录>/layout.py`（读 `styles/<名>/style.json` 的主题色，缺省=宫崎骏现值）
 - 风格包：`styles/<名>/`（bg-4x3/3x4/16x9.png、portrait.png、font.ttf、可选 font_board.ttf、style.json）
-  - `ghibli` 宫崎骏·水彩田园（默认）· `ink` 国风水墨淡彩
+  - `ghibli` 宫崎骏（默认）· `anime` 日系动画 · `claymation` 黏土定格 · `futurism` 未来主义 · `guochao` 红金国潮 · `gallery` 明亮画廊 · `vangogh` 梵高 · `vaporwave` 蒸汽波 · `porcelain` 青花瓷 · `pixel` 像素艺术 · `lowpoly` 低多边形 · `chibi` Q版
   - 2026-12-15 废弃：`lineart` 极简单线、`editorial` 清爽科技杂志（归档在仓库 `_资料/废弃风格-2026-12-15/`）
 - 图标库：`icons/`（按视频实际用到的工具挑）
 - 品牌 Logo：`brand-logos/`（28 个 AI 产品的透明 PNG，迁移自 oil-cover；按主产品匹配，见 `tools/match_logos.py`）
@@ -124,7 +124,7 @@ python3 tools/preflight.py record --mode script --video <路径> --ip <路径|ke
   它把 `styles/<包>/sample.png` 拼成一张风格板（每款一张真实成品封面）。把这张图在对话里放出来，
   再发 `ask_user_question` —— 提问工具只能带文字选项，图必须提前贴，否则用户只能看名字瞎选。
 - 选项 = `styles/` 现有包（`preflight --json` 的 `styles` 字段给出名字 / 定位 / 字体 / `sample` 路径）
-- 当前只有两款：默认宫崎骏，另一款国风水墨淡彩（背景与人像都是 `sensenova-u1-pro` 出的图）
+- 现有十二款：`ghibli`（默认）`anime` `claymation` `futurism` `guochao` `gallery` `vangogh` `vaporwave` `porcelain` `pixel` `lowpoly` `chibi`，背景与人像都是 `sensenova-u1-pro` 出的图
 - 另给一项「先出 2–3 个风格的对比图再定」→ 走 `tools/preview_styles.py`（重渲染，不是读缓存）
 - 定了只写 `config.json` 的 `style`，引擎、骨架、字号和硬规则一概不动
 - **新增/替换风格包时同步更新 `styles/<包>/sample.png`**，否则风格板上那张图会是旧的
@@ -132,7 +132,7 @@ python3 tools/preflight.py record --mode script --video <路径> --ip <路径|ke
 两项定了用一条命令落盘（同时同步 config.json 的 title / style / video）：
 
 ```bash
-python3 tools/preflight.py record --style ink \
+python3 tools/preflight.py record --style anime \
     --title "第一行|第二行" --title-source author   # 或 draft
 ```
 
@@ -146,6 +146,10 @@ python3 tools/preflight.py record --style ink \
 - 题目只有一条规矩最硬：**谁写的就照谁的原话**，只许断行。风格只换包，不许为了"更好看"改布局。
 
 ## 流程
+
+> 全局链路（四种入口 → 七带流程 → 一到三张出口，含返工回路）：
+> 图 `references/运行框架图.png`，说明与 14 条线路 `references/运行框架.md`。
+> 每个元素（背景/人像/白板/标题/图标/品牌/字体）各自的产线与落盘：`references/元素生产线.md` + `references/元素生产线.png`。
 
 0. 跑 Ask-gate（见上），拿到视频路径、执行模式（脚本/自主）和人像/后端结论
 1. 读视频字幕或文稿（ChatCut `read_captions`）→ 提炼白板要点
@@ -341,7 +345,15 @@ python3 tools/preflight.py record --style ink \
 | 包 | 定位 | 生成方式 |
 | --- | --- | --- |
 | `ghibli` | 宫崎骏 · 水彩田园 | 原有 10 场景 + `sea-island-v2` |
-| `ink` | 国风水墨淡彩 | 4 场景 |
+| `anime` | 日系动画 · 都市黄昏（暮色天空/暖窗灯光/电车楼群） | `build_new_style --name anime` |
+| `claymation` | 黏土定格 · plasticine（橡皮泥质感/指纹捏痕） | `build_new_style --name claymation` |
+| `futurism` | 未来主义 · 科技发光（暗底 + 冷光，浅色标题） | `build_new_style --name futurism` |
+| `guochao` | 红金国潮 · 喜庆华丽 | `build_new_style --name guochao` |
+| `vaporwave` | 蒸汽波 · 复古霓虹（粉紫渐变/霓虹网格/古典雕塑） | `build_new_style --name vaporwave` |
+| `porcelain` | 青花瓷绘 · 钴蓝白瓷 | `build_new_style --name porcelain` |
+| `pixel` | 像素艺术 · 16bit | `build_new_style --name pixel` |
+| `lowpoly` | 低多边形 · 几何雕塑 | `build_new_style --name lowpoly` |
+| `chibi` | Q版 · 大头小身 | `build_new_style --name chibi` |
 | `vangogh` | 梵高 · 厚涂油画 | `tools/build_new_style.py --name vangogh` |
 | `gallery` | 明亮画廊 · 杂志浅底（对齐 oil-cover：暖瓷白 + 淡彩雾气，亮色不灰暗） | `tools/build_new_style.py --name gallery` |
 
@@ -378,7 +390,31 @@ python3 tools/ref_style_scenes.py --ref-dir "_公共/素材库/风景参考" --s
 > 左上被树冠压住时（如「秋树隧道」），靠眉标小底片（`board.header` 自动垫半透明圆角片）保证可读；**不要**整幅加纱，会把画面压灰。
 > 确需整幅柔化时才用 `config.veil={"color":"#FBF6EA","alpha":70}`。
 
-### editorial 白板的三条硬规矩（强制）
+### 风格怎么选（只有两种：轮转 / 特批）
+
+**默认 = 固定顺序轮转**，不随机、不按标签猜。每出一次封面往前走一格，走完一圈回到起点。
+
+```
+顺序：ghibli → anime → claymation → futurism → guochao → gallery
+      → vangogh → vaporwave → porcelain → pixel → lowpoly → chibi
+起点：chibi（最后一款），之后**倒着往前走**：chibi → lowpoly → pixel → …
+```
+
+```json
+{ "style": "auto" }
+```
+
+- 指针存在 `state/style_rotation.json`；同一条视频重复渲染**不跳格**（沿用上次那款）
+- 出片日志会打印：`[style] auto -> chibi（Q版 · 大头小身）`
+- 想看下一次轮哪款：`python3 tools/pick_style.py --peek`
+- 重置起点：`python3 tools/pick_style.py --reset --start chibi`
+
+**例外 = 特批**：节日/品牌等特殊需求，直接把包名写进 `config.style`（或 `pick_style.py --explicit guochao` 记一笔）。
+特批**不推进轮转指针**——手工指定这张不影响后面按顺序继续轮。
+
+**不该出现的做法**：不写 `style` 就让引擎回落 `ghibli`（等于永远第一张）。没想好就写 `"auto"`。
+
+### editorial 白板的四条硬规矩（强制）
 
 1. **必须有图标，且必须相关**：`board.icons` 或自动匹配（`tools/auto_icons.py`）。
    - 平台类内容（小红书/B站/抖音/视频号）用**平台自己的官方图标**（已在 `brand-logos/`：xiaohongshu / bilibili / wechat / tiktok）
@@ -389,11 +425,24 @@ python3 tools/ref_style_scenes.py --ref-dir "_公共/素材库/风景参考" --s
    - 收窄/漏出（钱、流量、转化层层变窄）→ `funnel`（漏斗：收窄梯形 + 泄出口）
    - 真并列清单 → `rows`
    - 批量渲染多条视频时，各视频的形态按各自内容分别定，**不许共用一个模板**
-3. **人像不许发虚**：换风格或重生成人像后跑
+3. **白板卡必须由 U1 重绘，不是代码直接画完就交**（2026-12-18 修掉的 bug：editorial 中间那块一直是 PIL 画的，难怪总差一口气）。
    ```bash
-   python3 tools/portrait_polish.py --in styles/<风格>/_portrait_raw.png \
-       --out styles/<风格>/portrait.png --contrast 1.22 --sharp 170
+   python3 tools/board_u1.py --config <封面config.json> --aspect 3x4
    ```
+   流程：代码先画草稿卡（文字 100% 正确）→ U1 用 `prompt_framework.editorial_card_prompt` 重绘成
+   编辑级内容卡（画廊纸感 + 微网格 + 淡彩雾气、纯炭黑标题 + 单一 Editorial Marker Wash 高亮、
+   手绘笔刷下划线、彩色 chip 步骤 + 手绘箭头）→ 存 `board_u1_<aspect>.png` 并写回 `board.card_image`。
+   layout 渲染时优先用这张生成卡（图标由代码叠加，保证正确）；U1 失败/无额度时会退回代码卡，
+   **必须如实说明是代码卡不是生图卡**。
+4. **人像必须纯轮廓，不许带底色块**（2026-12-19 修掉的 bug：水彩/纸感底图被泛洪漏掉，人像变成一块米白矩形）
+   ```bash
+   python3 tools/portrait_cutout.py --in styles/<风格>/_portrait_raw.png \
+       --out styles/<风格>/portrait.png --tol 34 --report
+   ```
+   - 种子取四边 + 四角 2%，容差自适应，只留最大前景块，腐蚀 2px + 羽化，边缘去白
+   - 验收看 `--report`：`近白 ≤ 2%`、`底行/右列不透明数` 不应是整行整列（否则就是矩形残留）
+   - **根因在源图**：生成人像时提示词必须写死「纯白 #FFFFFF 底、硬轮廓、溅射不出体」；带纸纹/水彩溅射的底图再怎么抠都会留白边
+   - 需要更锐时再跑 `tools/portrait_polish.py`（锐化/提对比），顺序：先 cutout 再 polish
 
 ### 白板丰富度自检
 

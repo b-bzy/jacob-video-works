@@ -1,0 +1,112 @@
+{
+  "project": "mac-vps-proxy",
+  "updated": "2026-12-19T18:30:00+08:00",
+  "stage": "completed_and_verified",
+  "summary": "VPS 已部署并由 Mac 上的 Clash Verge 2.6.0 通过 VLESS+REALITY+Vision 接入；TUN 已开启，出口固定为 198.44.63.111；万达云已退出并从登录项移除。",
+  "vps": {
+    "provider": "RackNerd",
+    "ip": "198.44.63.111",
+    "location": "Los Angeles DC03",
+    "os": "Debian 12 64 Bit",
+    "plan": "1 GB KVM VPS Special",
+    "price": "$21.99/year",
+    "ssh_port": 22,
+    "ssh_auth": "本机 ~/.ssh/id_ed25519 已加入 authorized_keys；root 密码已轮换（旧密码已失效）",
+    "root_password_file": "_资料/vps/root-password.txt (gitignore, chmod 600)"
+  },
+  "node": {
+    "protocol": "VLESS + REALITY + Vision",
+    "port": 443,
+    "sni": "www.apple.com",
+    "note": "2026-12-19 已轮换 UUID/REALITY 密钥/shortId，并把伪装站从 microsoft 改为 apple",
+    "xray_version": "26.11.9",
+    "server_config": "/usr/local/etc/xray/config.json",
+    "sysctl": "BBR + fq + tcp_fastopen；已配置 1GB swap",
+    "firewall": "ufw allow 22/tcp, 443/tcp"
+  },
+  "client": {
+    "macos": "15.7.4 arm64",
+    "app": "Clash Verge Rev 2.6.0（旧 2.4.7 备份在 /tmp/Clash Verge 2.4.7.app）",
+    "core": "mihomo v1.19.35",
+    "profile": "US-VPS（Clash Verge 本地配置，profiles.yaml current=USVPSA27F06）",
+    "system_proxy": "127.0.0.1:7897",
+    "tun": "开启，stack=mixed，dns-hijack any:53",
+    "ipv6": "关闭（config.yaml: ipv6 false）",
+    "login_item": "已加入 Clash Verge",
+    "important_config": "reality-opts 必须有 support-x25519mlkem768: true（否则 mihomo 1.19.x 与 Xray 26.9.8+ 报 REALITY authentication failed）",
+    "proxies": [
+      "US-VPS-HY2 (default)",
+      "US-VPS",
+      "DIRECT"
+    ]
+  },
+  "other_apps": {
+    "wandacloud": "2026-12-19 已卸载：app 与数据已移到废纸篓（~/.Trash/万达云-卸载-20261219-182814），登录项已移除；不再作为备用",
+    "letsvpn": "已从登录项删除（应用未删）",
+    "comet": "仍在登录项（浏览器，未处理）"
+  },
+  "verified": [
+    "curl via 7897 -> 198.44.63.111",
+    "curl without proxy (TUN) -> 198.44.63.111",
+    "google/youtube/github HTTP/2 200 via TUN",
+    "baidu DIRECT 200",
+    "7892 无监听（万达云退出）",
+    "system proxy 恢复为 7897 且 Clash Verge guard 正常"
+  ],
+  "pending_optional": [
+    "用户可自行在 Clash Verge 里点掉旧的过期 tntv2 订阅卡（当前会自动更新失败 401，仅日志噪音）",
+    "需要更高稳定性时：升级 2GB 套餐或换 CN2 GIA 线路；晚高峰卡顿可加 Hysteria2 备用",
+    "建议在 RackNerd ctrl 面板也改一下登录密码（邮件里的旧密码只影响 ctrl 面板）"
+  ],
+  "artifacts": {
+    "runbook": "_资料/vps/RUNBOOK.md",
+    "scripts": [
+      "_资料/vps/deploy-vps.sh",
+      "_资料/vps/bootstrap.sh",
+      "_资料/vps/build-profile.py"
+    ],
+    "generated": [
+      "_资料/vps/node-info.json",
+      "_资料/vps/clash-profile.yaml",
+      "_资料/vps/root-password.txt"
+    ],
+    "installed_profile": "~/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/profiles/USVPSA27F06.yaml"
+  },
+  "notes": [
+    "不要把 node-info.json / root-password.txt / clash-profile.yaml 内容发到聊天或提交 git",
+    "旧 root 密码与旧 REALITY 密钥已在本次会话轮换",
+    "本机登录项仍有: Notion, 扣子, Clash Verge, 夸克, Typeless, 豆包, Comet, 阶跃AI, CC Switch",
+    "遇到连不上先看 ~/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/logs/sidecar/sidecar_latest.log"
+  ],
+  "hy2": {
+    "enabled": true,
+    "service": "hysteria-server.service active",
+    "listen": "443/udp",
+    "cert": "self-signed CN=www.apple.com",
+    "masquerade": "proxy https://www.apple.com/",
+    "bandwidth": "up 100 mbps / down 50 mbps (server)",
+    "password_file": "_资料/vps/hy2-password.txt",
+    "clash_node": "US-VPS-HY2 (default selected)",
+    "note": "需要 ufw 443/udp 放行（已做）；Xray 仍占 443/tcp"
+  },
+  "speed_tests_2026_12_19_1730": {
+    "ping_vps_icmp": "avg ~195-214ms, min ~162-180ms, some ICMP loss 10-20%",
+    "domestic_baseline": "2.55 MB/s via aliyun mirror",
+    "vless": "1.4-1.8 MB/s; google tls ~0.97s, ttfb ~1.39s",
+    "hy2": "4.5-5.3 MB/s; google tls ~0.53-0.62s, ttfb ~0.75-0.83s",
+    "note": "Hysteria2 在丢包链路上明显更快；无法降低物理 RTT"
+  },
+  "next_upgrade_options": [
+    "香港/日本/新加坡 CN2 GIA 或三网优化节点：RTT 可到 30-90ms，价格更高",
+    "美西 CN2 GIA / AS9929 / CMIN2 优化线路：RTT ~150-170ms，晚高峰稳",
+    "当前 RackNerd 同价位换机房意义不大；升级内存不降低延迟",
+    "中转方案（低延迟入口 + 美国落地）复杂且需额外费用"
+  ],
+  "vnstat": {
+    "installed": true,
+    "interface": "eth0",
+    "timezone": "UTC (aligned with RackNerd monthly reset 00:00 UTC on 1st)",
+    "mac_view": "双击桌面 查看VPS流量.command 或终端 vps-traffic；脚本 _资料/vps/traffic.py",
+    "note": "vnstat 从 2026-12-19 18:10 左右开始记账；2026-12 的展示里补了面板早期 1.7GB baseline"
+  }
+}

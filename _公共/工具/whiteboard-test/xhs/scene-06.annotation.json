@@ -1,0 +1,107 @@
+{
+ "sceneId": "scene-06",
+ "canvas": {
+  "width": 2048,
+  "height": 1152
+ },
+ "storyBasis": "初期阶段：样本太少、只适用 AI 评测，另两篇依然被封/限流",
+ "sceneDurationMs": 35799,
+ "elements": [
+  {
+   "id": "part1",
+   "label": "第 1 组",
+   "sequence": 1,
+   "narrativeRole": "场景铺垫",
+   "subtitle": "初期阶段：样本太少、只适用 AI 评测，另两篇依然被封/限流",
+   "type": "element",
+   "region": {
+    "x": 74,
+    "y": 282,
+    "width": 710,
+    "height": 556
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 200,
+    "durationMs": 11733,
+    "maskPaddingPx": 20,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     94,
+     302
+    ],
+    "end": [
+     764,
+     818
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "part2",
+   "label": "第 2 组",
+   "sequence": 2,
+   "narrativeRole": "主体",
+   "subtitle": "初期阶段：样本太少、只适用 AI 评测，另两篇依然被封/限流",
+   "type": "element",
+   "region": {
+    "x": 861,
+    "y": 473,
+    "width": 589,
+    "height": 356
+   },
+   "reveal": {
+    "direction": "left_to_right",
+    "startMs": 12133,
+    "durationMs": 11733,
+    "maskPaddingPx": 20,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     881,
+     493
+    ],
+    "end": [
+     1430,
+     809
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "part3",
+   "label": "第 3 组",
+   "sequence": 3,
+   "narrativeRole": "动作变化",
+   "subtitle": "初期阶段：样本太少、只适用 AI 评测，另两篇依然被封/限流",
+   "type": "element",
+   "region": {
+    "x": 1593,
+    "y": 306,
+    "width": 402,
+    "height": 519
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 24066,
+    "durationMs": 11733,
+    "maskPaddingPx": 20,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     1613,
+     326
+    ],
+    "end": [
+     1975,
+     805
+    ],
+    "easing": "easeInOut"
+   }
+  }
+ ]
+}

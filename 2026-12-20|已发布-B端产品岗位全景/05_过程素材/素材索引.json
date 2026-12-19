@@ -1,0 +1,118 @@
+{
+  "folder": "制作中|B端产品岗位全景-2026-12-18",
+  "name": "B端产品岗位全景",
+  "date": "2026-12-18",
+  "created": "2026-12-18 22:55",
+  "items": [
+    {
+      "kind": "doc",
+      "dir": "01_稿件",
+      "file": "岗位地图_v1.md",
+      "rel": "01_稿件/岗位地图_v1.md",
+      "note": "五序列23岗位总览表/边界对比/软硬件差异/协作链/10集切片建议",
+      "source": "对话",
+      "added": "2026-12-18 22:56",
+      "original": "/Users/jacob/Desktop/Jacob-自媒体/_scratch_岗位地图.md"
+    },
+    {
+      "kind": "doc",
+      "dir": "01_稿件",
+      "file": "Token算力部署系列_分集规划.md",
+      "rel": "01_稿件/Token算力部署系列_分集规划.md",
+      "note": "Token算力部署系列：6/14/20三档体量 + 标准版14集分集表 + 23岗交叉表 + 先做1集验证路径",
+      "source": "对话",
+      "added": "2026-12-18 23:38",
+      "original": "/Users/jacob/Desktop/Jacob-自媒体/_scratch_token算力系列规划.md"
+    },
+    {
+      "kind": "cartoon",
+      "dir": "05_过程素材/04_卡通素材",
+      "file": "手绘白板_市场序列四象限.jpg",
+      "rel": "05_过程素材/04_卡通素材/手绘白板_市场序列四象限.jpg",
+      "note": "手绘白板：市场序列四象限（销售/售前/市场/运营），可作封面与开场关系图底稿",
+      "source": "对话",
+      "added": "2026-12-19 02:31",
+      "original": "/Users/jacob/Desktop/Jacob-自媒体/_scratch_手绘白板_市场序列.jpg"
+    },
+    {
+      "kind": "doc",
+      "dir": "01_稿件",
+      "file": "市场序列_名词解释与视频形制.md",
+      "rel": "01_稿件/市场序列_名词解释与视频形制.md",
+      "note": "市场序列名词解释：9+4+6+3个词定义与误用 + 象限配形制 + 单集SOP + 首批7个爆点词对",
+      "source": "对话",
+      "added": "2026-12-19 02:31",
+      "original": "/Users/jacob/Desktop/Jacob-自媒体/_scratch_市场序列名词解释.md"
+    },
+    {
+      "kind": "script",
+      "dir": "05_过程素材/03_生成脚本",
+      "file": "whiteboard_gen.py",
+      "rel": "05_过程素材/03_生成脚本/whiteboard_gen.py",
+      "note": "线稿视频生成器：PIL手绘抖动+逐帧推进+逐字揭示，rawvideo管道喂ffmpeg；支持横/竖版、--poster定格",
+      "source": "对话",
+      "added": "2026-12-19 02:37",
+      "original": "/Users/jacob/Desktop/Jacob-自媒体/whiteboard_gen.py"
+    },
+    {
+      "kind": "video",
+      "dir": "05_过程素材/08_视频预览与小样",
+      "file": "市场序列关系图_线稿_16x9_60fps.mp4",
+      "rel": "05_过程素材/08_视频预览与小样/市场序列关系图_线稿_16x9_60fps.mp4",
+      "note": "市场序列四象限线稿动画 16:9 1920x1080 60fps 16.6s（B站/YouTube）",
+      "source": "对话",
+      "added": "2026-12-19 02:37",
+      "original": "/Users/jacob/Desktop/Jacob-自媒体/市场序列关系图_线稿_16x9_60fps.mp4"
+    },
+    {
+      "kind": "video",
+      "dir": "05_过程素材/08_视频预览与小样",
+      "file": "市场序列关系图_线稿_9x16_30fps.mp4",
+      "rel": "05_过程素材/08_视频预览与小样/市场序列关系图_线稿_9x16_30fps.mp4",
+      "note": "同内容竖版 1080x1920（抖音/视频号/小红书）",
+      "source": "对话",
+      "added": "2026-12-19 02:37",
+      "original": "/Users/jacob/Desktop/Jacob-自媒体/市场序列关系图_线稿_9x16_30fps.mp4"
+    },
+    {
+      "kind": "cover-iter",
+      "dir": "05_过程素材/01_封面迭代",
+      "file": "市场序列关系图_线稿_定格.png",
+      "rel": "05_过程素材/01_封面迭代/市场序列关系图_线稿_定格.png",
+      "note": "画满后的定格帧，可当封面底图/首帧",
+      "source": "对话",
+      "added": "2026-12-19 02:37",
+      "original": "/Users/jacob/Desktop/Jacob-自媒体/市场序列关系图_线稿_定格.png"
+    },
+    {
+      "kind": "doc",
+      "dir": "01_稿件",
+      "file": "市场岗位职能地图_v1.md",
+      "rel": "01_稿件/市场岗位职能地图_v1.md",
+      "note": "市场岗位职能地图：战略/传播/获客/支撑四层11项职能 + B端vsC端错位 + 最小市场部配置 + 5个误区",
+      "source": "对话",
+      "added": "2026-12-19 15:31",
+      "original": "/Users/jacob/Desktop/Jacob-自媒体/_scratch_市场岗位职能地图.md"
+    },
+    {
+      "kind": "evidence",
+      "dir": "05_过程素材/06_证据帧",
+      "file": "插件验证_侧边栏画布预览.webp",
+      "rel": "05_过程素材/06_证据帧/插件验证_侧边栏画布预览.webp",
+      "note": "插件验证：右侧边栏成功渲染 B端岗位地图-手绘稿.excalidraw（四象限+团队框可见，标签页显示 Excalidraw 画布）",
+      "source": "对话",
+      "added": "2026-12-19 22:39",
+      "original": "/tmp/plugin_verify.webp"
+    },
+    {
+      "kind": "evidence",
+      "dir": "05_过程素材/06_证据帧",
+      "file": "内嵌Excalidraw编辑器_验证.webp",
+      "rel": "05_过程素材/06_证据帧/内嵌Excalidraw编辑器_验证.webp",
+      "note": "内嵌 Excalidraw 编辑器验证：侧边栏可编辑画布 + 顶部保存条",
+      "source": "对话",
+      "added": "2026-12-19 22:53",
+      "original": "/tmp/exc_editor_proof.webp"
+    }
+  ]
+}

@@ -483,12 +483,19 @@ def main():
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     all_ok = True
-    if str(cfg.get("style", "")).lower() == "random":
-        import random
-        packs = sorted(d.parent.name for d in STYLES.glob("*/style.json")
-                       if (d.parent / "bg-3x4.png").exists() and (d.parent / "portrait.png").exists())
-        cfg["style"] = random.choice(packs) if packs else "ghibli"
-        print(f"  [style] random -> {cfg['style']}")
+    if str(cfg.get("style", "")).lower() in ("random", "auto"):
+        # 轮转：固定顺序，每出一次往前挪一格（默认从最后一款开始，倒着走）
+        try:
+            sys.path.insert(0, str(SKILL / "tools"))
+            import pick_style
+            doc = pick_style.load(pick_style.complete_packs())
+            pack, advanced = pick_style.next_style(doc, video=cfg.get("video"))
+            cfg["style"] = pack
+            print(f"  [style] auto -> {pack}（{pick_style.name_of(pack)}）"
+                  + ("" if advanced else "　[同视频复用]"))
+        except Exception as e:
+            cfg.setdefault("style", "ghibli")
+            print(f"  [style] auto 失败，回退：{e}")
     editorial = str(cfg.get("layout", "")).lower() == "editorial"
     board_icons = []
     if editorial:

@@ -1,0 +1,33 @@
+{
+  "name": "flythrough",
+  "label": "桌面穿梭",
+  "bg": "#14161F",
+  "ink": "#F2F1ED",
+  "muted": "#9C9AA8",
+  "accent": "#8B7CF6",
+  "accent2": "#3DD3C0",
+  "panel": "#1E2130",
+  "border": "#3A3E55",
+  "grid": null,
+  "grid_step": 64,
+  "radius": 20,
+  "shadow": {"color": "#000000", "alpha": 70, "blur": 24, "dy": 14},
+  "texture": false,
+  "texture_strength": 4,
+  "font_family": "hiragino",
+  "head_index": 2,
+  "body_index": 0,
+  "motion": {"in_ms": 300, "out_ms": 200, "stagger_ms": 80},
+  "caption": {
+    "color": "#FFFFFF",
+    "stroke": "#0B0C12",
+    "stroke_width": 5,
+    "size": 41,
+    "y": 0.885,
+    "bg": null,
+    "bg_alpha": 110,
+    "max_chars": 20,
+    "bold_index": 2
+  },
+  "vertical": {"board": "#14161F", "grid": null}
+}

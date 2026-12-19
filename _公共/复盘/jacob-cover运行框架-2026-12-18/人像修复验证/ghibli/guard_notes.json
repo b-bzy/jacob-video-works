@@ -1,0 +1,15 @@
+{
+  "ran_at": "2026-12-19T21:23:16",
+  "entries": [
+    {
+      "field": "aspects",
+      "action": "keep",
+      "reason": "自定义画幅 ['3x4']"
+    },
+    {
+      "field": "board.rows",
+      "action": "missing",
+      "reason": "list 白板少于 2 行，需人工补内容"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+ "sceneId": "scene-07",
+ "canvas": {
+  "width": 2048,
+  "height": 1152
+ },
+ "storyBasis": "结尾：期待改完之后数据能不能好看一点",
+ "sceneDurationMs": 14500,
+ "elements": [
+  {
+   "id": "part1",
+   "label": "第 1 组",
+   "sequence": 1,
+   "narrativeRole": "场景铺垫",
+   "subtitle": "结尾：期待改完之后数据能不能好看一点",
+   "type": "element",
+   "region": {
+    "x": 434,
+    "y": 89,
+    "width": 407,
+    "height": 926
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 200,
+    "durationMs": 4633,
+    "maskPaddingPx": 20,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     454,
+     109
+    ],
+    "end": [
+     821,
+     995
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "part2",
+   "label": "第 2 组",
+   "sequence": 2,
+   "narrativeRole": "主体",
+   "subtitle": "结尾：期待改完之后数据能不能好看一点",
+   "type": "element",
+   "region": {
+    "x": 795,
+    "y": 89,
+    "width": 226,
+    "height": 926
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 5033,
+    "durationMs": 4633,
+    "maskPaddingPx": 20,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     815,
+     109
+    ],
+    "end": [
+     1001,
+     995
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "part3",
+   "label": "第 3 组",
+   "sequence": 3,
+   "narrativeRole": "动作变化",
+   "subtitle": "结尾：期待改完之后数据能不能好看一点",
+   "type": "element",
+   "region": {
+    "x": 975,
+    "y": 89,
+    "width": 237,
+    "height": 926
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 9866,
+    "durationMs": 4633,
+    "maskPaddingPx": 20,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     995,
+     109
+    ],
+    "end": [
+     1192,
+     995
+    ],
+    "easing": "easeInOut"
+   }
+  }
+ ]
+}

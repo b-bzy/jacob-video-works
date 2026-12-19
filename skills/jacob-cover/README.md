@@ -15,8 +15,71 @@
 - **品牌 Logo**：`brand-logos/` 28 个产品图标，命中主产品就画在标题上方（纯图标）
 - **工具图标**：贴白板内容块尾部，3D 挤出效果
 - **人像**：风格包内置 `portrait.png`，画高 37.5%，右下角
-- **风格包**：`ghibli` 宫崎骏水彩田园（默认）、`ink` 国风水墨淡彩
+- **风格包**：`ghibli` 宫崎骏（默认）、`anime` 日系动画、`claymation` 黏土定格、`futurism` 未来主义、`guochao` 红金国潮、`gallery` 明亮画廊、`vangogh` 梵高、`vaporwave` 蒸汽波
 - **场景**：每片换一景（海岛 / 林间 / 雨町 / 夜月 / 花田…），避免连续两条同景
+
+## 十二款风格
+
+同一套标题 / 白板 / 人像，只换风格包 —— 选一个就按它出三画幅。以下都是**真实出图**，不是示意：
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="styles/ghibli/sample.png" width="210"><br><sub><b>ghibli</b> · 宫崎骏 · 水彩田园<br>暖斜阳 / 大片天空 / 草坡团树</sub></td>
+<td align="center" width="25%"><img src="styles/anime/sample.png" width="210"><br><sub><b>anime</b> · 日系动画 · 都市黄昏<br>清晰线条 / 暮色天空 / 暖窗灯光</sub></td>
+<td align="center" width="25%"><img src="styles/claymation/sample.png" width="210"><br><sub><b>claymation</b> · 黏土定格 · plasticine<br>橡皮泥质感 / 指纹捏痕 / 柔棚光</sub></td>
+<td align="center" width="25%"><img src="styles/futurism/sample.png" width="210"><br><sub><b>futurism</b> · 未来主义 · 科技发光<br>冷蓝金属 / 发光界面 / 暗底浅字</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><img src="styles/guochao/sample.png" width="210"><br><sub><b>guochao</b> · 红金国潮 · 喜庆华丽<br>中国红 + 鎏金 + 灯笼云纹</sub></td>
+<td align="center" width="25%"><img src="styles/gallery/sample.png" width="210"><br><sub><b>gallery</b> · 明亮画廊 · 杂志浅底<br>暖瓷白 / 淡彩雾气 / 通透明亮</sub></td>
+<td align="center" width="25%"><img src="styles/vangogh/sample.png" width="210"><br><sub><b>vangogh</b> · 梵高 · 厚涂油画<br>漩涡笔触 / 浓烈饱和 / 星夜感</sub></td>
+<td align="center" width="25%"><img src="styles/vaporwave/sample.png" width="210"><br><sub><b>vaporwave</b> · 蒸汽波 · 复古霓虹<br>粉紫渐变 / 霓虹网格 / 复古雕塑</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><img src="styles/porcelain/sample.png" width="210"><br><sub><b>porcelain</b> · 青花瓷绘 · 钴蓝白瓷<br>钴蓝线描 / 白瓷底 / 连续边饰</sub></td>
+<td align="center" width="25%"><img src="styles/pixel/sample.png" width="210"><br><sub><b>pixel</b> · 像素艺术 · 16bit<br>方块像素 / 有限色盘 / 抖动明暗</sub></td>
+<td align="center" width="25%"><img src="styles/lowpoly/sample.png" width="210"><br><sub><b>lowpoly</b> · 低多边形 · 几何雕塑<br>三角切面 / 平面着色 / 硬边折线</sub></td>
+<td align="center" width="25%"><img src="styles/chibi/sample.png" width="210"><br><sub><b>chibi</b> · Q版 · 大头小身<br>圆润比例 / 夸张表情 / 强 IP 感</sub></td>
+</tr>
+</table>
+
+| 包 | 定位 | 一句话气质 | 适合 |
+| --- | --- | --- | --- |
+| `ghibli` | 宫崎骏 · 水彩田园 | 暖斜阳 / 大片天空 / 草坡团树 | 最稳、最不容易出错 |
+| `anime` | 日系动画 · 都市黄昏 | 清晰线条 / 暮色天空 / 暖窗灯光 | 成长 / 生活 / 叙事 |
+| `claymation` | 黏土定格 · plasticine | 橡皮泥质感 / 指纹捏痕 / 柔棚光 | 手作 / 故事 / 亲子 |
+| `futurism` | 未来主义 · 科技发光 | 冷蓝金属 / 发光界面 / 暗底浅字 | AI / 工具 / 前沿 |
+| `guochao` | 红金国潮 · 喜庆华丽 | 中国红 + 鎏金 + 灯笼云纹 | 节日 / 品牌 / 国潮 |
+| `gallery` | 明亮画廊 · 杂志浅底 | 暖瓷白 / 淡彩雾气 / 通透明亮 | 评测 / 方法 / 产品 |
+| `vangogh` | 梵高 · 厚涂油画 | 漩涡笔触 / 浓烈饱和 / 星夜感 | 情绪 / 观念 / 故事 |
+| `vaporwave` | 蒸汽波 · 复古霓虹 | 粉紫渐变 / 霓虹网格 / 复古雕塑 | 怀旧 / 审美 / 音乐 |
+| `porcelain` | 青花瓷绘 · 钴蓝白瓷 | 钴蓝线描 / 白瓷底 / 连续边饰 | 文化 / 品质 / 传统 |
+| `pixel` | 像素艺术 · 16bit | 方块像素 / 有限色盘 / 抖动明暗 | 游戏 / 技术 / 趣味 |
+| `lowpoly` | 低多边形 · 几何雕塑 | 三角切面 / 平面着色 / 硬边折线 | 科技 / 产品 / 设计 |
+| `chibi` | Q版 · 大头小身 | 圆润比例 / 夸张表情 / 强 IP 感 | 轻松 / 日常 / IP |
+
+想看全部并排对比：
+
+```bash
+python3 tools/style_board.py --out /tmp/style-board.png --cols 4 --cell 620
+```
+
+### 风格怎么出（轮转，不随机）
+
+默认 `"style": "auto"`：按固定顺序轮转，每出一次往前走一格，走完一圈回到起点，从**最后一款**开始倒着走：
+
+```
+chibi → lowpoly → pixel → porcelain → vaporwave → vangogh
+→ gallery → guochao → futurism → claymation → anime → ghibli → chibi …
+```
+
+节日/品牌等特殊需求直接写包名特批（`"style": "guochao"`），**不推进指针**，后面照旧轮。
+
+```bash
+python3 tools/pick_style.py --peek                     # 下一次轮哪款
+python3 tools/pick_style.py --reset --start chibi     # 重置起点
+python3 tools/pick_style.py --explicit guochao        # 记一次特批
+```
 
 ## 安装
 
@@ -92,7 +155,8 @@ python3 tools/match_logos.py --title "Codex 能干什么"           # 品牌 Log
 | `tools/build_new_style.py` | 一键建新风格包（bg×3 + 人像 + 字体 + style.json + sample） |
 | `tools/ref_style_scenes.py` | 用真实风景照做图生图，渲染成风格包画风的三画幅场景底图 |
 | `tools/auto_icons.py` | 按标题/主题自动挑 1–2 个图标，白板必须有图标 |
-| `tools/portrait_polish.py` | 人像打磨：白底抠像（去碎白斑）+ 锐化 + 提对比 |
+| `tools/portrait_cutout.py` | 人像纯轮廓抠像：自适应容差泛洪 + 去碎块 + 边缘去白（去白底/米底色块） |
+| `tools/portrait_polish.py` | 人像打磨：锐化 + 提对比（抠像之后再跑） |
 | `diagram.py` | 关系图绘制（funnel / split） |
 | `brand-logos/` | 品牌 Logo（迁移自 oil-cover，商标归各自公司） |
 | `styles/<包>/` | 风格包：三画幅背景、人像、字体、`style.json` 主题色 |

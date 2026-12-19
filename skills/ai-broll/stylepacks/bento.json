@@ -1,0 +1,33 @@
+{
+  "name": "bento",
+  "label": "便当卡片",
+  "bg": "#FAF6EC",
+  "ink": "#22221F",
+  "muted": "#7A7568",
+  "accent": "#2E7D5B",
+  "accent2": "#F0A33C",
+  "panel": "#FFFFFF",
+  "border": "#22221F",
+  "grid": "#EDE6D6",
+  "grid_step": 40,
+  "radius": 26,
+  "shadow": {"color": "#2E2A20", "alpha": 30, "blur": 20, "dy": 12},
+  "texture": true,
+  "texture_strength": 6,
+  "font_family": "hiragino",
+  "head_index": 2,
+  "body_index": 0,
+  "motion": {"in_ms": 380, "out_ms": 240, "stagger_ms": 110},
+  "caption": {
+    "color": "#FFFFFF",
+    "stroke": "#151512",
+    "stroke_width": 5,
+    "size": 41,
+    "y": 0.885,
+    "bg": null,
+    "bg_alpha": 100,
+    "max_chars": 20,
+    "bold_index": 2
+  },
+  "vertical": {"board": "#FAF6EC", "grid": "#EDE6D6"}
+}

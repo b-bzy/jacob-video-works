@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-17T23:45:58",
+  "ran_at": "2026-12-19T17:28:09",
   "entries": [
     {
       "field": "aspects",
@@ -7,9 +7,9 @@
       "reason": "自定义画幅 ['3x4']"
     },
     {
-      "field": "board.type",
-      "action": "fallback",
-      "reason": "未知形态 card，回退 list"
+      "field": "board.rows",
+      "action": "missing",
+      "reason": "list 白板少于 2 行，需人工补内容"
     }
   ]
 }
