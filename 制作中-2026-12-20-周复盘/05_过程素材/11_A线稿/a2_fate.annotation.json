@@ -1,0 +1,171 @@
+{
+  "sceneId": "a2_fate",
+  "canvas": {
+    "width": 2048,
+    "height": 1152
+  },
+  "storyBasis": "3 篇被限，1 篇跑出",
+  "sceneDurationMs": 20000,
+  "elements": [
+    {
+      "id": "part1",
+      "label": "第 1 区",
+      "narrativeRole": "主体",
+      "type": "element",
+      "subtitle": "3 篇被限",
+      "sequence": 1,
+      "region": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 1152
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 0,
+        "durationMs": 3000,
+        "maskPaddingPx": 20,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          40,
+          80
+        ],
+        "end": [
+          390,
+          1072
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "part2",
+      "label": "第 2 区",
+      "narrativeRole": "主体",
+      "type": "element",
+      "subtitle": "发不出去",
+      "sequence": 2,
+      "region": {
+        "x": 410,
+        "y": 0,
+        "width": 430,
+        "height": 1152
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 3000,
+        "durationMs": 3000,
+        "maskPaddingPx": 20,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          450,
+          80
+        ],
+        "end": [
+          800,
+          1072
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "part3",
+      "label": "第 3 区",
+      "narrativeRole": "主体",
+      "type": "element",
+      "subtitle": "1 篇跑出",
+      "sequence": 3,
+      "region": {
+        "x": 820,
+        "y": 0,
+        "width": 430,
+        "height": 1152
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 6000,
+        "durationMs": 3000,
+        "maskPaddingPx": 20,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          860,
+          80
+        ],
+        "end": [
+          1210,
+          1072
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "part4",
+      "label": "第 4 区",
+      "narrativeRole": "视觉中心",
+      "type": "element",
+      "subtitle": "向上",
+      "sequence": 4,
+      "region": {
+        "x": 1230,
+        "y": 0,
+        "width": 430,
+        "height": 1152
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 9000,
+        "durationMs": 3000,
+        "maskPaddingPx": 20,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          1270,
+          80
+        ],
+        "end": [
+          1620,
+          1072
+        ],
+        "easing": "easeInOut"
+      }
+    },
+    {
+      "id": "part5",
+      "label": "第 5 区",
+      "narrativeRole": "主体",
+      "type": "element",
+      "subtitle": "结果",
+      "sequence": 5,
+      "region": {
+        "x": 1640,
+        "y": 0,
+        "width": 408,
+        "height": 1152
+      },
+      "reveal": {
+        "direction": "top_to_bottom",
+        "startMs": 12000,
+        "durationMs": 3000,
+        "maskPaddingPx": 20,
+        "protectedRegions": []
+      },
+      "handPath": {
+        "start": [
+          1680,
+          80
+        ],
+        "end": [
+          2008,
+          1072
+        ],
+        "easing": "easeInOut"
+      }
+    }
+  ]
+}

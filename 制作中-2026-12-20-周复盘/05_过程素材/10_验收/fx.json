@@ -1,9 +1,12 @@
 [
- {"in":0,"out":58.52,"kind":"B","id":"screen-01","evidence":"原片屏幕录制 Excalidraw 六平台战报"},
- {"in":58.52,"out":67.00,"kind":"A","id":"card-time","evidence":"04_卡通素材/耗时-9x16.png"},
- {"in":67.00,"out":129.32,"kind":"B","id":"screen-02","evidence":"原片屏幕录制：耗时/流程"},
- {"in":129.32,"out":137.89,"kind":"A","id":"card-skill","evidence":"04_卡通素材/SKILL进度-9x16.png"},
- {"in":137.89,"out":211.55,"kind":"B","id":"screen-03","evidence":"原片屏幕录制：SKILL 讲解"},
- {"in":211.55,"out":218.40,"kind":"A","id":"card-next","evidence":"04_卡通素材/下周改进-9x16.png"},
- {"in":218.40,"out":246.35,"kind":"B","id":"screen-04","evidence":"原片屏幕录制：下周改进/收尾"}
+ {"in":0,"out":17.09,"kind":"B","id":"A1","evidence":"a1_battle.mp4 / a1_battle.png（战报：4篇→6平台）"},
+ {"in":17.09,"out":25.64,"kind":"B","id":"screen-01","evidence":"原片屏幕录制：战报收尾"},
+ {"in":25.64,"out":42.74,"kind":"B","id":"A2","evidence":"a2_fate.mp4 / a2_fate.png（战报：3封/1爆）"},
+ {"in":42.74,"out":58.52,"kind":"B","id":"screen-02","evidence":"原片屏幕录制：耗时开场"},
+ {"in":58.52,"out":75.62,"kind":"B","id":"A3","evidence":"a3_time.mp4 / a3_time.png（耗时30h→8h→4h→3h）"},
+ {"in":75.62,"out":129.32,"kind":"B","id":"screen-03","evidence":"原片屏幕录制：耗时/流程/方向"},
+ {"in":129.32,"out":146.41,"kind":"B","id":"A4","evidence":"a4_skill.mp4 / a4_skill.png（7 SKILL，3能用4在路上）"},
+ {"in":146.41,"out":211.56,"kind":"B","id":"screen-04","evidence":"原片屏幕录制：SKILL 讲解"},
+ {"in":211.56,"out":218.40,"kind":"A","id":"B1","evidence":"04_卡通素材/下周改进-9x16.png（真实素材卡，全屏）"},
+ {"in":218.40,"out":246.35,"kind":"B","id":"screen-05","evidence":"原片屏幕录制：下周改进/收尾"}
 ]
