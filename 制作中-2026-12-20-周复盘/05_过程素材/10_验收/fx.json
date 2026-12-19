@@ -1,0 +1,9 @@
+[
+ {"in":0,"out":58.52,"kind":"B","id":"screen-01","evidence":"原片屏幕录制 Excalidraw 六平台战报"},
+ {"in":58.52,"out":67.00,"kind":"A","id":"card-time","evidence":"04_卡通素材/耗时-9x16.png"},
+ {"in":67.00,"out":129.32,"kind":"B","id":"screen-02","evidence":"原片屏幕录制：耗时/流程"},
+ {"in":129.32,"out":137.89,"kind":"A","id":"card-skill","evidence":"04_卡通素材/SKILL进度-9x16.png"},
+ {"in":137.89,"out":211.55,"kind":"B","id":"screen-03","evidence":"原片屏幕录制：SKILL 讲解"},
+ {"in":211.55,"out":218.40,"kind":"A","id":"card-next","evidence":"04_卡通素材/下周改进-9x16.png"},
+ {"in":218.40,"out":246.35,"kind":"B","id":"screen-04","evidence":"原片屏幕录制：下周改进/收尾"}
+]
