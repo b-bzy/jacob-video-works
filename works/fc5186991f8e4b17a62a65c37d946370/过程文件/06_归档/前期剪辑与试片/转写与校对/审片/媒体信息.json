@@ -1,0 +1,28 @@
+{
+  "video": "~/Desktop/media/实剪_1220/原片/原片_周复盘_CleanShot.mp4",
+  "step_seconds": 32,
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 870,
+      "height": 836,
+      "avg_frame_rate": "3703200/373219"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "avg_frame_rate": "0/0"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "avg_frame_rate": "0/0"
+    }
+  ],
+  "format": {
+    "duration": "622.031667"
+  }
+}

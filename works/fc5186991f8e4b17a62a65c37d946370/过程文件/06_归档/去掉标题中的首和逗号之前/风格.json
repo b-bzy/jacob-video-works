@@ -1,0 +1,13 @@
+{
+  "cover": {
+    "style": "claymation",
+    "portrait": "~/Desktop/media/jacob-cover/styles/claymation/portrait.png",
+    "scene": "高山公路与旅馆",
+    "backend": "agent_imagegen",
+    "backgrounds": {
+      "4x3": "~/Desktop/media/jacob-cover/styles/ghibli/scenes/高山公路与旅馆/bg-4x3.png",
+      "3x4": "~/Desktop/media/jacob-cover/styles/ghibli/scenes/高山公路与旅馆/bg-3x4.png",
+      "16x9": "~/Desktop/media/jacob-cover/styles/ghibli/scenes/高山公路与旅馆/bg-16x9.png"
+    }
+  }
+}
