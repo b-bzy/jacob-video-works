@@ -1,0 +1,77 @@
+[
+  {
+    "kind": "图片",
+    "file": "~/Desktop/media/剪辑素材库/图片/bg-16x9-dfab74d23fc39aaa.png",
+    "sources": [
+      {
+        "project": "实剪_1220/B端产品岗位全景",
+        "path": "05_过程素材/01_封面迭代/场景/bg-16x9.png"
+      }
+    ],
+    "tags": [
+      "卡通",
+      "城市",
+      "日出",
+      "楼群",
+      "横屏留白背景",
+      "绿色",
+      "职场",
+      "通勤"
+    ],
+    "picked": true,
+    "width": 2048,
+    "height": 1152,
+    "sha256": "dfab74d23fc39aaa5416d210b68bf236dd63d669726da490cbbad1e03f0107cd",
+    "same_project": true
+  },
+  {
+    "kind": "视频片段",
+    "file": "~/Desktop/media/剪辑素材库/视频片段/三幕原声速览-a842e9524bcdc02c.mp4",
+    "sources": [
+      {
+        "project": "实剪_1220/B端产品岗位全景",
+        "path": "05_过程素材/08_视频预览与小样/线稿审看版/三幕原声速览.mp4"
+      }
+    ],
+    "tags": [],
+    "picked": false,
+    "seconds": 30.0,
+    "width": 1920,
+    "height": 1080,
+    "sha256": "a842e9524bcdc02cedac50653775b20bc3d6b0f211adba4ecc6b54a1fd93998f",
+    "same_project": true
+  },
+  {
+    "kind": "图片",
+    "file": "~/Desktop/media/剪辑素材库/图片/预览图-e56248c6e3e049f8.jpg",
+    "sources": [
+      {
+        "project": "实剪_1220/B端产品岗位全景",
+        "path": "05_过程素材/08_视频预览与小样/预览图.jpg"
+      }
+    ],
+    "tags": [],
+    "picked": false,
+    "width": 1920,
+    "height": 1080,
+    "sha256": "e56248c6e3e049f80260e4f13f3abfcfe5cf0f35f84f11a9a6e01c1ed15e6a56",
+    "same_project": true
+  },
+  {
+    "kind": "图片",
+    "file": "~/Desktop/media/剪辑素材库/图片/竖屏抽帧-7ff54ab38339291d.png",
+    "sources": [
+      {
+        "project": "实剪_1220/B端产品岗位全景",
+        "path": "05_过程素材/08_视频预览与小样/竖屏抽帧.png"
+      }
+    ],
+    "tags": [],
+    "picked": false,
+    "width": 1008,
+    "height": 896,
+    "sha256": "7ff54ab38339291d00065b2e1368bd065d1b0139109cacb251cbee970726826a",
+    "same_project": true
+  }
+]
+

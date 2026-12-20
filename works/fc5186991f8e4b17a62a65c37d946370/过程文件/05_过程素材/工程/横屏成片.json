@@ -1,0 +1,59 @@
+{
+  "adds": [
+    {
+      "durationFrames": 12211,
+      "startFrame": 0,
+      "id": "eb21d2c8-6ce5-4e82-aaf4-17c1dd1b2547",
+      "layout": {
+        "canvas": {
+          "width": 3840,
+          "height": 2160
+        },
+        "visible": {
+          "left": 0,
+          "top": 0,
+          "width": 3840,
+          "height": 2160
+        },
+        "visibleNormalized": {
+          "x": 0,
+          "y": 0,
+          "width": 1,
+          "height": 1
+        },
+        "canvasCoverage": 1
+      },
+      "linkedItemIds": [
+        "aa0c8dcc-f0e1-4621-8283-6ce786492977"
+      ],
+      "trackId": "dbf8c7f6-1e74-4046-a053-fc5496649501",
+      "type": "video",
+      "linkedItems": [
+        {
+          "durationFrames": 12211,
+          "startFrame": 0,
+          "id": "aa0c8dcc-f0e1-4621-8283-6ce786492977",
+          "linkedItemIds": [
+            "eb21d2c8-6ce5-4e82-aaf4-17c1dd1b2547"
+          ],
+          "trackId": "236cd0d1-00f4-4ebe-a46b-4b63e8527313",
+          "type": "audio"
+        }
+      ]
+    }
+  ],
+  "deletes": [],
+  "updates": [],
+  "linkChanges": [
+    {
+      "id": "b96b2190-9132-4764-9f37-29323f830acd",
+      "beforeItemIds": [],
+      "afterItemIds": [
+        "eb21d2c8-6ce5-4e82-aaf4-17c1dd1b2547",
+        "aa0c8dcc-f0e1-4621-8283-6ce786492977"
+      ]
+    }
+  ],
+  "editId": "fb6541d3-20be-4f2e-953e-b2d95939f147",
+  "editCredential": "c81f783e74c84f6b544030f62f26f152ae0272ed1a668a11"
+}

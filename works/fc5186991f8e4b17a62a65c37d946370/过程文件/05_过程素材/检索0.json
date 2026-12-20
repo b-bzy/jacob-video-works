@@ -1,0 +1,76 @@
+[
+  {
+    "kind": "图片",
+    "file": "~/Desktop/media/剪辑素材库/图片/bg-16x9-188b8475369dfa4e.png",
+    "sources": [
+      {
+        "project": "实剪_1220/周复盘",
+        "path": "05_过程素材/01_封面迭代/场景/bg-16x9.png"
+      }
+    ],
+    "tags": [
+      "复盘",
+      "小屋",
+      "小路",
+      "山丘",
+      "成长",
+      "横屏留白背景",
+      "田园",
+      "黏土"
+    ],
+    "picked": true,
+    "width": 2048,
+    "height": 1152,
+    "sha256": "188b8475369dfa4e08072c9bcede79b42903423e762dd9d3361b05690661b338",
+    "same_project": true
+  },
+  {
+    "kind": "图片",
+    "file": "~/Desktop/media/剪辑素材库/图片/预览图-eb7875a0288936e9.jpg",
+    "sources": [
+      {
+        "project": "实剪_1220/周复盘",
+        "path": "05_过程素材/08_视频预览与小样/预览图.jpg"
+      }
+    ],
+    "tags": [],
+    "picked": false,
+    "width": 1920,
+    "height": 1080,
+    "sha256": "eb7875a0288936e94068443fb373e48a90fda4370125fe3025146628c176be63",
+    "same_project": true
+  },
+  {
+    "kind": "图片",
+    "file": "~/Desktop/media/剪辑素材库/图片/竖屏抽帧-545ff9b56bc6c8a5.png",
+    "sources": [
+      {
+        "project": "实剪_1220/周复盘",
+        "path": "05_过程素材/08_视频预览与小样/竖屏抽帧.png"
+      }
+    ],
+    "tags": [],
+    "picked": false,
+    "width": 1008,
+    "height": 896,
+    "sha256": "545ff9b56bc6c8a530b392edc315b733065d51a7cf7feb45f0d2a85d5daef51c",
+    "same_project": true
+  },
+  {
+    "kind": "图片",
+    "file": "~/Desktop/media/剪辑素材库/图片/横屏抽帧-1470440fd29601f2.png",
+    "sources": [
+      {
+        "project": "实剪_1220/周复盘",
+        "path": "05_过程素材/08_视频预览与小样/横屏抽帧.png"
+      }
+    ],
+    "tags": [],
+    "picked": false,
+    "width": 1120,
+    "height": 1264,
+    "sha256": "1470440fd29601f219aea9244ed8f724ad028a63eac3b0b2bd7701df98427955",
+    "same_project": true
+  }
+]
+

@@ -1,0 +1,67 @@
+{
+  "video": "~/Desktop/media/实剪_1220/原片/原片_周复盘_CleanShot.mp4",
+  "video_stat": [
+    149615441,
+    1797762341395179139
+  ],
+  "aspect": "4x3",
+  "block_ratio": 11.421,
+  "model": null,
+  "frame": "F2",
+  "ts": 102.5,
+  "selected": "过程文件/03_封面文件/取证/evidence/selected.png",
+  "box_px": [
+    29,
+    220,
+    463,
+    258
+  ],
+  "source_size": [
+    870,
+    836
+  ],
+  "ocr": {
+    "status": "ok",
+    "engine": "Apple Vision",
+    "lines": [
+      {
+        "text": "全网总计跑出来7000+播放量/300次（点赞＋收藏＋转发）",
+        "confidence": 0.5,
+        "box": [
+          0.02764977921658971,
+          0.26315789263157896,
+          0.9631336405529953,
+          0.5263157894736842
+        ]
+      }
+    ],
+    "numbers": [
+      {
+        "value": "7000+",
+        "line": 0
+      },
+      {
+        "value": "300次",
+        "line": 0
+      }
+    ]
+  },
+  "raw_sha256": "53b482e86f86db762467c61be87757878bbd90f997d958025bc661858974c328",
+  "sha256": "53b482e86f86db762467c61be87757878bbd90f997d958025bc661858974c328",
+  "crop": {
+    "x": 0.03333333333333333,
+    "y": 0.2631578947368421,
+    "w": 0.49885057471264366,
+    "h": 0.045454545454545456
+  },
+  "header": "第一周 · 全网成绩单",
+  "reason": "本地 OCR 选块，标题命中 []，产品 []，得分 (0, 2, 2, 2)",
+  "evidence": "过程文件/03_封面文件/取证/evidence/evidence_raw_4x3.png",
+  "raw_evidence": "过程文件/03_封面文件/取证/evidence/evidence_raw_4x3.png",
+  "tightened": false,
+  "rebuilt": false,
+  "rebuild_model": null,
+  "qualifiers": [
+    "将近三百次互动"
+  ]
+}

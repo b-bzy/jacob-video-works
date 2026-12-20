@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "视频片段",
+    "file": "~/Desktop/media/剪辑素材库/视频片段/三幕原声速览-a842e9524bcdc02c.mp4",
+    "sources": [
+      {
+        "project": "实剪_1220/B端产品岗位全景",
+        "path": "05_过程素材/08_视频预览与小样/线稿审看版/三幕原声速览.mp4"
+      }
+    ],
+    "tags": [],
+    "picked": false,
+    "seconds": 30.0,
+    "width": 1920,
+    "height": 1080,
+    "sha256": "a842e9524bcdc02cedac50653775b20bc3d6b0f211adba4ecc6b54a1fd93998f",
+    "same_project": true
+  }
+]
+

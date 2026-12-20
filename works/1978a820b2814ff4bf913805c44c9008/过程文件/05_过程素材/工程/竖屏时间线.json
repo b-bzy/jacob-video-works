@@ -1,0 +1,16 @@
+{
+  "created": {
+    "audioTrackCount": 0,
+    "videoTrackCount": 1,
+    "trackCount": 1,
+    "active": false,
+    "compositionHeight": 3840,
+    "compositionWidth": 2160,
+    "canvas": "chosen",
+    "fps": 30,
+    "hidden": false,
+    "id": "f5e8fd9d77",
+    "mediaScaling": "fit",
+    "name": "05 竖屏 · 4K 线稿"
+  }
+}

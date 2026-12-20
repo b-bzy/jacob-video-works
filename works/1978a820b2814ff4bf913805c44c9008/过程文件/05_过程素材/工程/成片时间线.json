@@ -1,0 +1,74 @@
+{
+  "timelines": [
+    {
+      "audioTrackCount": 1,
+      "videoTrackCount": 1,
+      "trackCount": 2,
+      "active": true,
+      "compositionHeight": 854,
+      "compositionWidth": 856,
+      "canvas": "chosen",
+      "fps": 30,
+      "hidden": false,
+      "id": "32be99d325",
+      "mediaScaling": "fit",
+      "name": "01 口播剪辑 · 可改切点与字幕"
+    },
+    {
+      "audioTrackCount": 1,
+      "videoTrackCount": 1,
+      "trackCount": 2,
+      "active": false,
+      "compositionHeight": 3840,
+      "compositionWidth": 2160,
+      "canvas": "chosen",
+      "fps": 30,
+      "hidden": false,
+      "id": "f5e8fd9d77",
+      "mediaScaling": "fit",
+      "name": "05 竖屏 · 4K 线稿"
+    },
+    {
+      "audioTrackCount": 1,
+      "videoTrackCount": 1,
+      "trackCount": 2,
+      "active": false,
+      "compositionHeight": 2160,
+      "compositionWidth": 3840,
+      "canvas": "chosen",
+      "fps": 30,
+      "hidden": false,
+      "id": "4a63cc44c6",
+      "mediaScaling": "fit",
+      "name": "04 横屏 · 4K 线稿"
+    },
+    {
+      "audioTrackCount": 1,
+      "videoTrackCount": 1,
+      "trackCount": 2,
+      "active": false,
+      "compositionHeight": 1920,
+      "compositionWidth": 1080,
+      "canvas": "chosen",
+      "fps": 30,
+      "hidden": false,
+      "id": "286c49ee12",
+      "mediaScaling": "fit",
+      "name": "03 竖屏 · 含封面首帧"
+    },
+    {
+      "audioTrackCount": 1,
+      "videoTrackCount": 1,
+      "trackCount": 2,
+      "active": false,
+      "compositionHeight": 1080,
+      "compositionWidth": 1920,
+      "canvas": "chosen",
+      "fps": 30,
+      "hidden": false,
+      "id": "41128d3ade",
+      "mediaScaling": "fit",
+      "name": "02 横屏 · B站版"
+    }
+  ]
+}

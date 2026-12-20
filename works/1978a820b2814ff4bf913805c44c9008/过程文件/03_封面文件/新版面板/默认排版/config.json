@@ -1,0 +1,55 @@
+{
+  "video": "~/Desktop/media/实剪_1220/原片/原片_CleanShot_2026-12-19.mp4",
+  "style": "chibi",
+  "title": [
+    "B端科技公司",
+    "有哪些岗位？"
+  ],
+  "title_raw": "B端科技公司有哪些岗位？",
+  "title_source": "draft",
+  "board": {
+    "type": "diagram",
+    "shape": "roles",
+    "header": "三类岗位，各自负责什么？",
+    "content": {
+      "root": "岗位",
+      "rows": [
+        [
+          "市场",
+          "销售 · 售前 · 运营"
+        ],
+        [
+          "产研",
+          "产品 · 研发 · 算法"
+        ],
+        [
+          "职能",
+          "法务 · 财务 · 人力"
+        ]
+      ]
+    },
+    "products": [
+      {
+        "file": "xiaohongshu.png",
+        "label": "小红书",
+        "source": "transcript",
+        "mentions": 1,
+        "article_quote": "小红书笔记这种内容运营",
+        "article_line": 77,
+        "in_use": false
+      }
+    ]
+  },
+  "scene": "sea-island",
+  "topic": "",
+  "icons": "auto",
+  "transcript_path": "过程文件/01_稿件/B端产品岗位全景.srt",
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "过程文件/03_封面文件/新版面板/默认排版",
+  "resolved_scene": "sea-island",
+  "resolved_style": "chibi"
+}

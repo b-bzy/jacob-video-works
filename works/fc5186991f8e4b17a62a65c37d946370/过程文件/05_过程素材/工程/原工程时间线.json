@@ -1,0 +1,46 @@
+{
+  "timelines": [
+    {
+      "audioTrackCount": 1,
+      "videoTrackCount": 1,
+      "trackCount": 2,
+      "active": true,
+      "compositionHeight": 836,
+      "compositionWidth": 870,
+      "canvas": "chosen",
+      "fps": 30,
+      "hidden": false,
+      "id": "62f04da6dc",
+      "mediaScaling": "fit",
+      "name": "01 口播剪辑 · 可改切点与字幕"
+    },
+    {
+      "audioTrackCount": 1,
+      "videoTrackCount": 1,
+      "trackCount": 2,
+      "active": false,
+      "compositionHeight": 1920,
+      "compositionWidth": 1080,
+      "canvas": "chosen",
+      "fps": 30,
+      "hidden": false,
+      "id": "2ef009bdda",
+      "mediaScaling": "fit",
+      "name": "03 竖屏 · 含封面首帧"
+    },
+    {
+      "audioTrackCount": 1,
+      "videoTrackCount": 1,
+      "trackCount": 2,
+      "active": false,
+      "compositionHeight": 1080,
+      "compositionWidth": 1920,
+      "canvas": "chosen",
+      "fps": 30,
+      "hidden": false,
+      "id": "619dc1acfd",
+      "mediaScaling": "fit",
+      "name": "02 横屏 · B站版"
+    }
+  ]
+}

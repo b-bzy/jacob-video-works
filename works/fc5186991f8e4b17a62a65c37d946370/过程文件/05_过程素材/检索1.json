@@ -1,0 +1,69 @@
+[
+  {
+    "kind": "图片",
+    "file": "~/Desktop/media/剪辑素材库/图片/03_排版-0e6ead6c2524c324.png",
+    "sources": [
+      {
+        "project": "试跑/白板",
+        "path": "03_排版.png"
+      }
+    ],
+    "tags": [
+      "教程",
+      "步骤",
+      "白板",
+      "视频转图文",
+      "说明卡"
+    ],
+    "picked": true,
+    "width": 1280,
+    "height": 720,
+    "sha256": "0e6ead6c2524c3249143bbdf9ded6ab3bc01b6e28e331d581f03355b0df4f5cf",
+    "same_project": false
+  },
+  {
+    "kind": "图片",
+    "file": "~/Desktop/media/剪辑素材库/图片/02_裁图-fe4c873d2a56c522.png",
+    "sources": [
+      {
+        "project": "试跑/白板",
+        "path": "02_裁图.png"
+      }
+    ],
+    "tags": [
+      "教程",
+      "步骤",
+      "白板",
+      "视频转图文",
+      "说明卡"
+    ],
+    "picked": true,
+    "width": 1280,
+    "height": 720,
+    "sha256": "fe4c873d2a56c522578b48ae1aa45173b0d02c88b8e721b05910fc22ef80b2d5",
+    "same_project": false
+  },
+  {
+    "kind": "图片",
+    "file": "~/Desktop/media/剪辑素材库/图片/01_选帧-634fcff31885f7cc.png",
+    "sources": [
+      {
+        "project": "试跑/白板",
+        "path": "01_选帧.png"
+      }
+    ],
+    "tags": [
+      "教程",
+      "步骤",
+      "白板",
+      "视频转图文",
+      "说明卡"
+    ],
+    "picked": true,
+    "width": 1280,
+    "height": 720,
+    "sha256": "634fcff31885f7ccadb1c5eb296f4c1a8403815e7571613ee4bd07818e72505b",
+    "same_project": false
+  }
+]
+

@@ -1,0 +1,34 @@
+{
+  "style": "chibi",
+  "portrait": "~/Desktop/media/jacob-cover/styles/chibi/portrait.png",
+  "transcript_path": "过程文件/01_稿件/B端产品岗位全景.srt",
+  "icons": "auto",
+  "product_candidates": [
+    {
+      "file": "xiaohongshu.png",
+      "label": "小红书",
+      "source": "transcript",
+      "mentions": 1,
+      "article_quote": "小红书笔记这种内容运营",
+      "article_line": 77,
+      "in_use": false
+    }
+  ],
+  "analysis": [
+    {
+      "role": "system",
+      "content": "你是 jacob-cover 的内容导演。封面由代码拼装（白板 + 人像 + 两行标题 + 品牌锚点），\n背景是手绘风格；你只输出结构，不写画面描述。\n\n【判白板形态，先过三问】把这些项排成五行，观众会不会误以为它们平级？\n- list：流程或并列项 → 恰好 5 行，每行 [序号, 2 字主词, ≤12 字副题]。\n- diagram：流向/分叉/收窄/占比 → 选形状：\n   funnel  {{top:[2], bands:[3], leak:{{label,note}}, side:[{{label,note}},{{label,note}}], footer(≤14字)}}\n   split   root, lanes:[{{label,note,end}},{{label,note,end}}], footer\n   balance left:{{label,note}}, right:{{label,note}}, footer\n   loopline nodes:[≤6个2–4字标签], loop:{{from,to,label}}, footer(≤14字)\n   节点 ≤6；靠\"其他/等等\"凑数、要文字解释才懂的，换形状或改 list。\n- evidence：内容是真实界面/作品/数据，要看到实物 → 不需要文字行，交给本地裁块工具。\n- image：作者已手动选好截图。\n优先用证据：只要视频里出现真实软件界面、作品画廊、数据面板或实操画面，就优先选 evidence，把白板中间从抽象文字换成真实画面；只有内容天然是并列/流程清单、且没有更有说服力的实物画面时才用 list。\n看不清时说明原因，不编清单。\n\n【风格与场景】固定风格 \"chibi\"（Q版 · 大头小身）。场景由本地素材库统一选择，scene 填 auto。\n【复盘与实测】优先展示可核实的成果。提炼做了什么、几项中几项表现好、总播放及互动。\n先找全网汇总行，保留近、约、+、单位和统计范围。播放和曝光分开。发稿数、平台名只作背景。\n已有定稿一字不动，白板补充最有吸引力的两项实际结果。没有证据就不写数字。\n\n【产品】逐篇通读全文，找出实际使用的产品与平台。每张封面白板正文必须有原文可核实的真实 Logo。\n左侧放全网成绩，右侧放真实平台 Logo 和该平台的最佳成果。优先有证据的突破、命中数和播放表现。\n发帖量和新号低播放不当卖点。合计绝不写进平台标签。没有平台数字就保留 Logo 和产品名。\n口播转到另一个平台时，前一平台的结果在新名字之前截断。播放键、爱心不能代替产品 Logo。\n\n【硬约束】\n- 文字只能来自文稿/字幕，不编数字、工具名、结论。\n- header ≤ 16 字，footer ≤ 14 字，副题 ≤ 12 字。\n- 标题由作者定稿：\"B端科技公司|有哪些岗位？\"。断行也已锁定，一个字都不许改；英文名/版本号不许从中间断。\n- 只返回 JSON。"
+    },
+    {
+      "role": "user",
+      "content": "视频：有\n主题补充：无\n文稿：\n一条视频讲清楚\nB端科技行业常见的所有岗位\nB端科技行业总体上\n可以分为三大类\n第一类是市场\n还有一个是产研\n第三块是职能\n市场可以理解为卖产品的\n产研是做产品的\n职能就是规避一些风险\n提供法务等方面的支持\n我们首先来看市场序列\n市场序列大致可以分为四种\n第一种是销售序列\n主要负责客户关系\n常见的有 KA 大客户销售\nBD 商业拓展\n网络营销这块\n有做 SEO 或 GEO 的\n还有电话销售、售后\n渠道销售、客户成功\n客服、顾问\n都是销售领域比较常见的岗位\n销售的形式有很多\n可能通过网络、自媒体\n也可能通过私下的拜访\n去做到一个销售\n总体上来说\n销售更注重客户关系的维护\n客户跟你产生较强的信任之后\n才会愿意把机会给到你\n第二个是售前板块\n给我们的销售\n提供技术上的支持\n无论是制造业也好\n还是 AI 行业也好\n比如模型部署\n单纯的销售\n可能在情商上比较好\n客户关系处理得也比较到位\n但涉及到产品的细节参数\n可能就没有那么专业\n这时候就轮到售前出场了\n售前参与到这个环节里面\n我们的售前\n第一种是售前产品\n比如像华为和深信服\n主要偏向于提供一种标品\n然后去调节它的参数\n这常见于 ICT 这些行业\n第二种是提供一个解决方案\n解决方案更像是面向B端客户\n做定制化的产品\n它的不确定性和定制化程度\n相比售前产品会更高一点\n第三个传统岗位是市场\n市场这块主要关系到\n产品形象和公司形象的打造\n同时还会涉及到商机线索\n比如常见的品牌经理\n或者做渠道投放\nGTM、公关这一块\n都是偏向于市场这一块的\n我们要把产品的对外形象打出去\n第四块是运营\n也可以勉强算在市场序列里\n比如产品运营\n可以算到产研团队\n也可以算到市场运营里面\n在B端科技行业里面\n运营干的活比较杂\n偏向于市场这块的\n会有做新媒体运营的\n还有账号内容上的运营\n面向不同的产品\n比如字节那边可能有达人运营\n小红书笔记这种内容运营\n其实都是运营\n还有一种是销售运营\n可能是对销售进行管理\n业务上会带一点项目管理\n这些岗位多多少少会有\n20% 到 30% 的职能重合\n这都是很正常的现象\n总体上来说\n可以分为这四个板块\n但从更狭义的角度来说\n市场序列只包括销售和售前\n而下面这两个板块\n根据大家的定义不同\n归属也不同\n讲完怎么把产品卖出去\n下一块是如何去做这个产品\n做这个产品常见的有四大类\n第一个是产品\n产品这边有产品经理、产品运营\n比如腾讯的产品运营\n也是产品序列\n他们会把来自客户、销售\n或者售前拿到的客户反馈\n收集起来\n产品运营拿到的也会收集起来\n这两个有一点区别\n产品运营可以在交付之后\n拿到相关的信息反馈\n做交付之后的迭代\n售前其实偏向于签单之前\n收集到的信息反馈\n他们在销售的不同阶段\n拿到反馈给到产品这边\n因为面向B端客户\n很多产品是做定制化的\n但我们本质上\n还会有自己的一个标品\n更多的是把所有客户的共同需求\n抽象出来\n形成我们自己的标准品\n标准品再面向其他客户\n卖的时候稍微做一些改动\n或者参数上的调整\n就可以快速进行交付\n这样就不是纯乙方的行为\n也就是纯外包的形式\n第二块是项目管理\n项目管理主要对产研\n还有算法的进度进行管控\n比如最初级的从项目助理开始\n到 PMO\nPMO 可能会更高级一点\n偏向公司高层的方法论\n第三块是研发\n这一块的职能分得比较细\n硬件这边我没那么了解\n就软件而言\n通常分为前端、后端\n还有设计、测试\n这是传统的四大块\n最近比较突出的是\nAgent 方向的工程师\n还有运维、网安、实施\n运维可能偏向定制化交付之后\n政企或者硬件行业\n会有的一些岗位\n现在比较流行的是全栈\n因为在 AI 冲击之后\n很多岗位会要求你\n精通这边所有的内容\n但实际上全栈也会有\n擅长前端的、擅长后端的\n擅长 Agent 的、擅长测试的\n虽然大家都做全栈\n但在某方面的专精会有区别\n现在更好的研发团队配合\n是有四五个工程师\n分别在某个方向上有专精\n其他方向也都能开发和设计\n这样其实是效率最高的团队形式\n算法这块有很多种类\n说到 AI 模型这一块\n更多指的是模型训练\n预训练和后训练\nPre-training\n和 Post-training 这两种\n还有微调\n这三种模型训练的算法\n模型算法之外\n还有 Agent 算法\nAgent 算法更偏向于\nAgent 记忆的优化\n还有上下文漂移的影响\n还有就是把模型部署到\n你的软件、生产环境里面\n有很多参数需要去调整\n做 Agent 的时候也会有优化\n这也算 Agent 算法\n第三块是推理优化\n这里的要求应该是最高的\n可能要求模型跟显卡进行适配\n这就会涉及推理框架\n算子和生态上的高阶能力\n这一块指的就是算法工程师\n产研团队之后就是职能团队\n职能团队比较常见的\n就是法务、财务、税务、人力\n这四大块\n还有一个我可能没写到的行政\n也属于职能团队\n还有一个常见的是供应链\n如果产品涉及供应商\n可能就会涉及到采销、采购\n供应链、质量、仓管等\n这大概就是最后一块\n整体上B端行业的岗位\n可以看到就是这三个种类\n好 今天先科普到这里\n\n返回 JSON：\n{\n  \"title\": {\"lines\": [\"第一行\",\"第二行\"], \"candidates\": [[\"a1\",\"a2\"],[\"b1\",\"b2\"],[\"c1\",\"c2\"]], \"subtitle\": \"\"},\n  \"board\": {\"type\": \"evidence|list|diagram|image\", \"header\": \"\", \"rows\": [[\"01\",\"主词\",\"副题\"],…5],\n             \"shape\": \"funnel|split|balance|loopline\", \"content\": {}, \"reason\": \"\"},\n  \"scene\": \"auto\",\n  \"one_liner\": \"一句话观点（不上封面）\",\n  \"notes\": \"为什么这么判\"\n}"
+    }
+  ],
+  "art_direction": {
+    "lineage": "chibi cute cartoon art, big head small body, rounded shapes, bright warm palette, thick clean outline",
+    "light_color": "warm sunny yellow #FFD166 and cream #FFF4E0 background, coral #FF7A45 accents, mint #9ED9C0 and sky #8CC6EA secondary blocks, soft warm shadows",
+    "material": "flat bright colour blocks, thick rounded cartoon outlines, simple shapes, no texture, gentle drop shadow under objects, cheerful sticker-like finish",
+    "composition": "the top 32% is a flat warm cream background for a two-line dark brown title; a couple of simple rounded props (sun, hill, clouds) fill the lower third and the RIGHT edge, with a clean solid ground line at the bottom right",
+    "negatives": "no people, no text, no logo, no watermark, no photorealism, no detailed shading, no dark moody tones, no busy detail behind the title zone"
+  }
+}

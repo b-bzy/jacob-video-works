@@ -1,0 +1,39 @@
+脚本模式：原片_CleanShot_2026-12-19 · 风格 chibi → chibi
+  离线分析：过程文件/03_封面文件/新版面板/岗位归类.json
+  已写 config：过程文件/03_封面文件/新版面板/config.json
+[scene] sea-island -> sea-island
+  [style] chibi -> chibi
+  [白板产品] ['xiaohongshu.png']
+  [4x3] saved 过程文件/03_封面文件/新版面板/正式封面_4x3.png (1280, 960)
+  [4x3] 窗口右缘 ≈1098/1280　底缘 ≈935/960  ->  PASS
+  [3x4] saved 过程文件/03_封面文件/新版面板/正式封面_3x4.png (960, 1280)
+  [3x4] 窗口右缘 ≈914/960　底缘 ≈1244/1280  ->  PASS
+  [16x9] saved 过程文件/03_封面文件/新版面板/正式封面_16x9.png (1280, 720)
+  [16x9] 窗口右缘 ≈1092/1280　底缘 ≈700/720  ->  PASS
+ALL PASS
+chip '岗位'                         x=   36 y= 172  167x85  fs=34 → 34px
+    chip '市场'                         x=  307 y=  82  174x68  fs=35 → 35px
+    text '销售 · 售前 · 运营'               x=  522 y= 100  260x32  fs=32 → 32px
+    chip '产研'                         x=  307 y= 180  174x68  fs=35 → 35px
+    text '产品 · 研发 · 算法'               x=  522 y= 198  260x32  fs=32 → 32px
+    chip '职能'                         x=  307 y= 279  174x68  fs=35 → 35px
+    text '法务 · 财务 · 人力'               x=  522 y= 297  260x32  fs=32 → 32px
+[4x3] PASS  节点=4  元素=7
+    chip '岗位'                         x=   30 y= 194  138x96  fs=38 → 38px
+    chip '市场'                         x=  253 y=  92  143x77  fs=40 → 40px
+    text '销售 · 售前 · 运营'               x=  430 y= 113  294x36  fs=36 → 36px
+    chip '产研'                         x=  253 y= 203  143x77  fs=40 → 40px
+    text '产品 · 研发 · 算法'               x=  430 y= 224  294x36  fs=36 → 36px
+    chip '职能'                         x=  253 y= 315  143x77  fs=40 → 40px
+    text '法务 · 财务 · 人力'               x=  430 y= 335  294x36  fs=36 → 36px
+[3x4] PASS  节点=4  元素=7
+    chip '岗位'                         x=   58 y= 230  268x113  fs=58 → 36px
+    chip '市场'                         x=  491 y= 110  278x91  fs=61 → 38px
+    text '销售 · 售前 · 运营'               x=  835 y= 128  438x54  fs=54 → 34px
+    chip '产研'                         x=  491 y= 241  278x91  fs=61 → 38px
+    text '产品 · 研发 · 算法'               x=  835 y= 259  438x54  fs=54 → 34px
+    chip '职能'                         x=  491 y= 372  278x91  fs=61 → 38px
+    text '法务 · 财务 · 人力'               x=  835 y= 390  438x54  fs=54 → 34px
+[16x9] PASS  节点=4  元素=7
+ALL PASS
+{"config": "过程文件/03_封面文件/新版面板/config.json", "analysis": "过程文件/03_封面文件/新版面板/取证/analysis.json", "board_check": "PASS"}

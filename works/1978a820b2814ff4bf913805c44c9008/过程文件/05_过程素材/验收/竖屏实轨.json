@@ -1,0 +1,242 @@
+[
+  {
+    "id": "S02",
+    "asset": "待制作/L01.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 4.866666666666666,
+    "out": 13.866666666666667
+  },
+  {
+    "id": "S03",
+    "asset": "待制作/S03.mp4",
+    "kind": "annotation",
+    "layout": "mark",
+    "in": 15.2,
+    "out": 21.9
+  },
+  {
+    "id": "S04",
+    "asset": "待制作/S04.mp4",
+    "kind": "evidence",
+    "layout": "inset",
+    "in": 23.0,
+    "out": 30.933333333333334
+  },
+  {
+    "id": "S05",
+    "asset": "待制作/L02.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 36.333333333333336,
+    "out": 48.46666666666667
+  },
+  {
+    "id": "S06",
+    "asset": "待制作/S06.mp4",
+    "kind": "annotation",
+    "layout": "mark",
+    "in": 49.06666666666667,
+    "out": 53.36666666666667
+  },
+  {
+    "id": "S08",
+    "asset": "待制作/L03.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 61.86666666666667,
+    "out": 69.5
+  },
+  {
+    "id": "S10",
+    "asset": "待制作/L04.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 76.16666666666667,
+    "out": 89.5
+  },
+  {
+    "id": "S11",
+    "asset": "待制作/L05.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 91.5,
+    "out": 104.1
+  },
+  {
+    "id": "S12",
+    "asset": "待制作/S12.mp4",
+    "kind": "evidence",
+    "layout": "inset",
+    "in": 105.23333333333333,
+    "out": 110.23333333333333
+  },
+  {
+    "id": "S13",
+    "asset": "待制作/L06.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 116.5,
+    "out": 124.0
+  },
+  {
+    "id": "S14",
+    "asset": "待制作/L07.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 129.63333333333333,
+    "out": 139.73333333333332
+  },
+  {
+    "id": "S15",
+    "asset": "待制作/L08.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 140.66666666666666,
+    "out": 152.6
+  },
+  {
+    "id": "S16",
+    "asset": "待制作/L09.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 155.16666666666666,
+    "out": 163.73333333333332
+  },
+  {
+    "id": "S17",
+    "asset": "待制作/S17.mp4",
+    "kind": "evidence",
+    "layout": "inset",
+    "in": 169.6,
+    "out": 175.93333333333334
+  },
+  {
+    "id": "S18",
+    "asset": "待制作/L10.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 178.16666666666666,
+    "out": 186.66666666666666
+  },
+  {
+    "id": "S19",
+    "asset": "待制作/L11.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 188.96666666666667,
+    "out": 201.8
+  },
+  {
+    "id": "S20",
+    "asset": "待制作/L12.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 203.9,
+    "out": 213.1
+  },
+  {
+    "id": "S21",
+    "asset": "待制作/L13.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 213.6,
+    "out": 221.06666666666666
+  },
+  {
+    "id": "S22",
+    "asset": "待制作/L14.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 224.36666666666667,
+    "out": 235.96666666666667
+  },
+  {
+    "id": "S24",
+    "asset": "待制作/S24.mp4",
+    "kind": "evidence",
+    "layout": "inset",
+    "in": 245.0,
+    "out": 252.73333333333332
+  },
+  {
+    "id": "S25",
+    "asset": "待制作/L15.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 255.7,
+    "out": 264.3333333333333
+  },
+  {
+    "id": "S26",
+    "asset": "待制作/L16.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 266.9,
+    "out": 278.46666666666664
+  },
+  {
+    "id": "S27",
+    "asset": "待制作/L17.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 280.56666666666666,
+    "out": 289.1333333333333
+  },
+  {
+    "id": "S28",
+    "asset": "待制作/L18.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 294.2,
+    "out": 303.1666666666667
+  },
+  {
+    "id": "S29",
+    "asset": "待制作/L19.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 305.96666666666664,
+    "out": 314.9
+  },
+  {
+    "id": "S30",
+    "asset": "待制作/L20.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 315.23333333333335,
+    "out": 324.23333333333335
+  },
+  {
+    "id": "S31",
+    "asset": "待制作/L21.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 328.23333333333335,
+    "out": 339.96666666666664
+  },
+  {
+    "id": "S32",
+    "asset": "待制作/S32.mp4",
+    "kind": "evidence",
+    "layout": "inset",
+    "in": 345.43333333333334,
+    "out": 350.3333333333333
+  },
+  {
+    "id": "S33",
+    "asset": "待制作/L22.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 354.26666666666665,
+    "out": 363.43333333333334
+  },
+  {
+    "id": "S34",
+    "asset": "待制作/L23.mp4",
+    "kind": "line_art",
+    "layout": "inset",
+    "in": 365.0,
+    "out": 368.4
+  }
+]

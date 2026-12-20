@@ -1,0 +1,17 @@
+{
+  "failed": 0,
+  "results": [
+    {
+      "assetId": "3d9542ee-26bf-4390-a358-20d80c72b06d",
+      "assetIdPrefix": "3d9542ee26",
+      "mediaPoolVisibility": "visible",
+      "name": "B端产品岗位全景_竖屏版.mp4",
+      "success": true,
+      "type": "video",
+      "sourcePath": "B端产品岗位全景_竖屏版.mp4",
+      "fileLink": "[B端产品岗位全景\\_竖屏版.mp4](~/Desktop/media/%E5%AE%9E%E5%89%AA_1220/4K%E4%BA%A4%E4%BB%98/B%E7%AB%AF%E4%BA%A7%E5%93%81%E5%B2%97%E4%BD%8D%E5%85%A8%E6%99%AF/B%E7%AB%AF%E4%BA%A7%E5%93%81%E5%B2%97%E4%BD%8D%E5%85%A8%E6%99%AF_%E7%AB%96%E5%B1%8F%E7%89%88.mp4)"
+    }
+  ],
+  "succeeded": 1,
+  "folder": "Assets/4K交付/B端产品岗位全景"
+}
