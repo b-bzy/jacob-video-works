@@ -1,8 +1,3 @@
-[submodule "skills/jacob-start"]
-	path = skills/jacob-start
-	url = git@github.com:b-bzy/jacob-start.git
-	branch = main
-
 [submodule "skills/jacob-cut"]
 	path = skills/jacob-cut
 	url = git@github.com:b-bzy/jacob-cut.git

@@ -4,7 +4,6 @@
 
 | 制作环节 | Skill 与源码入口 | 用途 | 本仓库入口 |
 | --- | --- | --- | --- |
-| 开工 | [jacob-start](https://github.com/b-bzy/jacob-start) | 建立作品目录，收集来料，维护素材索引 | [进入目录](skills/jacob-start) |
 | 剪辑 | [jacob-cut](https://github.com/b-bzy/jacob-cut) | 口播剪辑、音频、字幕、B-roll、白板和成片验收 | [进入目录](skills/jacob-cut) |
 | 封面 | [jacob-cover](https://github.com/b-bzy/jacob-cover) | 制作三画幅封面，管理风格、标题和关系图 | [进入目录](skills/jacob-cover) |
 | 白板 | [jacob-excalidraw](https://github.com/b-bzy/jacob-excalidraw) | 将文字或草图整理成可编辑的手绘白板 | [进入目录](skills/jacob-excalidraw) |
@@ -41,7 +40,6 @@ git commit -m "更新 jacob-cut"
 
 | Skill | 提交版本 |
 | --- | --- |
-| jacob-start | [a2bfa21](https://github.com/b-bzy/jacob-start/commit/a2bfa21aa62a50e351ce2fbc4a48d6b4beef461f) |
 | jacob-cut | [6a599e0](https://github.com/b-bzy/jacob-cut/commit/6a599e06ca3ffdbe8c17f3cc92b3073c9101696e) |
 | jacob-cover | [8afdacd](https://github.com/b-bzy/jacob-cover/commit/8afdacd0bfad03dfc7a38c74f0b0b4ad63e87d49) |
 | jacob-excalidraw | [2f7da36](https://github.com/b-bzy/jacob-excalidraw/commit/2f7da365c900d0871c572736a99af541cebd854c) |

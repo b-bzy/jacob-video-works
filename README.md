@@ -24,7 +24,7 @@
 ```text
 README.md
 SKILLS.md
-skills/                         当前维护的 6 个独立 Skill 仓库
+skills/                         当前维护的 5 个独立 Skill 仓库
 YYYY-MM-DD|状态-作品名/
     00_作品说明.md              当前名称、状态、日期和制作记录
     01_稿件/                    大纲、口播稿、字幕转写
