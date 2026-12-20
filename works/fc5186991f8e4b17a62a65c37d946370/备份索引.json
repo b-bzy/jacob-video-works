@@ -1,24 +1,24 @@
 {
   "files": {
-    "周复盘_横屏B站版.mp4": {
-      "sha256": "649e75cf5d120ae1218f739ebec772837b7deca2b7b37d6d2cda42528034ae89",
-      "bytes": 124169156
+    "用AI做自媒体第一周数据复盘_横屏B站版.mp4": {
+      "bytes": 124924867,
+      "sha256": "941a990067722874391048a4d6b3336560d6228761dc77f7d5ea4dc394fe4249"
     },
-    "周复盘_竖屏版.mp4": {
-      "sha256": "6d9260da996eb05ff654d4f0871794c1f21db9755cd6b46974ef4d6089969d71",
-      "bytes": 139220909
+    "用AI做自媒体第一周数据复盘_竖屏版.mp4": {
+      "bytes": 139463310,
+      "sha256": "f73f327df9532d310d9b0b164e0174da3a09588734da07d4a2d05f2d375d16c5"
     },
-    "封面_B站_4x3.png": {
-      "sha256": "55b71cdd919e0319919e89b881feca2fdace5a981d6508019ea0567b172ec674",
-      "bytes": 1189920
+    "用AI做自媒体第一周数据复盘_封面_小红书抖音_3x4.png": {
+      "bytes": 1319244,
+      "sha256": "2065e67282eff15d993f1f117d88ed643fc2a4a1fbbb603ed681f9a12dca950c"
     },
-    "封面_小红书抖音_3x4.png": {
-      "sha256": "2065e67282eff15d993f1f117d88ed643fc2a4a1fbbb603ed681f9a12dca950c",
-      "bytes": 1319244
+    "用AI做自媒体第一周数据复盘_封面_B站_4x3.png": {
+      "bytes": 1189920,
+      "sha256": "55b71cdd919e0319919e89b881feca2fdace5a981d6508019ea0567b172ec674"
     },
-    "封面_视频号快手YouTube_16x9.png": {
-      "sha256": "7ccf7f627de20749460e5cf0b9bf4ed1655a7f2530e484eab72e46e75493fd0a",
-      "bytes": 1002020
+    "用AI做自媒体第一周数据复盘_封面_视频号快手YouTube_16x9.png": {
+      "bytes": 1002020,
+      "sha256": "7ccf7f627de20749460e5cf0b9bf4ed1655a7f2530e484eab72e46e75493fd0a"
     },
     "过程文件/00_作品说明.md": {
       "sha256": "c0047bf8ded1be8cbf1dc9a7bf276f9b68e9593307a5c41e6d704a12363886cd",
@@ -5185,8 +5185,8 @@
       "bytes": 1189920
     },
     "过程文件/03_封面文件/版本说明.md": {
-      "sha256": "804e2af3e93dd04987e201f17af5b5a65004c5131aee7d251b883990567c98e0",
-      "bytes": 576
+      "sha256": "fbfa454681f4d8df63936ddc0350c4f350dae81ecb80bb267392549ad44e7f32",
+      "bytes": 698
     },
     "过程文件/03_封面文件/运行.txt": {
       "sha256": "f9cc38a9b67caf5e791fceff09709fa5bd6833155f36f7b15899837551063c72",
@@ -19103,6 +19103,18 @@
     "过程文件/06_归档/更新面板前的封面/首帧_4K.png": {
       "sha256": "0acb4eb484413c689d36c6ed4bb46e66faeda3e8c2ac4bae0e3671190b9b57b4",
       "bytes": 4401570
+    },
+    "过程文件/03_封面文件/定稿与首帧.json": {
+      "sha256": "ba621691184aeed648dbe62d189a1a9d26f97b83879d5289fa93aa3bfb21ab29",
+      "bytes": 1869
+    },
+    "过程文件/03_封面文件/用AI做自媒体第一周数据复盘_横屏首帧.png": {
+      "sha256": "42ee99511ec0c4217fcb3e0f8efdbc813414be2f74f1d04a0abb481d8f1bbe7f",
+      "bytes": 5372566
+    },
+    "过程文件/03_封面文件/用AI做自媒体第一周数据复盘_竖屏首帧.png": {
+      "sha256": "b1cb853ec0c2c5a815707c0b8a45a4e05c6fc8c6bdfbe2ea453ca8bc6e33ab88",
+      "bytes": 5582211
     }
   },
   "normalized": [

@@ -1,24 +1,24 @@
 {
   "files": {
-    "B端产品岗位全景_横屏B站版.mp4": {
-      "sha256": "cb1f9d8a3c60b0c88f6933e9e27a0db8b7b15141e1845d7aeca2e6995c96f25a",
-      "bytes": 105905485
+    "B端科技公司有哪些岗位？_横屏B站版.mp4": {
+      "bytes": 106601026,
+      "sha256": "18bc4b4fd516d1c9ad47660293450e6094d7bac881242da5788246705133e4da"
     },
-    "B端产品岗位全景_竖屏版.mp4": {
-      "sha256": "33d663ec3f16114d9180392f0e9a9e3c989913652a126d066040886b362b6c70",
-      "bytes": 115972074
+    "B端科技公司有哪些岗位？_竖屏版.mp4": {
+      "bytes": 116427293,
+      "sha256": "5612f8bbe1f2bc01f9b44518bae8d0b4776b48ebd95cb3253c6fad1931bbb03f"
     },
-    "封面_B站_4x3.png": {
-      "sha256": "519b52b16b4147df558a01b076c35b2ff9d0cb53ab2ea200e9fc4bae94ffdf29",
-      "bytes": 1028673
+    "B端科技公司有哪些岗位？_封面_小红书抖音_3x4.png": {
+      "bytes": 1182529,
+      "sha256": "b959d614e0681fc7c4f2b29adbfdff5e190729624094be2c55df64501130fe85"
     },
-    "封面_小红书抖音_3x4.png": {
-      "sha256": "b959d614e0681fc7c4f2b29adbfdff5e190729624094be2c55df64501130fe85",
-      "bytes": 1182529
+    "B端科技公司有哪些岗位？_封面_B站_4x3.png": {
+      "bytes": 1028673,
+      "sha256": "519b52b16b4147df558a01b076c35b2ff9d0cb53ab2ea200e9fc4bae94ffdf29"
     },
-    "封面_视频号快手YouTube_16x9.png": {
-      "sha256": "b38b8724fa05b8f65be984b028396eda30bcce2569bfcfbc5972a76a12bd170c",
-      "bytes": 821639
+    "B端科技公司有哪些岗位？_封面_视频号快手YouTube_16x9.png": {
+      "bytes": 821639,
+      "sha256": "b38b8724fa05b8f65be984b028396eda30bcce2569bfcfbc5972a76a12bd170c"
     },
     "过程文件/00_作品说明.md": {
       "sha256": "b0bb1673e35763ff0c27333972a752f1c4dcf07df173f4ddc6bd6f236df0cb5e",
@@ -2657,8 +2657,8 @@
       "bytes": 1028673
     },
     "过程文件/03_封面文件/版本说明.md": {
-      "sha256": "a8f5ddd6a2b92137f9ed80677a138d583e4043ec4c7af24ea377e515695a78aa",
-      "bytes": 661
+      "sha256": "ee848628394aca10a1f6b8396b5464babfc9493c70325d698ed7c1e6305a57ce",
+      "bytes": 783
     },
     "过程文件/03_封面文件/运行.txt": {
       "sha256": "9e4bc87a23ca9cad3c31c399e23bf41e1699f7163080d0ef185ce8cd576898dc",
@@ -8615,6 +8615,18 @@
     "过程文件/06_归档/更新面板前的封面/首帧_4K.png": {
       "sha256": "e8f9f899b47b2f8372a8867e8f7f88498916a3140f516ab5996b9e638ec4c60f",
       "bytes": 2822889
+    },
+    "过程文件/03_封面文件/定稿与首帧.json": {
+      "sha256": "8043bbc9df040384ef9697ee075d74eacaa269be9905154369238aaeb4150022",
+      "bytes": 1820
+    },
+    "过程文件/03_封面文件/B端科技公司有哪些岗位？_横屏首帧.png": {
+      "sha256": "7f101bd916f1ce7be03b57bdc782d19d9a683921a1c58e35ff4ad1cd8658dd1b",
+      "bytes": 4407649
+    },
+    "过程文件/03_封面文件/B端科技公司有哪些岗位？_竖屏首帧.png": {
+      "sha256": "553a3fad2be1eb2f9b6f97a09ef92e38b3e2d5750acaae9f8a86bbf676093170",
+      "bytes": 5100970
     }
   },
   "normalized": [

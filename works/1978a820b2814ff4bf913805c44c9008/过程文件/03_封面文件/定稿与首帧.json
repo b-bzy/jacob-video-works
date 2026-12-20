@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "cover_title": "B端科技公司\n有哪些岗位？",
+  "files": {
+    "B端科技公司有哪些岗位？_横屏B站版.mp4": {
+      "bytes": 106601026,
+      "sha256": "18bc4b4fd516d1c9ad47660293450e6094d7bac881242da5788246705133e4da"
+    },
+    "B端科技公司有哪些岗位？_竖屏版.mp4": {
+      "bytes": 116427293,
+      "sha256": "5612f8bbe1f2bc01f9b44518bae8d0b4776b48ebd95cb3253c6fad1931bbb03f"
+    },
+    "B端科技公司有哪些岗位？_封面_小红书抖音_3x4.png": {
+      "bytes": 1182529,
+      "sha256": "b959d614e0681fc7c4f2b29adbfdff5e190729624094be2c55df64501130fe85"
+    },
+    "B端科技公司有哪些岗位？_封面_B站_4x3.png": {
+      "bytes": 1028673,
+      "sha256": "519b52b16b4147df558a01b076c35b2ff9d0cb53ab2ea200e9fc4bae94ffdf29"
+    },
+    "B端科技公司有哪些岗位？_封面_视频号快手YouTube_16x9.png": {
+      "bytes": 821639,
+      "sha256": "b38b8724fa05b8f65be984b028396eda30bcce2569bfcfbc5972a76a12bd170c"
+    }
+  },
+  "opening": {
+    "horizontal": {
+      "video": "B端科技公司有哪些岗位？_横屏B站版.mp4",
+      "cover": "B端科技公司有哪些岗位？_封面_视频号快手YouTube_16x9.png",
+      "frame": "B端科技公司有哪些岗位？_横屏首帧.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "frames": 1,
+      "fps": "30",
+      "psnr_db": "48.979426",
+      "mode": "prepend"
+    },
+    "vertical": {
+      "video": "B端科技公司有哪些岗位？_竖屏版.mp4",
+      "cover": "B端科技公司有哪些岗位？_封面_小红书抖音_3x4.png",
+      "frame": "B端科技公司有哪些岗位？_竖屏首帧.png",
+      "size": [
+        2160,
+        3840
+      ],
+      "frames": 1,
+      "fps": "30",
+      "psnr_db": "47.954054",
+      "mode": "replace"
+    }
+  }
+}
