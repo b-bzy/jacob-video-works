@@ -1,0 +1,38 @@
+[
+  {
+    "name": "周复盘_横屏B站版.mp4",
+    "assetId": "08eaf799-8457-46ef-9421-325649bc643a",
+    "sha256": "0b55899e7b7a7872e5a4873c6785b31f137506b5d279ad3b280be187ae7e1b13",
+    "bytes": 133730940
+  },
+  {
+    "name": "周复盘_竖屏版.mp4",
+    "assetId": "f7437667-a72a-46f7-9f7e-7f3958ef243a",
+    "sha256": "b0e0d95d87c208b3547d436b827c514da436c9361b43f29a2ee6f6c81d7ed1d6",
+    "bytes": 119320184
+  },
+  {
+    "name": "封面_B站_4x3.png",
+    "assetId": "ff6bb1ab-ef9e-44ee-bcbf-12f375795545",
+    "sha256": "e97477c94e404b6e02e31f73bbb14860c958e623bc64860371d754c2b74058ca",
+    "bytes": 994179
+  },
+  {
+    "name": "封面_小红书抖音_3x4.png",
+    "assetId": "191bef29-c953-4cf4-ac64-6bea19228321",
+    "sha256": "685a85c45cda28ef641189d70bbbee979523a1a046a84fc42daccfe589f6fc09",
+    "bytes": 1132193
+  },
+  {
+    "name": "封面_视频号快手YouTube_16x9.png",
+    "assetId": "bccf9845-9fbe-4439-892d-3251d6675697",
+    "sha256": "5f0e12c55a2f556e2ce0a25f4949d1cd515ed3fdf4ab1883d793fd817a820b4a",
+    "bytes": 793158
+  },
+  {
+    "name": "封面_首帧_1080x1920_小红书抖音.png",
+    "assetId": "ddb1c585-3e1b-4cfa-8210-8f1b6ead37e7",
+    "sha256": "930e96bb5e43fc93c1e0b0260ea3a28bd30f0e07c7464a4190d1073527182de4",
+    "bytes": 1448425
+  }
+]

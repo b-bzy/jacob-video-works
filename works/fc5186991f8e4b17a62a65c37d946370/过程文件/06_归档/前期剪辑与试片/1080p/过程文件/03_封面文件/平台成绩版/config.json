@@ -1,0 +1,89 @@
+{
+  "video": "~/Desktop/media/实剪_1220/原片/原片_周复盘_CleanShot.mp4",
+  "style": "auto",
+  "title": [
+    "AI做自媒体",
+    "4篇里3篇小爆"
+  ],
+  "title_raw": "AI做自媒体4篇里3篇小爆",
+  "title_source": "draft",
+  "board": {
+    "type": "evidence",
+    "header": "第一周 · 全网成绩单",
+    "source": "~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/过程文件/03_封面文件/平台成绩版/取证/evidence/board_evidence.json",
+    "images": {
+      "4x3": "~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/过程文件/03_封面文件/平台成绩版/取证/evidence/evidence_raw_4x3.png",
+      "3x4": "~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/过程文件/03_封面文件/平台成绩版/取证/evidence/evidence_raw_4x3.png",
+      "16x9": "~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/过程文件/03_封面文件/平台成绩版/取证/evidence/evidence_raw_4x3.png"
+    },
+    "products": [
+      {
+        "file": "tiktok.png",
+        "label": "抖音",
+        "source": "transcript",
+        "mentions": 4,
+        "article_quote": "**00:12**　体感下来平台的风控很明显，特别是抖音和小红书，比如抖音上面，我一共四篇文章。",
+        "article_line": 11,
+        "in_use": false,
+        "detail": "3000+播放",
+        "priority": 3,
+        "detail_source": {
+          "quote": "**00:24**　跑的数据也比较好，拿到了三千多次播放，",
+          "source": "transcript",
+          "line": 15,
+          "subject_line": 13,
+          "subject_quote": "**00:18**　有三篇被抖音直接封禁了，压根就发不出去，比较幸运的是，剩下那一篇发出去了。"
+        }
+      },
+      {
+        "file": "xiaohongshu.png",
+        "label": "小红书",
+        "source": "transcript",
+        "mentions": 3,
+        "article_quote": "**00:12**　体感下来平台的风控很明显，特别是抖音和小红书，比如抖音上面，我一共四篇文章。",
+        "article_line": 11,
+        "in_use": false,
+        "detail": "1篇小爆款",
+        "priority": 2,
+        "detail_source": {
+          "quote": "2.小红书4篇，1篇小爆款，剩下3篇限流.",
+          "source": "ocr",
+          "line": 10,
+          "ts": 64.5,
+          "image": "~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/过程文件/03_封面文件/平台成绩版/取证/evidence/frames/F1.jpg"
+        }
+      }
+    ],
+    "outcomes": [
+      {
+        "label": "播放",
+        "value": "7000+",
+        "detail": "7000+播放量",
+        "line": 0,
+        "quote": "全网总计跑出来7000+播放量/300次（点赞＋收藏＋转发）",
+        "scope": "全网"
+      },
+      {
+        "label": "互动",
+        "value": "近300",
+        "detail": "300次(点赞+收藏+转发)",
+        "line": 0,
+        "quote": "全网总计跑出来7000+播放量/300次（点赞＋收藏＋转发）",
+        "qualifier": "将近三百次互动",
+        "scope": "全网"
+      }
+    ]
+  },
+  "scene": "auto",
+  "topic": "",
+  "icons": "auto",
+  "transcript_path": "~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/01_稿件/剪辑稿.md",
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/过程文件/03_封面文件/平台成绩版",
+  "resolved_scene": "高山公路与旅馆",
+  "resolved_style": "claymation"
+}

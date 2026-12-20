@@ -1,0 +1,45 @@
+{
+  "video": "~/Desktop/media/实剪_1220/原片/原片_CleanShot_2026-12-19.mp4",
+  "style": "chibi",
+  "scene": "~/Desktop/media/实剪_1220/2026-12-20|制作中-B端产品岗位全景/05_过程素材/01_封面迭代/场景",
+  "title": [
+    "B端科技公司",
+    "有哪些岗位？"
+  ],
+  "title_raw": "B端科技公司有哪些岗位？",
+  "title_source": "draft",
+  "portrait": {
+    "scale": 0.39,
+    "pos": "br",
+    "x_off": -0.024
+  },
+  "board": {
+    "type": "diagram",
+    "shape": "roles",
+    "header": "三类团队，各自负责什么？",
+    "content": {
+      "root": "岗位",
+      "rows": [
+        [
+          "市场",
+          "卖产品"
+        ],
+        [
+          "产研",
+          "做产品"
+        ],
+        [
+          "职能",
+          "做支持"
+        ]
+      ]
+    }
+  },
+  "icons": [],
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "~/Desktop/media/实剪_1220/2026-12-20|制作中-B端产品岗位全景/05_过程素材/01_封面迭代"
+}

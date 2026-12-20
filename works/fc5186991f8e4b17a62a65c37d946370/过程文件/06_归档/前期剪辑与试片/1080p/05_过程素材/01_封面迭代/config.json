@@ -1,0 +1,48 @@
+{
+  "video": "~/Desktop/media/实剪_1220/原片/原片_周复盘_CleanShot.mp4",
+  "style": "claymation",
+  "scene": "~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/05_过程素材/01_封面迭代/场景",
+  "title": [
+    "AI做自媒体",
+    "一周发了4篇"
+  ],
+  "title_raw": "AI做自媒体一周发了4篇",
+  "title_source": "draft",
+  "portrait": {
+    "scale": 0.306,
+    "pos": "br",
+    "x_off": 0.004
+  },
+  "board": {
+    "type": "diagram",
+    "shape": "hours",
+    "header": "每篇制作时间，从 30 小时到 3 小时",
+    "content": {
+      "rows": [
+        [
+          "第一篇",
+          30
+        ],
+        [
+          "第二篇",
+          8
+        ],
+        [
+          "第三篇",
+          4
+        ],
+        [
+          "第四篇",
+          3
+        ]
+      ]
+    }
+  },
+  "icons": [],
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/05_过程素材/01_封面迭代"
+}

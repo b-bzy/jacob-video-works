@@ -1,0 +1,17 @@
+{
+  "failed": 0,
+  "results": [
+    {
+      "assetId": "f5465836-8b62-47d3-acab-56689ade8fbd",
+      "assetIdPrefix": "f54658368b",
+      "mediaPoolVisibility": "visible",
+      "name": "封面_小红书抖音_3x4.png",
+      "success": true,
+      "type": "image",
+      "sourcePath": "~/Desktop/media/实剪_1220/2026-12-20|制作中-B端产品岗位全景/03_封面文件/封面_小红书抖音_3x4.png",
+      "fileLink": "[封面\\_小红书抖音\\_3x4.png](~/Desktop/media/%E5%AE%9E%E5%89%AA_1220/2026-12-20%7C%E5%88%B6%E4%BD%9C%E4%B8%AD-B%E7%AB%AF%E4%BA%A7%E5%93%81%E5%B2%97%E4%BD%8D%E5%85%A8%E6%99%AF/03_%E5%B0%81%E9%9D%A2%E6%96%87%E4%BB%B6/%E5%B0%81%E9%9D%A2_%E5%B0%8F%E7%BA%A2%E4%B9%A6%E6%8A%96%E9%9F%B3_3x4.png)"
+    }
+  ],
+  "succeeded": 1,
+  "folder": "Assets/发布素材/B端产品岗位全景"
+}

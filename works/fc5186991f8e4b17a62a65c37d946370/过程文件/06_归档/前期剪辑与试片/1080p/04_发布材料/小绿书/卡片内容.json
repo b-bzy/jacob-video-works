@@ -1,0 +1,182 @@
+{
+  "label": "周复盘",
+  "signature": "JACOB",
+  "renderer": "素材/制作样稿.py",
+  "copy": {
+    "title": "AI做自媒体第一周，4篇7000多播放",
+    "body": "第一周用 AI 做自媒体，我发了 4 篇内容，试了 6 个平台。全网 7000 多次播放、接近 300 次互动。整体感受就是：东边不亮西边亮。\n\n抖音的 4 篇里，有 3 篇没发出去。剩下那一篇反而拿到了 3000 多次播放。小红书也是一篇表现还可以，另外三篇只有几十个浏览。B站和 YouTube 都是新号，数据还很少，只能继续发、继续积累。\n\n时间上的变化更明显。第一篇花了将近 30 个小时，第二篇 8 小时，第三篇 4 小时，第四篇 3 小时。第一篇还算上了我从零研究口播稿、剪辑、发布和 ChatCut 的时间。第二篇虽然有了工具的轮廓，剪辑和稿子依然需要反复微调。\n\n现在的做法是，想到选题先在 Excalidraw 上画流程和要点，再录音、回放、改稿，反复两三轮。视频交给 Skill 和 ChatCut 剪辑，最后适配不同平台的画幅、片长和封面。熟悉之后，单篇能做到三四个小时左右。\n\n不过，工具能用和流程完成，还是两回事。发布材料能整理了，上传目前还得我自己打开各个平台去做。夜间自动剪辑、定时发布是接下来想继续尝试的方向。\n\n下一周，我想先增加封面和内容形式的变化。除了白板，也试试 PPT、HTML；选题更贴近自己实际做过的事。封面重复是不是影响推荐，我现在还只是猜测，先把变化做出来，再看数据。\n\n第一周算是把基础搭起来了。接下来希望一边继续发，一边把这条流程磨得更顺。",
+    "tags": [
+      "#AI工具",
+      "#自媒体复盘",
+      "#内容创作",
+      "#工作流"
+    ]
+  },
+  "copy_review": {
+    "voice_preserved": false,
+    "facts_checked": false,
+    "no_invented_experience": false,
+    "standalone": false
+  },
+  "cards": [
+    {
+      "name": "第一周",
+      "type": "shot",
+      "image": "素材/AI概念配图.png",
+      "headline": [],
+      "visual_kind": "generated",
+      "source": {
+        "files": [
+          "../../01_稿件/剪辑稿.md",
+          "素材/AI概念配图.png",
+          "素材/AI概念配图_提示词.txt"
+        ],
+        "note": "本期原帧局部或根据原稿重新编排，详见制作说明；不作为独立平台后台证据。"
+      },
+      "review": {
+        "no_video_ui": false,
+        "key_content_complete": false,
+        "mobile_readable": false
+      },
+      "badge": "AI 概念配图"
+    },
+    {
+      "name": "平台差异",
+      "type": "shot",
+      "image": "素材/平台记录局部.png",
+      "headline": [],
+      "visual_kind": "video_crop",
+      "source": {
+        "files": [
+          "../../01_稿件/剪辑稿.md",
+          "../../05_过程素材/08_视频预览与小样/底片_无字幕无进度条_周复盘.mp4",
+          "素材/原帧/f_00008.000000.png"
+        ],
+        "note": "本期原帧局部或根据原稿重新编排，详见制作说明；不作为独立平台后台证据。",
+        "at": 8,
+        "original_crop": [
+          20,
+          110,
+          460,
+          273
+        ]
+      },
+      "review": {
+        "no_video_ui": false,
+        "key_content_complete": false,
+        "mobile_readable": false
+      }
+    },
+    {
+      "name": "耗时变化",
+      "type": "shot",
+      "image": "卡片/03_耗时变化.png",
+      "headline": [],
+      "visual_kind": "diagram",
+      "source": {
+        "files": [
+          "../../01_稿件/剪辑稿.md"
+        ],
+        "note": "本期原帧局部或根据原稿重新编排，详见制作说明；不作为独立平台后台证据。"
+      },
+      "review": {
+        "no_video_ui": false,
+        "key_content_complete": false,
+        "mobile_readable": false
+      },
+      "badge": "数据重绘"
+    },
+    {
+      "name": "封面变化",
+      "type": "shot",
+      "image": "素材/十二款封面局部.png",
+      "headline": [],
+      "visual_kind": "video_crop",
+      "source": {
+        "files": [
+          "../../01_稿件/剪辑稿.md",
+          "../../05_过程素材/08_视频预览与小样/底片_无字幕无进度条_周复盘.mp4",
+          "素材/原帧/f_00216.000000.png"
+        ],
+        "note": "本期原帧局部或根据原稿重新编排，详见制作说明；不作为独立平台后台证据。",
+        "at": 216,
+        "original_crop": [
+          10,
+          10,
+          860,
+          780
+        ]
+      },
+      "review": {
+        "no_video_ui": false,
+        "key_content_complete": false,
+        "mobile_readable": false
+      }
+    },
+    {
+      "name": "工具进度",
+      "type": "shot",
+      "image": "素材/工具清单局部.png",
+      "headline": [],
+      "visual_kind": "video_crop",
+      "source": {
+        "files": [
+          "../../01_稿件/剪辑稿.md",
+          "../../05_过程素材/08_视频预览与小样/底片_无字幕无进度条_周复盘.mp4",
+          "素材/原帧/f_00264.000000.png"
+        ],
+        "note": "本期原帧局部或根据原稿重新编排，详见制作说明；不作为独立平台后台证据。",
+        "at": 264,
+        "original_crop": [
+          34,
+          146,
+          850,
+          298
+        ]
+      },
+      "review": {
+        "no_video_ui": false,
+        "key_content_complete": false,
+        "mobile_readable": false
+      }
+    },
+    {
+      "name": "制作流程",
+      "type": "shot",
+      "image": "卡片/06_制作流程.png",
+      "headline": [],
+      "visual_kind": "diagram",
+      "source": {
+        "files": [
+          "../../01_稿件/剪辑稿.md"
+        ],
+        "note": "本期原帧局部或根据原稿重新编排，详见制作说明；不作为独立平台后台证据。"
+      },
+      "review": {
+        "no_video_ui": false,
+        "key_content_complete": false,
+        "mobile_readable": false
+      },
+      "badge": "关系示意"
+    },
+    {
+      "name": "下周计划",
+      "type": "shot",
+      "image": "卡片/07_下周计划.png",
+      "headline": [],
+      "visual_kind": "diagram",
+      "source": {
+        "files": [
+          "../../01_稿件/剪辑稿.md"
+        ],
+        "note": "本期原帧局部或根据原稿重新编排，详见制作说明；不作为独立平台后台证据。"
+      },
+      "review": {
+        "no_video_ui": false,
+        "key_content_complete": false,
+        "mobile_readable": false
+      },
+      "badge": "关系示意"
+    }
+  ]
+}

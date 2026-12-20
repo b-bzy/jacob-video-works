@@ -1,0 +1,4 @@
+脚本模式：原片_周复盘_CleanShot · 风格 auto → claymation
+  原片 102.5s [29, 220, 463, 258]，OCR ok，2 个数字
+  已写 config：~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/过程文件/03_封面文件/平台成绩版/config.json
+--no-render：只写 config

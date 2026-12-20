@@ -1,0 +1,11 @@
+{
+  "剪辑": "Acid Lime Explainer",
+  "封面": "claymation",
+  "封面人物": "claymation/portrait.png",
+  "生成方式": "内置 ImageGen 场景母图与本地排版",
+  "比例": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ]
+}

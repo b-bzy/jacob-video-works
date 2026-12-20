@@ -1,0 +1,12 @@
+{
+  "projectId": "3929ba9f-d222-4eda-a63d-66acdae8945c",
+  "projectPath": "~/Library/Application Support/ChatCut/projects/3929ba9f-d222-4eda-a63d-66acdae8945c/project.chatcutproject",
+  "schemaVersion": 72,
+  "expectedSchemaVersion": 72,
+  "status": "valid",
+  "checkedFiles": 7,
+  "checkedBytes": 832173,
+  "issues": [],
+  "incomplete": false,
+  "scope": "Saved project metadata, schemas, declared properties, caption and transcription source references, transcription speakers and unique transcription/utterance/token identities, caption text style range anchors, media-link references, storyline connection geometry and memory-model integrity (overlaps, track/item identities and asset references). No files were changed. This does not verify rendering, decoding, source media availability or unsaved editor state."
+}

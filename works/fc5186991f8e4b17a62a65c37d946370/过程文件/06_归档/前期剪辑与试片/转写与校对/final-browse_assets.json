@@ -1,0 +1,319 @@
+{
+  "assets": [
+    {
+      "fullId": "builtin:transition-audio-cross-fade",
+      "name": "Constant Power",
+      "type": "audio-transition",
+      "folderId": null,
+      "mediaPoolVisibility": "hidden",
+      "status": "ready",
+      "sortOrder": 0,
+      "folder": "Assets",
+      "extension": "",
+      "id": "builtin:transition-audio-cross-fade"
+    },
+    {
+      "fullId": "67d01fce-811a-43ed-9ce3-0eefdd5a2f3d",
+      "name": "原片_周复盘_CleanShot",
+      "type": "video",
+      "folderId": "8061560d-fda0-4ebb-a78c-4e2dbeb0bc5f",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "原片_周复盘_CleanShot.mp4",
+      "sizeBytes": 149615441,
+      "duration": 622032000,
+      "sortOrder": 1797762694890,
+      "folder": "Assets/原片",
+      "extension": "mp4",
+      "id": "67d01fce81",
+      "width": 870,
+      "height": 836,
+      "audioStreamCount": 2,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      },
+      "timelineUsage": {
+        "count": 121,
+        "sourceRangesMs": [
+          {
+            "endMs": 5297,
+            "startMs": 694
+          },
+          {
+            "endMs": 14484,
+            "startMs": 5795
+          },
+          {
+            "endMs": 17333,
+            "startMs": 14608
+          },
+          {
+            "endMs": 21674,
+            "startMs": 17823
+          },
+          {
+            "endMs": 24161,
+            "startMs": 22125
+          },
+          {
+            "endMs": 30588,
+            "startMs": 24331
+          },
+          {
+            "endMs": 38183,
+            "startMs": 30744
+          },
+          {
+            "endMs": 46327,
+            "startMs": 43917
+          },
+          {
+            "endMs": 49044,
+            "startMs": 46476
+          },
+          {
+            "endMs": 51494,
+            "startMs": 49239
+          },
+          {
+            "endMs": 53830,
+            "startMs": 51602
+          },
+          {
+            "endMs": 59208,
+            "startMs": 54021
+          },
+          {
+            "endMs": 63590,
+            "startMs": 59787
+          },
+          {
+            "endMs": 65431,
+            "startMs": 64094
+          },
+          {
+            "endMs": 67897,
+            "startMs": 66987
+          },
+          {
+            "endMs": 70735,
+            "startMs": 68267
+          },
+          {
+            "endMs": 75292,
+            "startMs": 70892
+          },
+          {
+            "endMs": 84633,
+            "startMs": 76633
+          },
+          {
+            "endMs": 87839,
+            "startMs": 84856
+          },
+          {
+            "endMs": 89539,
+            "startMs": 88289
+          },
+          {
+            "endMs": 91370,
+            "startMs": 90049
+          },
+          {
+            "endMs": 95989,
+            "startMs": 91562
+          },
+          {
+            "endMs": 99501,
+            "startMs": 97696
+          },
+          {
+            "endMs": 100654,
+            "startMs": 99701
+          },
+          {
+            "endMs": 101665,
+            "startMs": 100840
+          },
+          {
+            "endMs": 104046,
+            "startMs": 102284
+          },
+          {
+            "endMs": 106977,
+            "startMs": 104375
+          },
+          {
+            "endMs": 109700,
+            "startMs": 107348
+          },
+          {
+            "endMs": 115278,
+            "startMs": 110482
+          },
+          {
+            "endMs": 117259,
+            "startMs": 115819
+          },
+          {
+            "endMs": 120874,
+            "startMs": 117602
+          },
+          {
+            "endMs": 124045,
+            "startMs": 121114
+          }
+        ],
+        "truncatedRanges": 89
+      }
+    },
+    {
+      "fullId": "08eaf799-8457-46ef-9421-325649bc643a",
+      "name": "周复盘_横屏B站版",
+      "type": "video",
+      "folderId": "b3ac796d-b7e0-498d-8b06-b152efdef46f",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "周复盘_横屏B站版.mp4",
+      "sizeBytes": 133730940,
+      "duration": 407033000,
+      "sortOrder": 1797765258919,
+      "folder": "Assets/发布素材/周复盘",
+      "extension": "mp4",
+      "id": "08eaf79984",
+      "width": 1920,
+      "height": 1080,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    },
+    {
+      "fullId": "f7437667-a72a-46f7-9f7e-7f3958ef243a",
+      "name": "周复盘_竖屏版",
+      "type": "video",
+      "folderId": "b3ac796d-b7e0-498d-8b06-b152efdef46f",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "周复盘_竖屏版.mp4",
+      "sizeBytes": 119320184,
+      "duration": 407067000,
+      "sortOrder": 1797765259014,
+      "folder": "Assets/发布素材/周复盘",
+      "extension": "mp4",
+      "id": "f7437667a7",
+      "width": 1080,
+      "height": 1920,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    },
+    {
+      "fullId": "ff6bb1ab-ef9e-44ee-bcbf-12f375795545",
+      "name": "封面_B站_4x3",
+      "type": "image",
+      "folderId": "b3ac796d-b7e0-498d-8b06-b152efdef46f",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "封面_B站_4x3.png",
+      "sizeBytes": 994179,
+      "sortOrder": 1797765259061,
+      "folder": "Assets/发布素材/周复盘",
+      "extension": "png",
+      "id": "ff6bb1abef",
+      "width": 1280,
+      "height": 960,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    },
+    {
+      "fullId": "191bef29-c953-4cf4-ac64-6bea19228321",
+      "name": "封面_小红书抖音_3x4",
+      "type": "image",
+      "folderId": "b3ac796d-b7e0-498d-8b06-b152efdef46f",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "封面_小红书抖音_3x4.png",
+      "sizeBytes": 1132193,
+      "sortOrder": 1797765259108,
+      "folder": "Assets/发布素材/周复盘",
+      "extension": "png",
+      "id": "191bef29c9",
+      "width": 960,
+      "height": 1280,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    },
+    {
+      "fullId": "bccf9845-9fbe-4439-892d-3251d6675697",
+      "name": "封面_视频号快手YouTube_16x9",
+      "type": "image",
+      "folderId": "b3ac796d-b7e0-498d-8b06-b152efdef46f",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "封面_视频号快手YouTube_16x9.png",
+      "sizeBytes": 793158,
+      "sortOrder": 1797765259155,
+      "folder": "Assets/发布素材/周复盘",
+      "extension": "png",
+      "id": "bccf98459f",
+      "width": 1280,
+      "height": 720,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    },
+    {
+      "fullId": "ddb1c585-3e1b-4cfa-8210-8f1b6ead37e7",
+      "name": "封面_首帧_1080x1920_小红书抖音",
+      "type": "image",
+      "folderId": "b3ac796d-b7e0-498d-8b06-b152efdef46f",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "封面_首帧_1080x1920_小红书抖音.png",
+      "sizeBytes": 1448425,
+      "sortOrder": 1797765259214,
+      "folder": "Assets/发布素材/周复盘",
+      "extension": "png",
+      "id": "ddb1c5853e",
+      "width": 1080,
+      "height": 1920,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    }
+  ],
+  "catalogRevision": "asset-catalog:v1:32k1o5:9w1xc9",
+  "scope": {
+    "projectId": "3929ba9f-d222-4eda-a63d-66acdae8945c",
+    "source": "project-assets",
+    "visibility": "all",
+    "allBins": true
+  },
+  "matched": 8,
+  "offset": 0,
+  "returned": 8,
+  "total": 8
+}

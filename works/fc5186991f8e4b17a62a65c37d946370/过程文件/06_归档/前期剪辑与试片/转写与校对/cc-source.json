@@ -1,0 +1,18 @@
+{
+  "failed": 0,
+  "results": [
+    {
+      "assetId": "67d01fce-811a-43ed-9ce3-0eefdd5a2f3d",
+      "assetIdPrefix": "67d01fce81",
+      "mediaPoolVisibility": "visible",
+      "name": "原片_周复盘_CleanShot.mp4",
+      "success": true,
+      "type": "video",
+      "sourcePath": "~/Desktop/media/实剪_1220/原片/原片_周复盘_CleanShot.mp4",
+      "fileLink": "[原片\\_周复盘\\_CleanShot.mp4](~/Desktop/media/%E5%AE%9E%E5%89%AA_1220/%E5%8E%9F%E7%89%87/%E5%8E%9F%E7%89%87_%E5%91%A8%E5%A4%8D%E7%9B%98_CleanShot.mp4)"
+    }
+  ],
+  "succeeded": 1,
+  "folder": "Assets/原片",
+  "folderCreated": true
+}

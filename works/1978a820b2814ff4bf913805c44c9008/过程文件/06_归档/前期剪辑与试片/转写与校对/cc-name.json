@@ -1,0 +1,21 @@
+{
+  "refittedItems": 0,
+  "reflowedCaptions": 0,
+  "timeline": {
+    "audioTrackCount": 0,
+    "videoTrackCount": 1,
+    "trackCount": 1,
+    "active": true,
+    "compositionHeight": 854,
+    "compositionWidth": 856,
+    "canvas": "chosen",
+    "fps": 30,
+    "hidden": false,
+    "id": "32be99d325",
+    "mediaScaling": "fit",
+    "name": "01 口播剪辑 · 可改切点与字幕"
+  },
+  "updatedFields": [
+    "name"
+  ]
+}

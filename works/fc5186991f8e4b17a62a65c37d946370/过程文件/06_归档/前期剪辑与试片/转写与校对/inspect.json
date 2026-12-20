@@ -1,0 +1,113 @@
+{
+  "asset": {
+    "id": "67d01fce81",
+    "origin": "imported",
+    "hidden": false,
+    "folderId": "8061560d-fda0-4ebb-a78c-4e2dbeb0bc5f",
+    "name": "原片_周复盘_CleanShot",
+    "sortOrder": 1797762694890,
+    "projectId": "3929ba9f-d222-4eda-a63d-66acdae8945c",
+    "mediaInfo": {
+      "audioChannels": 2,
+      "audioCodec": "aac",
+      "audioSampleRate": 48000,
+      "audioStreamEndTimestamp": 621933354,
+      "audioStreamStartTimestamp": 2687,
+      "audioStreams": [
+        {
+          "channels": 2,
+          "codec": "aac",
+          "index": 1,
+          "sampleRate": 48000
+        },
+        {
+          "channels": 2,
+          "codec": "aac",
+          "index": 2,
+          "sampleRate": 48000
+        }
+      ],
+      "containerFormat": "mov,mp4,m4a,3gp,3g2,mj2",
+      "frameRate": 9.92232442614122,
+      "hasAlpha": false,
+      "videoCodec": "h264",
+      "videoStreamEndTimestamp": 622031667
+    },
+    "contentSha256": "f41847fa195d9ea1999254b6c4b2082a4e47502a62b9c8f18ea95b63881b142c",
+    "duration": 622032000,
+    "filename": "原片_周复盘_CleanShot.mp4",
+    "fps": 9.92232442614122,
+    "hasAudio": true,
+    "height": 836,
+    "isVfr": true,
+    "mimeType": "video/mp4",
+    "path": "~/Desktop/media/实剪_1220/原片/原片_周复盘_CleanShot.mp4",
+    "sizeBytes": 149615441,
+    "type": "video",
+    "width": 870,
+    "clipAttributes": {
+      "audioStreamIndexes": [
+        1,
+        2
+      ],
+      "trackLayout": "single",
+      "streamCount": 2,
+      "effectivePixelAspectRatio": 1,
+      "pixelAspectRatio": null,
+      "isDefault": true
+    },
+    "timelineReferences": [],
+    "mediaPoolVisibility": "visible",
+    "sourceAccess": {
+      "cloud": "not-available",
+      "desktopRegistered": true
+    },
+    "transcript": {
+      "state": "missing",
+      "available": false,
+      "preview": ""
+    },
+    "audioStreamLevels": {
+      "sampledSeconds": 12,
+      "streams": [
+        {
+          "activity": "active",
+          "channels": 2,
+          "codec": "aac",
+          "index": 1,
+          "meanDb": -21.7,
+          "peakDb": 0,
+          "sampleRate": 48000,
+          "track": 1
+        },
+        {
+          "activity": "silent",
+          "channels": 2,
+          "codec": "aac",
+          "index": 2,
+          "meanDb": -91,
+          "peakDb": -91,
+          "sampleRate": 48000,
+          "track": 2
+        }
+      ]
+    },
+    "sourceColor": {
+      "bitDepth": 8,
+      "camera": {
+        "encoder": "H.264"
+      },
+      "colorPrimaries": "bt709",
+      "colorRange": "tv",
+      "colorSpace": "bt709",
+      "colorTransfer": "bt709",
+      "dynamicRange": "sdr"
+    },
+    "captureTime": {
+      "source": "creation_time",
+      "value": "2026-12-19T16:00:44.000000Z"
+    },
+    "fileModifiedTime": "2026-12-20T10:25:41Z",
+    "timecode": null
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "failed": 0,
+  "results": [
+    {
+      "assetId": "2de3a938-eef1-4f50-b4dd-334995c9b5f6",
+      "assetIdPrefix": "2de3a938ee",
+      "mediaPoolVisibility": "visible",
+      "name": "原片_CleanShot_2026-12-19.mp4",
+      "success": true,
+      "type": "video",
+      "sourcePath": "~/Desktop/media/实剪_1220/原片/原片_CleanShot_2026-12-19.mp4",
+      "fileLink": "[原片\\_CleanShot\\_2026-12-19.mp4](~/Desktop/media/%E5%AE%9E%E5%89%AA_1220/%E5%8E%9F%E7%89%87/%E5%8E%9F%E7%89%87_CleanShot_2026-12-19.mp4)"
+    }
+  ],
+  "succeeded": 1,
+  "folder": "Assets/原片",
+  "folderCreated": true
+}

@@ -1,0 +1,16 @@
+{
+  "action": "import_subtitles",
+  "captionsItemId": "34f741d7-3e76-487a-9a70-7d70190e788e",
+  "format": "srt",
+  "trackIds": [
+    "f1afce04-64eb-4216-992c-b5d19ffa0188"
+  ],
+  "cardCount": 196,
+  "wordTimedCardCount": 0,
+  "enabled": true,
+  "replacedExisting": false,
+  "timelineId": "62f04da6-dcd7-4317-a11c-5618af9de441",
+  "revision": "fnv1a128:v1:ba0f813c654053d5d9fddf1af2b928b3",
+  "editId": "5e887d9e-2279-4c1c-b5e6-1962a0b3ee21",
+  "editCredential": "235012c89601d0d9524bd3b07dd869012854b9b3695733ef"
+}

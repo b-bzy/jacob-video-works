@@ -1,0 +1,319 @@
+{
+  "assets": [
+    {
+      "fullId": "00fd0a74-300b-4b35-a6ee-1c63081e9f6b",
+      "name": "B端产品岗位全景_横屏B站版",
+      "type": "video",
+      "folderId": "08243860-57e1-41d0-ace2-e6d77a699323",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "B端产品岗位全景_横屏B站版.mp4",
+      "sizeBytes": 109572772,
+      "duration": 370133000,
+      "sortOrder": 1797765252858,
+      "folder": "Assets/发布素材/B端产品岗位全景",
+      "extension": "mp4",
+      "id": "00fd0a7430",
+      "width": 1920,
+      "height": 1080,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    },
+    {
+      "fullId": "98f8af81-cc8e-47c7-a8e9-01d36e663ffa",
+      "name": "B端产品岗位全景_竖屏版",
+      "type": "video",
+      "folderId": "08243860-57e1-41d0-ace2-e6d77a699323",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "B端产品岗位全景_竖屏版.mp4",
+      "sizeBytes": 100545313,
+      "duration": 370167000,
+      "sortOrder": 1797765258538,
+      "folder": "Assets/发布素材/B端产品岗位全景",
+      "extension": "mp4",
+      "id": "98f8af81cc",
+      "width": 1080,
+      "height": 1920,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    },
+    {
+      "fullId": "builtin:transition-audio-cross-fade",
+      "name": "Constant Power",
+      "type": "audio-transition",
+      "folderId": null,
+      "mediaPoolVisibility": "hidden",
+      "status": "ready",
+      "sortOrder": 0,
+      "folder": "Assets",
+      "extension": "",
+      "id": "builtin:transition-audio-cross-fade"
+    },
+    {
+      "fullId": "2de3a938-eef1-4f50-b4dd-334995c9b5f6",
+      "name": "原片_CleanShot_2026-12-19",
+      "type": "video",
+      "folderId": "7d11d676-ff00-4fd4-94df-30c05cb9b2fb",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "原片_CleanShot_2026-12-19.mp4",
+      "sizeBytes": 124239543,
+      "duration": 604882000,
+      "sortOrder": 1797762686736,
+      "folder": "Assets/原片",
+      "extension": "mp4",
+      "id": "2de3a938ee",
+      "width": 856,
+      "height": 854,
+      "audioStreamCount": 2,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      },
+      "timelineUsage": {
+        "count": 139,
+        "sourceRangesMs": [
+          {
+            "endMs": 2890,
+            "startMs": 747
+          },
+          {
+            "endMs": 4925,
+            "startMs": 3013
+          },
+          {
+            "endMs": 10842,
+            "startMs": 5981
+          },
+          {
+            "endMs": 13858,
+            "startMs": 11288
+          },
+          {
+            "endMs": 15227,
+            "startMs": 14147
+          },
+          {
+            "endMs": 16570,
+            "startMs": 15338
+          },
+          {
+            "endMs": 17425,
+            "startMs": 16700
+          },
+          {
+            "endMs": 19157,
+            "startMs": 17688
+          },
+          {
+            "endMs": 22235,
+            "startMs": 19320
+          },
+          {
+            "endMs": 22991,
+            "startMs": 22551
+          },
+          {
+            "endMs": 24474,
+            "startMs": 23326
+          },
+          {
+            "endMs": 29005,
+            "startMs": 26265
+          },
+          {
+            "endMs": 31704,
+            "startMs": 29194
+          },
+          {
+            "endMs": 34178,
+            "startMs": 32324
+          },
+          {
+            "endMs": 36887,
+            "startMs": 35097
+          },
+          {
+            "endMs": 39231,
+            "startMs": 38704
+          },
+          {
+            "endMs": 40794,
+            "startMs": 39376
+          },
+          {
+            "endMs": 45087,
+            "startMs": 40902
+          },
+          {
+            "endMs": 46828,
+            "startMs": 46025
+          },
+          {
+            "endMs": 47710,
+            "startMs": 47156
+          },
+          {
+            "endMs": 53006,
+            "startMs": 47907
+          },
+          {
+            "endMs": 56695,
+            "startMs": 53220
+          },
+          {
+            "endMs": 59869,
+            "startMs": 56836
+          },
+          {
+            "endMs": 67991,
+            "startMs": 59997
+          },
+          {
+            "endMs": 70306,
+            "startMs": 68440
+          },
+          {
+            "endMs": 72859,
+            "startMs": 70606
+          },
+          {
+            "endMs": 75920,
+            "startMs": 73013
+          },
+          {
+            "endMs": 89462,
+            "startMs": 84380
+          },
+          {
+            "endMs": 93526,
+            "startMs": 90155
+          },
+          {
+            "endMs": 96611,
+            "startMs": 93682
+          },
+          {
+            "endMs": 106509,
+            "startMs": 103130
+          },
+          {
+            "endMs": 109870,
+            "startMs": 106732
+          }
+        ],
+        "truncatedRanges": 107
+      }
+    },
+    {
+      "fullId": "e46b5cbe-747a-4f29-a468-d68858e329a1",
+      "name": "封面_B站_4x3",
+      "type": "image",
+      "folderId": "08243860-57e1-41d0-ace2-e6d77a699323",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "封面_B站_4x3.png",
+      "sizeBytes": 573768,
+      "sortOrder": 1797765258593,
+      "folder": "Assets/发布素材/B端产品岗位全景",
+      "extension": "png",
+      "id": "e46b5cbe74",
+      "width": 1280,
+      "height": 960,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    },
+    {
+      "fullId": "f5465836-8b62-47d3-acab-56689ade8fbd",
+      "name": "封面_小红书抖音_3x4",
+      "type": "image",
+      "folderId": "08243860-57e1-41d0-ace2-e6d77a699323",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "封面_小红书抖音_3x4.png",
+      "sizeBytes": 665488,
+      "sortOrder": 1797765258643,
+      "folder": "Assets/发布素材/B端产品岗位全景",
+      "extension": "png",
+      "id": "f54658368b",
+      "width": 960,
+      "height": 1280,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    },
+    {
+      "fullId": "12d26abe-c608-486a-a9eb-f6758971c575",
+      "name": "封面_视频号快手YouTube_16x9",
+      "type": "image",
+      "folderId": "08243860-57e1-41d0-ace2-e6d77a699323",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "封面_视频号快手YouTube_16x9.png",
+      "sizeBytes": 479092,
+      "sortOrder": 1797765258684,
+      "folder": "Assets/发布素材/B端产品岗位全景",
+      "extension": "png",
+      "id": "12d26abec6",
+      "width": 1280,
+      "height": 720,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    },
+    {
+      "fullId": "2d90f5ea-8862-427f-9be1-ec8460cef9a1",
+      "name": "封面_首帧_1080x1920_小红书抖音",
+      "type": "image",
+      "folderId": "08243860-57e1-41d0-ace2-e6d77a699323",
+      "mediaPoolVisibility": "visible",
+      "status": "ready",
+      "filename": "封面_首帧_1080x1920_小红书抖音.png",
+      "sizeBytes": 867894,
+      "sortOrder": 1797765258739,
+      "folder": "Assets/发布素材/B端产品岗位全景",
+      "extension": "png",
+      "id": "2d90f5ea88",
+      "width": 1080,
+      "height": 1920,
+      "sourceAccess": {
+        "desktopRegistered": true,
+        "desktopObserved": "not-probed",
+        "cloudRegistered": false,
+        "cloudObserved": "not-probed"
+      }
+    }
+  ],
+  "catalogRevision": "asset-catalog:v1:12cbepo:9c0o0u",
+  "scope": {
+    "projectId": "79073fe1-a54b-4299-b454-07dd6b267433",
+    "source": "project-assets",
+    "visibility": "all",
+    "allBins": true
+  },
+  "matched": 8,
+  "offset": 0,
+  "returned": 8,
+  "total": 8
+}

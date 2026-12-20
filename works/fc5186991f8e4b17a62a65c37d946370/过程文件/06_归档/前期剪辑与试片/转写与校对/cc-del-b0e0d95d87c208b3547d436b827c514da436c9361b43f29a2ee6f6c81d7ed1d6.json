@@ -1,0 +1,17 @@
+{
+  "failed": 0,
+  "results": [
+    {
+      "assetId": "f7437667-a72a-46f7-9f7e-7f3958ef243a",
+      "assetIdPrefix": "f7437667a7",
+      "mediaPoolVisibility": "visible",
+      "name": "周复盘_竖屏版.mp4",
+      "success": true,
+      "type": "video",
+      "sourcePath": "~/Desktop/media/实剪_1220/2026-12-20|制作中-周复盘/周复盘_竖屏版.mp4",
+      "fileLink": "[周复盘\\_竖屏版.mp4](~/Desktop/media/%E5%AE%9E%E5%89%AA_1220/2026-12-20%7C%E5%88%B6%E4%BD%9C%E4%B8%AD-%E5%91%A8%E5%A4%8D%E7%9B%98/%E5%91%A8%E5%A4%8D%E7%9B%98_%E7%AB%96%E5%B1%8F%E7%89%88.mp4)"
+    }
+  ],
+  "succeeded": 1,
+  "folder": "Assets/发布素材/周复盘"
+}

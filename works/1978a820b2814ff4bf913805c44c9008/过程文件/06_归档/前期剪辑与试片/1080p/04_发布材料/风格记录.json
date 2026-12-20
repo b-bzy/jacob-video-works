@@ -1,0 +1,11 @@
+{
+  "剪辑": "Redline Tech",
+  "封面": "chibi",
+  "封面人物": "chibi/portrait.png",
+  "生成方式": "内置 ImageGen 场景母图与本地排版",
+  "比例": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ]
+}

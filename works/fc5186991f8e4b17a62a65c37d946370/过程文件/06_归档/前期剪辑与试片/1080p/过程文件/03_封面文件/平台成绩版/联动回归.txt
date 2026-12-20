@@ -1,0 +1,8 @@
+test_pipeline_profile (__main__.PipelineTests.test_pipeline_profile) ... ok
+test_prompt (__main__.PipelineTests.test_prompt) ... ok
+test_reuse_and_cycle (__main__.PipelineTests.test_reuse_and_cycle) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.217s
+
+OK

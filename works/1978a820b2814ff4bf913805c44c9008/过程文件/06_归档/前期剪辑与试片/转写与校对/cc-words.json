@@ -1,0 +1,11 @@
+{
+  "assetId": "2de3a938-eef1-4f50-b4dd-334995c9b5f6",
+  "engine": "sherpa-onnx Paraformer",
+  "timing": "word",
+  "utteranceCount": 266,
+  "calibrationApplied": false,
+  "calibrationSkipReason": "disabled",
+  "sourceOffsetMs": 0,
+  "applied": true,
+  "artifactPath": "~/Library/Application Support/ChatCut/projects/79073fe1-a54b-4299-b454-07dd6b267433/project.chatcutproject/workspace/transcription/2de3a938-eef1-4f50-b4dd-334995c9b5f6/8ce9ff62-6aee-4fd5-a026-21509eb0b61e/raw-result.json"
+}

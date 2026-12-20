@@ -1,0 +1,16 @@
+{
+  "created": {
+    "audioTrackCount": 0,
+    "videoTrackCount": 1,
+    "trackCount": 1,
+    "active": false,
+    "compositionHeight": 1920,
+    "compositionWidth": 1080,
+    "canvas": "chosen",
+    "fps": 30,
+    "hidden": false,
+    "id": "2ef009bdda",
+    "mediaScaling": "fit",
+    "name": "03 竖屏 · 含封面首帧"
+  }
+}

@@ -1,0 +1,866 @@
+{
+  "applied": true,
+  "counts": {
+    "crossfades": 22,
+    "fadeIns": 1,
+    "fadeOuts": 0,
+    "fallbackSeams": 0,
+    "skipped": 99
+  },
+  "crossfades": [
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "2318164d-2271-43d1-a1fd-ca492cb905de",
+      "outgoingItemId": "c6716685-ef55-4338-92ff-3cad62d2e431",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "93bf0c8f-71b1-44be-addb-6393e0f4f30b",
+      "outgoingItemId": "3718d2f8-7b7f-4982-8fdf-2d41c736cce6",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "97e4c4c9-a084-4c64-a308-d4923a323a30",
+      "outgoingItemId": "93bf0c8f-71b1-44be-addb-6393e0f4f30b",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "9932f0fa-2d7a-4dc7-b82d-8b544d82eeb2",
+      "outgoingItemId": "efca693d-e77b-4d4c-a81b-00870bfa309e",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "985ceb42-e6f7-4333-9dae-c3a34d5b6b4c",
+      "outgoingItemId": "b36c3243-8d97-4bf5-8afe-2c154dda9f5a",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "c79dc079-b7b7-4a3a-888c-c051a9404c3d",
+      "outgoingItemId": "5fa20d7e-34ad-4234-b3d0-8217db21b07b",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "b9f40d0e-81fa-4ff5-b69e-3ff94e2367ba",
+      "outgoingItemId": "fbdabfeb-59c1-4fac-bab2-37be695c6dd6",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "92550173-dccc-4000-a9eb-628b02d5ebeb",
+      "outgoingItemId": "b9f40d0e-81fa-4ff5-b69e-3ff94e2367ba",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "62a9a74c-b534-48cc-b3fa-5d629d21a461",
+      "outgoingItemId": "92550173-dccc-4000-a9eb-628b02d5ebeb",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "cc73253e-1828-46e8-a370-249345c01303",
+      "outgoingItemId": "4332c8c7-13e3-4155-b0da-21833eaf71c5",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "dcbd53ba-34f7-4f7b-a6a2-7b3cfe30967c",
+      "outgoingItemId": "b59d2d3e-e3be-4c4b-838e-9c2df144d41a",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "d48b8450-84d2-430a-9ca3-3c2cbb80ae93",
+      "outgoingItemId": "3c9f7a6b-0737-4356-ab2f-cc5ddfae148b",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "17615e29-802f-4391-8dbf-2c22efff442e",
+      "outgoingItemId": "b3a5b149-55c0-48de-9ce4-42c652d2e69f",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "ca9e3d21-aa9c-4614-8910-06714351642f",
+      "outgoingItemId": "9c405e74-be07-46b8-b5ee-f5f761a66537",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "75d389a5-f0ca-43ed-9679-494d8874df04",
+      "outgoingItemId": "3de74187-e999-46e6-9813-526e4f543b15",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "be632c37-3a2d-43f1-a09a-bb70e27e03e9",
+      "outgoingItemId": "c26f4116-10e1-41e0-8882-c8c01fcc417e",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "8b1bc7f3-e3fb-4786-a1ac-b70923d1a8bd",
+      "outgoingItemId": "63e2be72-1b76-4ea0-bbca-d9b3b298877c",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "8ac3f1b1-ed1e-46f1-acb8-13d69d5d2437",
+      "outgoingItemId": "04d3f1fb-969c-40b6-8013-262b68658aeb",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "35e7654b-ee0d-4b80-9b08-a51c32eab125",
+      "outgoingItemId": "8ac3f1b1-ed1e-46f1-acb8-13d69d5d2437",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "aafbab8f-5d1f-422a-87d7-92ca9280ec48",
+      "outgoingItemId": "d6cfaab3-043b-4d6b-9eef-35db9173987c",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "6a6c02ab-f7d5-4936-bc57-3ab33f4e5613",
+      "outgoingItemId": "39225893-af82-41f5-864c-1fa383767e79",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    },
+    {
+      "assetId": "builtin:transition-audio-cross-fade",
+      "durationFrames": 2,
+      "incomingItemId": "24d6936b-e8ed-465d-9a0c-2ec8996bd40e",
+      "outgoingItemId": "932b973b-7501-4501-961a-db4f213b1bec",
+      "trackId": "12827dff-dd3f-49eb-82b1-e0d73c688a5e"
+    }
+  ],
+  "fadedItemIds": [
+    "f988cd85-afc3-4dc8-99ab-bfbf2c203e90"
+  ],
+  "skipped": [
+    {
+      "itemIds": [
+        "f988cd85-afc3-4dc8-99ab-bfbf2c203e90",
+        "c6716685-ef55-4338-92ff-3cad62d2e431"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "2318164d-2271-43d1-a1fd-ca492cb905de",
+        "e8f80fad-e682-4234-b1db-a83fda8d47ac"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "e8f80fad-e682-4234-b1db-a83fda8d47ac",
+        "411091fe-ac62-4535-9f6c-5d18926b36ed"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "411091fe-ac62-4535-9f6c-5d18926b36ed",
+        "aa0ce486-34a9-422b-b78f-17f046867a37"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "aa0ce486-34a9-422b-b78f-17f046867a37",
+        "24029245-5a03-44fc-991a-e3e89ed01f4c"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "24029245-5a03-44fc-991a-e3e89ed01f4c",
+        "c5fd1a2f-05c7-4823-be10-9fe38338363f"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "c5fd1a2f-05c7-4823-be10-9fe38338363f",
+        "7c124489-e8ca-4f35-9d4a-cacd4f85fc3f"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "7c124489-e8ca-4f35-9d4a-cacd4f85fc3f",
+        "3718d2f8-7b7f-4982-8fdf-2d41c736cce6"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "97e4c4c9-a084-4c64-a308-d4923a323a30",
+        "86902dae-5a52-4ad0-965f-0faa0e38f5b7"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "86902dae-5a52-4ad0-965f-0faa0e38f5b7",
+        "666fe6c4-fc53-465c-9c20-c8c5363b1c70"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "666fe6c4-fc53-465c-9c20-c8c5363b1c70",
+        "b912201e-602a-4b8d-aad8-d2ab29df8c5e"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "b912201e-602a-4b8d-aad8-d2ab29df8c5e",
+        "efca693d-e77b-4d4c-a81b-00870bfa309e"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "9932f0fa-2d7a-4dc7-b82d-8b544d82eeb2",
+        "ea7153c3-f616-4ba4-a8c5-ced66bb09305"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "ea7153c3-f616-4ba4-a8c5-ced66bb09305",
+        "b700194b-13ce-49aa-a009-3f34c2a7f2d0"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "b700194b-13ce-49aa-a009-3f34c2a7f2d0",
+        "161aa811-d92f-44d2-b234-fee42951d7ad"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "161aa811-d92f-44d2-b234-fee42951d7ad",
+        "385301e0-18ed-4bbc-8640-27e3f7d2e4cd"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "385301e0-18ed-4bbc-8640-27e3f7d2e4cd",
+        "20b5270d-a109-4156-9a60-00c2e03a07ab"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "20b5270d-a109-4156-9a60-00c2e03a07ab",
+        "b36c3243-8d97-4bf5-8afe-2c154dda9f5a"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "985ceb42-e6f7-4333-9dae-c3a34d5b6b4c",
+        "5fa20d7e-34ad-4234-b3d0-8217db21b07b"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "c79dc079-b7b7-4a3a-888c-c051a9404c3d",
+        "091ca437-8f40-4039-94ce-c7ef9a31316d"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "091ca437-8f40-4039-94ce-c7ef9a31316d",
+        "60997b8d-1ebb-4d67-9e55-383ce8db455f"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "60997b8d-1ebb-4d67-9e55-383ce8db455f",
+        "4e2e9f8f-a337-4caf-a592-490f97b7011d"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "4e2e9f8f-a337-4caf-a592-490f97b7011d",
+        "fbdabfeb-59c1-4fac-bab2-37be695c6dd6"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "62a9a74c-b534-48cc-b3fa-5d629d21a461",
+        "5713c373-ea42-4eb7-949f-2e76ff2f54ba"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "5713c373-ea42-4eb7-949f-2e76ff2f54ba",
+        "4332c8c7-13e3-4155-b0da-21833eaf71c5"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "cc73253e-1828-46e8-a370-249345c01303",
+        "e2e81708-d3e6-4267-b5c8-65806a804b2a"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "e2e81708-d3e6-4267-b5c8-65806a804b2a",
+        "47101583-8373-4387-95a4-eeeded727f93"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "47101583-8373-4387-95a4-eeeded727f93",
+        "b59d2d3e-e3be-4c4b-838e-9c2df144d41a"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "dcbd53ba-34f7-4f7b-a6a2-7b3cfe30967c",
+        "0390dad8-9577-424e-8971-404cd4519693"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "0390dad8-9577-424e-8971-404cd4519693",
+        "353f0215-7543-4db0-b9ed-d8d7dd362fc3"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "353f0215-7543-4db0-b9ed-d8d7dd362fc3",
+        "d2e863a3-4765-4d49-8920-3acc34346f41"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "d2e863a3-4765-4d49-8920-3acc34346f41",
+        "2bd6897b-b4b9-425c-9069-92c710020978"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "2bd6897b-b4b9-425c-9069-92c710020978",
+        "3c9f7a6b-0737-4356-ab2f-cc5ddfae148b"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "d48b8450-84d2-430a-9ca3-3c2cbb80ae93",
+        "ce504980-9435-41ac-bc4e-2421f75fe3e1"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "ce504980-9435-41ac-bc4e-2421f75fe3e1",
+        "35ffc3a3-d5e8-42b7-9648-49ec7d99fa0a"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "35ffc3a3-d5e8-42b7-9648-49ec7d99fa0a",
+        "b90d39aa-f59a-46a9-aac7-741391b78fc9"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "b90d39aa-f59a-46a9-aac7-741391b78fc9",
+        "8f395989-0c8f-434c-9838-f1ce960a2fa5"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "8f395989-0c8f-434c-9838-f1ce960a2fa5",
+        "b3a5b149-55c0-48de-9ce4-42c652d2e69f"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "17615e29-802f-4391-8dbf-2c22efff442e",
+        "85f455b7-8c42-4dd7-823f-132bf4c13170"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "85f455b7-8c42-4dd7-823f-132bf4c13170",
+        "1031dd92-7163-4995-a1fe-15629ac4865c"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "1031dd92-7163-4995-a1fe-15629ac4865c",
+        "e8234618-e8b1-4c58-8e3f-4df349d788b1"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "e8234618-e8b1-4c58-8e3f-4df349d788b1",
+        "1912fe1d-d9e3-4a04-a764-87fa97de5ab1"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "1912fe1d-d9e3-4a04-a764-87fa97de5ab1",
+        "31bb8b4b-3cb0-4be6-9982-df68a61d8341"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "31bb8b4b-3cb0-4be6-9982-df68a61d8341",
+        "e0deda75-f8d7-4ea0-b9ed-19c08fc8deaf"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "e0deda75-f8d7-4ea0-b9ed-19c08fc8deaf",
+        "1d4eed8a-a3a3-4d88-9a2f-2236329cf111"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "1d4eed8a-a3a3-4d88-9a2f-2236329cf111",
+        "afc0eb65-57d1-4b87-855d-190d3ba28ee8"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "afc0eb65-57d1-4b87-855d-190d3ba28ee8",
+        "c599b4a2-aee4-4ac2-a471-f988f1d3c445"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "c599b4a2-aee4-4ac2-a471-f988f1d3c445",
+        "a1de8664-5c76-4afd-a65b-5a3ac2e94fe7"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "a1de8664-5c76-4afd-a65b-5a3ac2e94fe7",
+        "894edc3c-dff4-49e8-b238-7377b939d100"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "894edc3c-dff4-49e8-b238-7377b939d100",
+        "e3976f3e-65ed-4bc2-9147-8d08505a1847"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "e3976f3e-65ed-4bc2-9147-8d08505a1847",
+        "5ca666f5-28f0-48e7-be99-c7516af673bd"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "5ca666f5-28f0-48e7-be99-c7516af673bd",
+        "db8efa2b-8ed1-4cdb-ae5c-554818e7e1eb"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "db8efa2b-8ed1-4cdb-ae5c-554818e7e1eb",
+        "9c405e74-be07-46b8-b5ee-f5f761a66537"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "ca9e3d21-aa9c-4614-8910-06714351642f",
+        "4a57bdaf-f8ef-44a7-9e09-9290a708196c"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "4a57bdaf-f8ef-44a7-9e09-9290a708196c",
+        "1c916e50-b498-49ad-babe-07f8cf809042"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "1c916e50-b498-49ad-babe-07f8cf809042",
+        "3de74187-e999-46e6-9813-526e4f543b15"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "75d389a5-f0ca-43ed-9679-494d8874df04",
+        "18bf38b7-bad3-4b21-884b-e4bcc7baac6e"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "18bf38b7-bad3-4b21-884b-e4bcc7baac6e",
+        "65c70230-c77f-4720-8478-24db3d24b427"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "65c70230-c77f-4720-8478-24db3d24b427",
+        "d04f8fba-28ab-4a1e-a1f9-227ab5bb3150"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "d04f8fba-28ab-4a1e-a1f9-227ab5bb3150",
+        "3a708fb3-de77-4e5c-8738-e98866e69d76"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "3a708fb3-de77-4e5c-8738-e98866e69d76",
+        "c26f4116-10e1-41e0-8882-c8c01fcc417e"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "be632c37-3a2d-43f1-a09a-bb70e27e03e9",
+        "6549fe76-3189-41de-829b-011375d95f7c"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "6549fe76-3189-41de-829b-011375d95f7c",
+        "3b9d221b-06d0-4de8-9050-3656906ae9b2"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "3b9d221b-06d0-4de8-9050-3656906ae9b2",
+        "d4bea1d3-7307-498e-8a18-58987d55d30e"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "d4bea1d3-7307-498e-8a18-58987d55d30e",
+        "1aa600a5-2ccd-4c1d-a127-ba7e4c361b47"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "1aa600a5-2ccd-4c1d-a127-ba7e4c361b47",
+        "63e2be72-1b76-4ea0-bbca-d9b3b298877c"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "8b1bc7f3-e3fb-4786-a1ac-b70923d1a8bd",
+        "101af3f4-f1cc-4309-b6d2-5c5e86ab6ee7"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "101af3f4-f1cc-4309-b6d2-5c5e86ab6ee7",
+        "a76aa7f2-63de-48ed-b312-fb8f6dd1fa10"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "a76aa7f2-63de-48ed-b312-fb8f6dd1fa10",
+        "eff8a90e-b890-4939-87b4-146f35d3347c"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "eff8a90e-b890-4939-87b4-146f35d3347c",
+        "0982c393-986a-4614-893a-e6c30facaa71"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "0982c393-986a-4614-893a-e6c30facaa71",
+        "e58e1981-69dc-42b4-b23d-a0ea51a4246a"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "e58e1981-69dc-42b4-b23d-a0ea51a4246a",
+        "624053ce-2738-4c9c-b523-b25d816518c5"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "624053ce-2738-4c9c-b523-b25d816518c5",
+        "7c91a286-8e0f-4b02-ae30-26ccefa39732"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "7c91a286-8e0f-4b02-ae30-26ccefa39732",
+        "2c4ee00c-2c06-4f07-a73e-ee0bba0ea26a"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "2c4ee00c-2c06-4f07-a73e-ee0bba0ea26a",
+        "fb70fd48-e73c-43d2-b36a-3a4bf490e74c"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "fb70fd48-e73c-43d2-b36a-3a4bf490e74c",
+        "04d3f1fb-969c-40b6-8013-262b68658aeb"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "35e7654b-ee0d-4b80-9b08-a51c32eab125",
+        "fc06bc24-e96f-499b-a741-18b3acb8492a"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "fc06bc24-e96f-499b-a741-18b3acb8492a",
+        "3c93de16-d3d3-4f3c-bfa7-7481e3c59908"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "3c93de16-d3d3-4f3c-bfa7-7481e3c59908",
+        "f69dff3c-f89e-4ea1-bd31-ceb32ab62de9"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "f69dff3c-f89e-4ea1-bd31-ceb32ab62de9",
+        "77657a44-02f6-4a18-b4a5-497cb354b07c"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "77657a44-02f6-4a18-b4a5-497cb354b07c",
+        "0f42ebfe-0cb4-45cf-89ca-4c8917cbb576"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "0f42ebfe-0cb4-45cf-89ca-4c8917cbb576",
+        "fe250ee6-64d2-4aaa-bca5-c03408867c60"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "fe250ee6-64d2-4aaa-bca5-c03408867c60",
+        "385e7567-3fa9-4e71-9986-4e9a92eedcb6"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "385e7567-3fa9-4e71-9986-4e9a92eedcb6",
+        "6a8a2268-4448-4111-9fd5-ea2ee1f8395e"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "6a8a2268-4448-4111-9fd5-ea2ee1f8395e",
+        "eb64b7b0-e22f-4dc0-a8b6-7d5d4f209549"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "eb64b7b0-e22f-4dc0-a8b6-7d5d4f209549",
+        "4fc1142d-880d-4760-8330-a2b4195e32ba"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "4fc1142d-880d-4760-8330-a2b4195e32ba",
+        "a18d9307-88de-4724-9df3-5f3303ce60cc"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "a18d9307-88de-4724-9df3-5f3303ce60cc",
+        "d4261158-9787-4de7-9d57-908ccee52e9f"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "d4261158-9787-4de7-9d57-908ccee52e9f",
+        "6315f7fa-e656-43a7-abd6-26894de3bed9"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "6315f7fa-e656-43a7-abd6-26894de3bed9",
+        "cdc96bb1-2f16-43f1-8edd-56b456e51a0d"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "cdc96bb1-2f16-43f1-8edd-56b456e51a0d",
+        "d6cfaab3-043b-4d6b-9eef-35db9173987c"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "aafbab8f-5d1f-422a-87d7-92ca9280ec48",
+        "7dea8396-4409-4ad5-9ad1-b1623f39e096"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "7dea8396-4409-4ad5-9ad1-b1623f39e096",
+        "81865cd5-b8a5-4564-8b02-0dfb242ad4d8"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "81865cd5-b8a5-4564-8b02-0dfb242ad4d8",
+        "5de7f3b4-8e4b-4bd3-8b6e-1499debc109e"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "5de7f3b4-8e4b-4bd3-8b6e-1499debc109e",
+        "39225893-af82-41f5-864c-1fa383767e79"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "6a6c02ab-f7d5-4936-bc57-3ab33f4e5613",
+        "d38d49c2-fa7f-4fb0-8af9-b4dea923e61c"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "d38d49c2-fa7f-4fb0-8af9-b4dea923e61c",
+        "f47de64c-4745-4bed-bd28-2fae5467b8a0"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "f47de64c-4745-4bed-bd28-2fae5467b8a0",
+        "932b973b-7501-4501-961a-db4f213b1bec"
+      ],
+      "reason": "tight_speech_boundary"
+    },
+    {
+      "itemIds": [
+        "24d6936b-e8ed-465d-9a0c-2ec8996bd40e"
+      ],
+      "reason": "tight_speech_boundary"
+    }
+  ],
+  "validateOnly": false,
+  "editId": "bb761d33-cf5d-4e8d-a71d-e0b55c6d638e",
+  "editCredential": "3dcda304911061e6ead88f3088028c810bcc9e03b364497f"
+}

@@ -1,0 +1,35 @@
+{
+  "video": "~/Desktop/media/实剪_1220/原片/原片_CleanShot_2026-12-19.mp4",
+  "style": "chibi",
+  "title": [
+    "B端科技公司",
+    "有哪些岗位？"
+  ],
+  "title_raw": "B端科技公司有哪些岗位？",
+  "title_source": "draft",
+  "board": {
+    "type": "evidence",
+    "header": "岗位地图 · 销售和售前",
+    "source": "过程文件/03_封面文件/取证/evidence/board_evidence.json",
+    "images": {
+      "4x3": "过程文件/03_封面文件/取证/evidence/evidence_raw_4x3.png",
+      "3x4": "过程文件/03_封面文件/取证/evidence/evidence_raw_4x3.png",
+      "16x9": "过程文件/03_封面文件/取证/evidence/evidence_raw_4x3.png"
+    },
+    "products": []
+  },
+  "scene": "default",
+  "topic": "",
+  "icons": [],
+  "transcript_icons": [
+    "xiaohongshu.png"
+  ],
+  "aspects": [
+    "4x3",
+    "3x4",
+    "16x9"
+  ],
+  "output_dir": "过程文件/03_封面文件",
+  "resolved_scene": "default",
+  "resolved_style": "chibi"
+}
