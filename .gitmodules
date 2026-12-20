@@ -1,0 +1,29 @@
+[submodule "skills/jacob-start"]
+	path = skills/jacob-start
+	url = git@github.com:b-bzy/jacob-start.git
+	branch = main
+
+[submodule "skills/jacob-cut"]
+	path = skills/jacob-cut
+	url = git@github.com:b-bzy/jacob-cut.git
+	branch = main
+
+[submodule "skills/jacob-cover"]
+	path = skills/jacob-cover
+	url = git@github.com:b-bzy/jacob-cover.git
+	branch = main
+
+[submodule "skills/jacob-excalidraw"]
+	path = skills/jacob-excalidraw
+	url = git@github.com:b-bzy/jacob-excalidraw.git
+	branch = main
+
+[submodule "skills/jacob-convert"]
+	path = skills/jacob-convert
+	url = git@github.com:b-bzy/jacob-convert.git
+	branch = main
+
+[submodule "skills/jacob-publish"]
+	path = skills/jacob-publish
+	url = git@github.com:b-bzy/jacob-publish.git
+	branch = main
