@@ -38,6 +38,32 @@
     "B端科技公司有哪些岗位？_竖屏版.mp4": "9:16",
     "B端科技公司有哪些岗位？_小红书3x4版.mp4": "3:4"
   },
+  "video_details": {
+    "B端科技公司有哪些岗位？_横屏B站版.mp4": {
+      "width": 3840,
+      "height": 2160,
+      "fps": "30/1",
+      "codec": "h264",
+      "bitrate_bps": 2091983,
+      "meets_canvas_target": true
+    },
+    "B端科技公司有哪些岗位？_竖屏版.mp4": {
+      "width": 2160,
+      "height": 3840,
+      "fps": "30/1",
+      "codec": "h264",
+      "bitrate_bps": 2304290,
+      "meets_canvas_target": true
+    },
+    "B端科技公司有哪些岗位？_小红书3x4版.mp4": {
+      "width": 2160,
+      "height": 2880,
+      "fps": "30/1",
+      "codec": "h264",
+      "bitrate_bps": 1263613,
+      "meets_canvas_target": false
+    }
+  },
   "platform_formats": {
     "小红书": {
       "video": "3:4",

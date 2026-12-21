@@ -38,6 +38,32 @@
     "用AI做自媒体第一周数据复盘_竖屏版.mp4": "9:16",
     "用AI做自媒体第一周数据复盘_小红书3x4版.mp4": "3:4"
   },
+  "video_details": {
+    "用AI做自媒体第一周数据复盘_横屏B站版.mp4": {
+      "width": 3840,
+      "height": 2160,
+      "fps": "30/1",
+      "codec": "h264",
+      "bitrate_bps": 2243800,
+      "meets_canvas_target": true
+    },
+    "用AI做自媒体第一周数据复盘_竖屏版.mp4": {
+      "width": 2160,
+      "height": 3840,
+      "fps": "30/1",
+      "codec": "h264",
+      "bitrate_bps": 2529584,
+      "meets_canvas_target": true
+    },
+    "用AI做自媒体第一周数据复盘_小红书3x4版.mp4": {
+      "width": 2160,
+      "height": 2880,
+      "fps": "30/1",
+      "codec": "h264",
+      "bitrate_bps": 1404538,
+      "meets_canvas_target": false
+    }
+  },
   "platform_formats": {
     "小红书": {
       "video": "3:4",
