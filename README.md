@@ -15,12 +15,12 @@
 | 抖音 | 9:16 | 3:4 封面 |
 | B站 | 16:9 | 4:3 封面 |
 | YouTube | 16:9 | 16:9 封面 |
-| X | 9:16 | 9:16 视频首帧 |
+| X | 9:16（网页副本 720×1280） | 9:16 视频首帧 |
 
 - **视频 MP4（H.264 + AAC）** · 高清基准为 1920×1080（16:9）、1080×1920（9:16）、1080×1440（3:4）。
 - **定稿封面 PNG** · 1280×960（4:3）、960×1280（3:4）、1280×720（16:9）。抖音的 9:16 首帧由 3:4 封面适配，X 共用这张首帧。X 改用横屏时选 16:9 首帧。
 - **B站** · 主选 4:3 列表封面。后台提供播放页封面位时，再用已有 16:9 图。[B站投稿说明](https://www.bilibili.com/opus/1106096748969852979)
-- **X** · 按实际发布入口检查分辨率与时长。普通账号的视频上限为 140 秒。Media Studio 自定义缩略图使用与视频相同的比例。[X 视频时长](https://help.x.com/en/using-x/premium-longer-videos) · [X 缩略图](https://help.x.com/en/using-x/media-studio-faqs)
+- **X** · 网页发帖用 720×1280、30 fps 的竖屏上传副本，并按账号检查时长。普通账号的视频上限为 140 秒。Media Studio 自定义缩略图使用与视频相同的比例。[X 网页视频规格](https://help.x.com/en/using-x/x-videos) · [X 视频时长](https://help.x.com/en/using-x/premium-longer-videos) · [X 缩略图](https://help.x.com/en/using-x/media-studio-faqs)
 - **YouTube** · 此处采用常规视频的 16:9 组合。[视频规格](https://support.google.com/youtube/answer/6375112) · [缩略图规格](https://support.google.com/youtube/answer/72431)
 
 ## 作品清单
