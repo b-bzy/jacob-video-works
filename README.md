@@ -23,6 +23,8 @@
 - **X** · 网页发帖用 720×1280、30 fps 的竖屏上传副本，并按账号检查时长。普通账号的视频上限为 140 秒。Media Studio 自定义缩略图使用与视频相同的比例。[X 网页视频规格](https://help.x.com/en/using-x/x-videos) · [X 视频时长](https://help.x.com/en/using-x/premium-longer-videos) · [X 缩略图](https://help.x.com/en/using-x/media-studio-faqs)
 - **YouTube** · 此处采用常规视频的 16:9 组合。[视频规格](https://support.google.com/youtube/answer/6375112) · [缩略图规格](https://support.google.com/youtube/answer/72431)
 
+高分辨率制作母版的目标尺寸为 3840×2160、2160×3840、2880×3840。每个作品的发布标题页记录实际尺寸，平台按需生成上传副本。
+
 ## 作品清单
 
 点击「完整交付」可查看三种画幅的成片、三张定稿封面、发布文案和过程文件。完整交付位于 `jacob-publish` 分支。

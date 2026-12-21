@@ -8,7 +8,7 @@
 | 封面 | [jacob-cover](https://github.com/b-bzy/jacob-cover) | 制作三画幅封面，管理风格、标题和关系图 | [进入目录](skills/jacob-cover) |
 | 白板 | [jacob-excalidraw](https://github.com/b-bzy/jacob-excalidraw) | 将文字或草图整理成可编辑的手绘白板 | [进入目录](skills/jacob-excalidraw) |
 | 图文 | [jacob-convert](https://github.com/b-bzy/jacob-convert) | 从视频和素材中生成图文卡片 | [进入目录](skills/jacob-convert) |
-| 发布 | [jacob-publish](https://github.com/b-bzy/jacob-publish) | 整理发布包、标题正文标签、作品状态和 GitHub 备份 | [进入目录](skills/jacob-publish) |
+| 发布 | [jacob-publish](https://github.com/b-bzy/jacob-publish) | 六平台上传规格、成片分辨率验收、发布包与 GitHub 备份 | [进入目录](skills/jacob-publish) |
 
 ## 同步方法
 
@@ -44,4 +44,4 @@ git commit -m "更新 jacob-cut"
 | jacob-cover | [8afdacd](https://github.com/b-bzy/jacob-cover/commit/8afdacd0bfad03dfc7a38c74f0b0b4ad63e87d49) |
 | jacob-excalidraw | [2f7da36](https://github.com/b-bzy/jacob-excalidraw/commit/2f7da365c900d0871c572736a99af541cebd854c) |
 | jacob-convert | [6a72b97](https://github.com/b-bzy/jacob-convert/commit/6a72b97da896bc388af8240b1d7ab78e13ffd06c) |
-| jacob-publish | [ebfbbf5](https://github.com/b-bzy/jacob-publish/commit/ebfbbf5da2b8f869fb7949577ee85b463cf2464e) |
+| jacob-publish | [c531f4a](https://github.com/b-bzy/jacob-publish/commit/c531f4a80d2f3c86fc4378d4e7ec1c18055fe2dd) |
