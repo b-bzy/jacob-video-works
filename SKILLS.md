@@ -40,7 +40,7 @@ git commit -m "更新 jacob-cut"
 
 | Skill | 提交版本 |
 | --- | --- |
-| jacob-cut | [54d680a](https://github.com/b-bzy/jacob-cut/commit/54d680a8bea31e31aa25da28273f558df8848af2) |
+| jacob-cut | [34851f0](https://github.com/b-bzy/jacob-cut/commit/34851f0c2f12d37d97b56b08d31a5a613646b44f) |
 | jacob-cover | [8afdacd](https://github.com/b-bzy/jacob-cover/commit/8afdacd0bfad03dfc7a38c74f0b0b4ad63e87d49) |
 | jacob-excalidraw | [2f7da36](https://github.com/b-bzy/jacob-excalidraw/commit/2f7da365c900d0871c572736a99af541cebd854c) |
 | jacob-convert | [6a72b97](https://github.com/b-bzy/jacob-convert/commit/6a72b97da896bc388af8240b1d7ab78e13ffd06c) |
