@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "cover_title": "用AI做自媒体\n第一周数据复盘",
   "files": {
     "用AI做自媒体第一周数据复盘_横屏B站版.mp4": {
@@ -21,6 +21,10 @@
     "用AI做自媒体第一周数据复盘_封面_视频号快手YouTube_16x9.png": {
       "bytes": 1002020,
       "sha256": "7ccf7f627de20749460e5cf0b9bf4ed1655a7f2530e484eab72e46e75493fd0a"
+    },
+    "用AI做自媒体第一周数据复盘_小红书3x4版.mp4": {
+      "bytes": 82217258,
+      "sha256": "16f6849f9dea218b9a738ba288e04f81491ea5d8181cc92e959c460b87af2206"
     }
   },
   "opening": {
@@ -49,6 +53,20 @@
       "fps": "30",
       "psnr_db": "48.297313",
       "mode": "replace"
+    },
+    "xiaohongshu": {
+      "video": "用AI做自媒体第一周数据复盘_小红书3x4版.mp4",
+      "cover": "用AI做自媒体第一周数据复盘_封面_小红书抖音_3x4.png",
+      "frame": "用AI做自媒体第一周数据复盘_小红书首帧.png",
+      "size": [
+        2160,
+        2880
+      ],
+      "frames": 1,
+      "fps": "30",
+      "psnr_db": "45.177891",
+      "mode": "replace",
+      "canvas": "3:4"
     }
   }
 }
