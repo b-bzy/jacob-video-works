@@ -1,10 +1,9 @@
 # Jacob 视频制作工具
 
-8 个技能分别在独立仓库维护。作品库用 Git 子模块记录已经验证过的提交。点击源码名称查看开发版本，点击最后一列查看本次固定的版本。部分仓库需要单独的访问权限。
+7 个技能分别在独立仓库维护。作品库用 Git 子模块记录已经验证过的提交。点击源码名称查看开发版本，点击最后一列查看本次固定的版本。部分仓库需要单独的访问权限。
 
 | 环节 | 源码 | 用途 | 作品库版本 |
 | --- | --- | --- | --- |
-| 开工 | [jacob-start](https://github.com/b-bzy/jacob-start) | 创建作品、收料和维护索引，兼容旧目录 | [查看固定版本](skills/jacob-start) |
 | 剪辑 | [jacob-cut](https://github.com/b-bzy/jacob-cut) | 口播、录屏、分镜、字幕和三画幅交付 | [查看固定版本](skills/jacob-cut) |
 | 开头 | [jacob-head](https://github.com/b-bzy/jacob-head) | 锁场变焦、锚点和运动曲线测量 | [查看固定版本](skills/jacob-head) |
 | 版式 | [jacob-layout](https://github.com/b-bzy/jacob-layout) | 抖音 9:16 与小红书 3:4 的双区排版 | [查看固定版本](skills/jacob-layout) |
@@ -62,7 +61,7 @@ git push origin main
 ## 本地验证
 
 ```sh
-for skill in start layout cover publish; do
+for skill in layout cover publish; do
     python3 -B -m unittest discover -s "skills/jacob-$skill/tests" || exit 1
 done
 ```

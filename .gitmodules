@@ -23,11 +23,6 @@
 	url = git@github.com:b-bzy/jacob-publish.git
 	branch = main
 
-[submodule "skills/jacob-start"]
-	path = skills/jacob-start
-	url = git@github.com:b-bzy/jacob-start.git
-	branch = main
-
 [submodule "skills/jacob-head"]
 	path = skills/jacob-head
 	url = git@github.com:b-bzy/jacob-head.git
