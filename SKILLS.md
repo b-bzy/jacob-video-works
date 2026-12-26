@@ -6,13 +6,21 @@
 | --- | --- | --- | --- |
 | 剪辑 | [jacob-cut](https://github.com/b-bzy/jacob-cut) | 口播、录屏、分镜、字幕和三画幅交付 | [查看固定版本](skills/jacob-cut) |
 | 开头 | [jacob-head](https://github.com/b-bzy/jacob-head) | 锁场变焦、锚点和运动曲线测量 | [查看固定版本](skills/jacob-head) |
-| 版式 | [jacob-layout](https://github.com/b-bzy/jacob-layout) | 抖音 9:16 与小红书 3:4 的双区排版 | [查看固定版本](skills/jacob-layout) |
+| 版式 | [jacob-layout](https://github.com/b-bzy/jacob-layout) | 三画幅语义构图、人物窗口和安全区 | [查看固定版本](skills/jacob-layout) |
 | 封面 | [jacob-cover](https://github.com/b-bzy/jacob-cover) | 制作三画幅封面、识别品牌和管理风格 | [查看固定版本](skills/jacob-cover) |
 | 白板 | [jacob-excalidraw](https://github.com/b-bzy/jacob-excalidraw) | 制作可编辑的手绘白板 | [查看固定版本](skills/jacob-excalidraw) |
 | 图文 | [jacob-convert](https://github.com/b-bzy/jacob-convert) | 将视频和素材转换为图文卡片 | [查看固定版本](skills/jacob-convert) |
-| 发布 | [jacob-publish](https://github.com/b-bzy/jacob-publish) | 定稿验收、整理发布包和按授权备份 | [查看固定版本](skills/jacob-publish) |
+| 发布 | [jacob-publish](https://github.com/b-bzy/jacob-publish) | 建项、首帧、材料归位和按授权备份 | [查看固定版本](skills/jacob-publish) |
 
 [三阶段联动说明](skills/Jacob风格库/jacob-pipeline/SKILL.md) · [早期技能归档](https://github.com/b-bzy/jacob-video-works/tree/archive/before-organization-20261220/skills)
+
+## 候选剪辑系统
+
+完整剪辑系统包括 Cut、随包的 6 个子技能，以及同级的 Layout、Head、Cover 和 Publish。共 11 个入口，分别来自 5 个仓库。作品库另外两个独立仓库提供可选的白板和图文工具。内部子技能无需再次安装。
+
+需要完整制作时，先由 Publish 建项或复用本期作品，Cut 负责剪辑，Cover 定稿后由 Publish 整理本地交付。候选版 [只读交接](skills/jacob-cut/references/25-delivery.md) 可检查版本、标题、三张封面与三版母版。外部备份、上传和发布分别授权。仅剪辑时不要求装齐交付工具。
+
+在此分支使用下方第一条安装命令固定子模块。不要切换到各仓库 main 或运行自动更新来复现候选版。
 
 ## 在新电脑安装
 
