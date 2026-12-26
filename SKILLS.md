@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 剪辑 | [jacob-cut](https://github.com/b-bzy/jacob-cut) | 口播、录屏、分镜、字幕和三画幅交付 | [查看固定版本](skills/jacob-cut) |
 | 开头 | [jacob-head](https://github.com/b-bzy/jacob-head) | 锁场变焦、锚点和运动曲线测量 | [查看固定版本](skills/jacob-head) |
-| 版式 | [jacob-layout](https://github.com/b-bzy/jacob-layout) | 抖音 9:16 与小红书 3:4 的双区排版 | [查看固定版本](skills/jacob-layout) |
+| 版式 | [jacob-layout](https://github.com/b-bzy/jacob-layout) | 三画幅 A/B-roll、贴角人像、风格与背景板，兼容旧竖版 | [查看固定版本](skills/jacob-layout) |
 | 封面 | [jacob-cover](https://github.com/b-bzy/jacob-cover) | 制作三画幅封面、识别品牌和管理风格 | [查看固定版本](skills/jacob-cover) |
 | 白板 | [jacob-excalidraw](https://github.com/b-bzy/jacob-excalidraw) | 制作可编辑的手绘白板 | [查看固定版本](skills/jacob-excalidraw) |
 | 图文 | [jacob-convert](https://github.com/b-bzy/jacob-convert) | 将视频和素材转换为图文卡片 | [查看固定版本](skills/jacob-convert) |
