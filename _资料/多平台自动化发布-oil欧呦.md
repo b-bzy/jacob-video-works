@@ -20,7 +20,14 @@ oil欧呦 · 2026-07-17 · 小红书视频，约 6 分 05 秒
 
 2026-12-26 已将平台范围确定为抖音、视频号、B 站、YouTube 和 X。小红书只保留本地材料，全程由本人操作。前四个平台通过 Ego Lite 准备草稿，X 使用官方草稿接口。五个平台都由创作者亲自提交。
 
-- [本地治理 PRD](../skills/jacob-publish/references/五平台草稿治理PRD.md) · [GitHub 固定版本](https://github.com/b-bzy/jacob-publish/blob/bd034dbc77889fa6ce53d555af1b619d331c9546/references/五平台草稿治理PRD.md)
+- [本地治理 PRD](../skills/jacob-publish/references/五平台草稿治理PRD.md) · [GitHub 固定版本](https://github.com/b-bzy/jacob-publish/blob/a5dc4873c47a32313a8af95de595eefeb4d35458/references/五平台草稿治理PRD.md)
 - [平台文案示例](../skills/jacob-publish/references/平台文案.example.json) · [按平台查看素材组合](../skills/jacob-publish/references/架构图.html)
 
 本次离线测试通过，未上传真实作品，线上草稿验收仍需完成。
+
+
+## 账号与定时执行
+
+通过[账号登录与检查](../skills/jacob-publish/账号登录与检查.command)由本人登录，工具只读核对后台身份。网页会话与 X 的 API 授权分开。账号绑定、任务状态和备份设置仅留本机。
+
+治理 PRD 第七节说明备份范围和账号检查，第八节收录 Codex 定时执行方案与示例指令。定时检查、上传草稿与最终提交分别控制。配置方案不创建定时任务。
