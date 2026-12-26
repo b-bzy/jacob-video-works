@@ -4,6 +4,11 @@
 "/works/1978a820b2814ff4bf913805c44c9008/B端科技公司有哪些岗位？_竖屏版.mp4" filter=lfs diff=lfs merge=lfs -text
 "/works/1978a820b2814ff4bf913805c44c9008/初始文件/原片_CleanShot_2026-12-19.mp4" filter=lfs diff=lfs merge=lfs -text
 # end jacob-publish 1978a820b2814ff4bf913805c44c9008
+# jacob-publish 77e3970114ab437ab63efce0b1730aac
+"/works/77e3970114ab437ab63efce0b1730aac/7个使用Codex必须注意的开关_小红书3x4版.mp4" filter=lfs diff=lfs merge=lfs -text
+"/works/77e3970114ab437ab63efce0b1730aac/7个使用Codex必须注意的开关_横屏B站版.mp4" filter=lfs diff=lfs merge=lfs -text
+"/works/77e3970114ab437ab63efce0b1730aac/7个使用Codex必须注意的开关_竖屏版.mp4" filter=lfs diff=lfs merge=lfs -text
+# end jacob-publish 77e3970114ab437ab63efce0b1730aac
 # jacob-publish fc5186991f8e4b17a62a65c37d946370
 "/works/fc5186991f8e4b17a62a65c37d946370/用AI做自媒体第一周数据复盘_小红书3x4版.mp4" filter=lfs diff=lfs merge=lfs -text
 "/works/fc5186991f8e4b17a62a65c37d946370/用AI做自媒体第一周数据复盘_横屏B站版.mp4" filter=lfs diff=lfs merge=lfs -text
